@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T14:48:55.593Z",
+  "updatedAt": "2026-11-28T13:58:32.942Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -9,18 +9,6 @@
       "scene": "utrecht",
       "feedUrl": "https://dbstudio.nl/events/?ical=1",
       "events": [
-        {
-          "id": "18093",
-          "title": "voorronde #3",
-          "start": "2026-11-27T19:30:00+01:00",
-          "end": "2026-11-27T23:30:00+01:00",
-          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
-          "description": "het meedoen alleen al is een prijs op zich. Maar de ultieme droom is om op 15 december in Tivoli uitgeroepen te worden tot winnaar van de Grote Prijs. Wie treedt er dit jaar in de voetsporen van Pilates? \n\nOnderweg naar die finale krijgen de acts volop coaching in hun muzikale ontwikkeling. In…",
-          "url": "https://dbstudio.nl/event/gplr-2026-voorronde-3/",
-          "tags": [
-            "Grote Prijs van Leidsche Rijn"
-          ]
-        },
         {
           "id": "17942",
           "title": "ZALZALA FEST feat. TAQBIR + Defacement + Snake Eater + Resist + Flyssa + Bottled Violence",
@@ -53,7 +41,7 @@
           "start": "2026-11-29T14:30:00+01:00",
           "end": "2026-11-29T19:30:00+01:00",
           "location": "dB's, Vlampijpstraat 63, Utrecht",
-          "description": "Alvvays, Porter Robinson, glass beach, Jane Remover, Lex Walton, saoirse dream, Weatherday, feeble little horse \nNa afloop van de livemuziek begint het naprogramma met een onnavolgbare Kaos Coraoke! Bij zijn is meemaken.",
+          "description": "//youtu.be/4xo3t753Qnc?is=hCvQS79zQfGJL224",
           "url": "https://dbstudio.nl/event/cora-kemperman-de-schuurmachines-release-party/",
           "tags": [
             "Concert"
@@ -65,7 +53,7 @@
           "start": "2026-12-02T20:00:00+01:00",
           "end": "2026-12-02T23:00:00+01:00",
           "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
-          "description": "Het Duitse avantgarde punk noise duo DŸSE (met umlaut) blies ons meerdere malen van de sokken, bijvoorbleed als support van Melt-Banana. Maar liever zien we deze mannen toch als headliner zodat ze alle ruimte hebben om hun DIY ethos volledig uit te leven en ons mee te nemen in een ziedende…",
+          "description": "//www.youtube.com/watch?v=fZ3fIMuz7gw",
           "url": "https://dbstudio.nl/event/dyse-d/",
           "tags": [
             "Noise",
@@ -79,7 +67,7 @@
           "start": "2026-12-03T20:00:00+01:00",
           "end": "2026-12-03T22:30:00+01:00",
           "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
-          "description": "Jaren geleden stond al een concert gepland met Avant-Garde Black Metal band A Forest Of Stars (UK/Leeds), maar toen verdween de band voor langere periode van de radar. Nu terug met een spliksplinter nieuw album ‘Stack Overflow in Corpse Pile Interface’ met 6 lange tracks (Prophecy Productions). De…",
+          "description": "//www.youtube.com/watch?v=z2zwQMPzRLk",
           "url": "https://dbstudio.nl/event/a-forest-of-stars-uk-nemorous-uk/",
           "tags": [
             "Black Metal",
@@ -92,7 +80,7 @@
           "start": "2026-12-04T08:00:00+01:00",
           "end": "2026-12-04T20:00:00+01:00",
           "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
-          "description": "in 29 minuten en 33 seconden gooit frontman Max Lajoie alles eruit wat hij in zich heeft, gestut door een muzikale muur die klinkt alsof er zes man staan te spelen in plaats van drie. Opvolger Desertion (2025) is nog intenser en compacter – dat laatste ook letterlijk, de plaat is 10 seconden korter…",
+          "description": "//www.youtube.com/watch?v=a7nvVmQpWfE",
           "url": "https://dbstudio.nl/event/dbs-tivolivredenburg-present-spite-house-can-prize-horse-us-feverchild-be/",
           "tags": [
             "Alternative",
@@ -200,6 +188,18 @@
             "New Wave",
             "No Wave",
             "Post Punk"
+          ]
+        },
+        {
+          "id": "18837",
+          "title": "PopPubQuiz Live!",
+          "start": "2026-12-20T15:00:00+01:00",
+          "end": "2026-12-20T17:30:00+01:00",
+          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
+          "description": "Gratis ticket voor elk lid voor een concert naar keuze in oktober. \nKom winnen dan! Maximaal 6 spelers in één team | geen minimum \nGeef ook vooral je iets te hippe of stoere 𝘁𝗲𝗮𝗺𝗻𝗮𝗮𝗺 door. Altijd leuk.",
+          "url": "https://dbstudio.nl/event/poppubquiz-live-2/",
+          "tags": [
+            "PopPubQuiz Live"
           ]
         },
         {
@@ -318,7 +318,7 @@
           "start": "2027-01-17T16:00:00+01:00",
           "end": "2027-01-17T19:00:00+01:00",
           "location": "dB's, Vlampijpstraat 63, Utrecht",
-          "description": "//thewrongreasons.com/",
+          "description": "//www.youtube.com/watch?v=IIzd1kqgRzY",
           "url": "https://dbstudio.nl/event/the-wrong-reasons-album-release/",
           "tags": [
             "Alternative",
@@ -464,16 +464,6 @@
           "tags": []
         },
         {
-          "id": "28608",
-          "title": "Kaat Van Stralen",
-          "start": "2026-11-27T20:00:00+01:00",
-          "end": "2026-11-27T22:15:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Kaat Van Stralen laat zich niet zomaar in een hokje plaatsen. Wat begon als een soloproject, groeide uit tot een genre-overstijgende punkband. Hun geluid beweegt zich tussen punk, psychedelica en alternatieve spoken word in. Hun debuutsingle ‘Stop Met Wenen’, een punkrockanthem voor alle vrouwen,…",
-          "url": "https://ekko.nl/event/kaat-van-stralen/",
-          "tags": []
-        },
-        {
           "id": "28325",
           "title": "SONS",
           "start": "2026-12-17T20:00:00+01:00",
@@ -511,16 +501,6 @@
           "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
           "description": "Een nieuwe Club EKKO, met liefde geselecteerd door ons voor jullie (en ons eigen) dansgenot. Dit keer met Ineffekt en Razzmic, die in hun sets het verleden naadloos met de toekomst verweven. Ineffekt Dansvloerfanaticus Ineffekt is niet te omschrijven in één zin. Hij creëert een sound die zowel…",
           "url": "https://ekko.nl/event/club-ekko-36/",
-          "tags": []
-        },
-        {
-          "id": "31553",
-          "title": "FUTURO",
-          "start": "2026-11-27T23:30:00+01:00",
-          "end": "2026-11-28T04:00:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "FUTURO neemt je mee op een muzikale trip vol house, italo, electro en synthpop. Glanzende synths, prikkelende ritmes en stuwende beats vloeien moeiteloos in elkaar over terwijl de dj’s je van de ene plaat naar de andere leiden. Voor ons 40-jarig jubileum pakken we extra groot uit met Rotterdamse…",
-          "url": "https://ekko.nl/event/futuro-david-justin/",
           "tags": []
         },
         {
@@ -1023,16 +1003,6 @@
       "scene": "utrecht",
       "feedUrl": "https://dehelling.nl/agenda",
       "events": [
-        {
-          "id": "helling-pann-25-27-11-2026",
-          "title": "PANN 25+",
-          "start": "2026-11-27T22:00:00+01:00",
-          "end": "2026-11-28T04:00:00+01:00",
-          "location": "De Helling, Helling 7, Utrecht",
-          "description": "Het leukste LHBTQIA+ event van Nederland",
-          "url": "https://dehelling.nl/agenda/pann-25-27-11-2026/",
-          "tags": []
-        },
         {
           "id": "helling-the-hillbilly-moonshiners-28-11-2026",
           "title": "The Hillbilly Moonshiners",
@@ -1694,86 +1664,6 @@
       "feedUrl": "https://www.podiuminfo.nl/podium/3071/concerten/TivoliVredenburg/Utrecht/",
       "events": [
         {
-          "id": "455744",
-          "title": "Kaat van Stralen",
-          "start": "2026-11-27T20:00:00+01:00",
-          "end": "2026-11-27T22:00:00.000Z",
-          "location": "EKKO, Bemuurde Weerd WZ 3, Utrecht",
-          "description": "Wat begon als een soloproject, groeide uit tot een genre-overstijgende punkband. Hun geluid beweegt zich tussen punk, psychedelica en alternatieve spoken word in. Hun debuutsingle ‘Stop Met Wenen’, een punkrockanthem voor alle vrouwen, buitenbeentjes en voelers, zette de band meteen op de kaart.",
-          "url": "https://www.podiuminfo.nl/concert/455744/Kaat-van-Stralen/EKKO/",
-          "tags": []
-        },
-        {
-          "id": "490814",
-          "title": "Lil Peep 30th Birthday Celebration",
-          "start": "2026-11-27T20:00:00+01:00",
-          "end": "2026-11-27T22:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Vier de 30e verjaardag van Lil Peep met een onvergetelijke avond gewijd aan zijn muziek en de gemeenschap die hij inspireerde. Deze bijzondere avond staat volledig in het teken van de iconische artiest, wiens invloed op de muziekwereld onmiskenbaar is. Het publiek wordt uitgenodigd voor een unieke…",
-          "url": "https://www.podiuminfo.nl/concert/490814/Lil-Peep-30th-Birthday-Celebration/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "474534",
-          "title": "Van Dik Hout",
-          "start": "2026-11-27T20:15:00+01:00",
-          "end": "2026-11-27T22:15:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Van Dik Hout geeft in 2026/2027 een clubtour! Er zijn maar weinig bands die het drie decennia volhouden en nog altijd spelen met dezelfde gretigheid waarmee ze begonnen.\r\n\r\nTijdens het concert komen zowel de oude als de nieuwe hits voorbij want Van Dik Hout is een Nederpopinstituut dat trots is op…",
-          "url": "https://www.podiuminfo.nl/concert/474534/Van-Dik-Hout/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "462514",
-          "title": "Maaike Ouboter",
-          "start": "2026-11-27T20:30:00+01:00",
-          "end": "2026-11-27T22:30:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Maaike Ouboter presenteert met haar vierkoppige band een dynamisch concert, een reis door haar muzikale oeuvre. In deze theatervoorstelling, die een samenspel is van muziek en persoonlijke verhalen, herontdekt Ouboter de nummers die haar leven hebben gevormd. Ze combineert haar liefde voor intieme…",
-          "url": "https://www.podiuminfo.nl/concert/462514/Maaike-Ouboter/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "481186",
-          "title": "LUCA - Kinderspel",
-          "start": "2026-11-27T20:30:00+01:00",
-          "end": "2026-11-27T22:30:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Luca brengt Nederlandstalige alternatieve pop, gekenmerkt door persoonlijke teksten over onderwerpen als queer liefde, activisme, mentale gezondheid en volwassen worden. Haar live optredens zijn uniek en betoverend, mede dankzij de toevoeging van strijkers en blazers in haar band. Het eerlijke en…",
-          "url": "https://www.podiuminfo.nl/concert/481186/LUCA-Kinderspel/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "495432",
-          "title": "Park 6",
-          "start": "2026-11-27T22:00:00+01:00",
-          "end": "2026-11-28T00:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Park 6 is de gratis hangout van Utrecht die direct in de weekendsfeer brengt, met een mix van goede muziek, games, videokunst, speciaalbier en cocktails. Het concept nodigt iedereen uit om na een show te blijven hangen, zich op te warmen voor een clubavond, of simpelweg de werkweek af te sluiten.…",
-          "url": "https://www.podiuminfo.nl/concert/495432/Park-6/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "493139",
-          "title": "NEMS – Unleashed Tour",
-          "start": "2026-11-27T23:55:00+01:00",
-          "end": "2026-11-28T01:55:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "NEMS creëert haar eigen moment en brengt tijdens de UNLEASHED tour langs Nederlandse poppodia alles samen wat ze wereldwijd heeft opgebouwd. De tour staat voor vrijheid en kracht, met explosieve sets en verrassende gastartiesten. NEMS heeft zich een plek veroverd in de scene met optredens op…",
-          "url": "https://www.podiuminfo.nl/concert/493139/NEMS-Unleashed-Tour/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "496339",
-          "title": "Blackout",
-          "start": "2026-11-27T23:55:00+01:00",
-          "end": "2026-11-28T01:55:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Blackout keert terug naar Ronda in TivoliVredenburg voor een avond vol mokerharde drum & bass. Oostenrijkse artiesten zijn sterk vertegenwoordigd met Mefjus, Screamarts en Manta. Daarnaast presenteert Gridlok zijn nieuwe album 'Symptoms of the Chaos Mind', en Black Sun Empire vormt een b2b-duo met…",
-          "url": "https://www.podiuminfo.nl/concert/496339/Blackout/TivoliVredenburg/",
-          "tags": []
-        },
-        {
           "id": "475126",
           "title": "Rijck",
           "start": "2026-11-28T20:00:00+01:00",
@@ -1942,6 +1832,86 @@
           "description": "De Amerikaanse zanger en gitarist Chuck Prophet heeft zich sinds 1990, na zijn periode in Green on Red, ontwikkeld tot een all-american rocker. Zijn stijl wordt vaak vergeleken met die van Tom Petty, Alex Chilton en John Mellencamp. Tijdens een speciale Europese tour treedt Prophet op met de…",
           "url": "https://www.podiuminfo.nl/concert/462683/Chuck-Prophet-The-Amsterdam-String-Ensemble/TivoliVredenburg/",
           "tags": []
+        },
+        {
+          "id": "500525",
+          "title": "Patra",
+          "start": "2026-12-03T19:00:00+01:00",
+          "end": "2026-12-03T21:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "De Jamaicaanse zangeres Patra (ook bekend als 'The original queen of dancehall') brak in 1993 door met haar debuutalbum 'Queen Of The Pack', waarin ze dancehall combineerde met r&b, hiphop en pop. Haar singles 'Worker Man', 'Think (About It)' en 'Romantic Call' bereikten hoge posities in de…",
+          "url": "https://www.podiuminfo.nl/concert/500525/Patra/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "474171",
+          "title": "Froukje",
+          "start": "2026-12-03T20:00:00+01:00",
+          "end": "2026-12-03T22:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "\"Ik ga weer op clubtour!!!! 🫨😍✨En ik kijk daar ZO naar uit. Muziek maken is al heel leuk, maar bij mijn shows komt alles voor mij pas echt tot leven omdat jullie daar zijn. Ik kan niet wachten om deze ‘Kijk Je Naar Mij?’-era samen met jullie te beleven en de nieuwe muziek (jullie kennende)…",
+          "url": "https://www.podiuminfo.nl/concert/474171/Froukje/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "453524",
+          "title": "SYML",
+          "start": "2026-12-03T20:30:00+01:00",
+          "end": "2026-12-03T22:30:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "De Amerikaanse singer-songwriter Brian Fennell, beter bekend als SYML, brengt zijn minimalistische indiepop naar TivoliVredenburg, verrijkt door een samenwerking met het Metropole Orkest. SYML, wereldwijd doorgebroken met 'Where’s My Love', staat bekend om zijn aangrijpende composities met synths…",
+          "url": "https://www.podiuminfo.nl/concert/453524/SYML/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "478345",
+          "title": "Tiwayo",
+          "start": "2026-12-03T20:30:00+01:00",
+          "end": "2026-12-03T22:30:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "De artiestennaam van de Franse soul-, blues- en gospelzanger Tiwayo verwijst naar de bijnaam ‘The Young Old’ (TYO) die hij tijdens een reis door de Verenigde Staten kreeg toebedeeld. De Fransman oogt jong, maar zingt alsof hij al een lang leven in de muziek erop heeft zitten. Op zijn nieuwe, derde…",
+          "url": "https://www.podiuminfo.nl/concert/478345/Tiwayo/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "480236",
+          "title": "Ben van Gelder - The Whole Wide World Is Round",
+          "start": "2026-12-03T20:30:00+01:00",
+          "end": "2026-12-03T22:30:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Altsaxofonist Ben van Gelder presenteert 'The Whole Wide World Is Round', een persoonlijke ode aan het vijftigjarige North Sea Jazz Festival. Van Gelder groeide op in een omgeving die doordrenkt was van jazz, boven de platenzaak van zijn vader. Zijn moeder ontmoette er op het festival de vermaarde…",
+          "url": "https://www.podiuminfo.nl/concert/480236/Ben-van-Gelder-The-Whole-Wide-World-Is-Round/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "503294",
+          "title": "ULTRAJAZZ x TivoliVredenburg",
+          "start": "2026-12-03T21:00:00+01:00",
+          "end": "2026-12-03T23:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "ULTRAJAZZ organiseert op Rabo Open Stage een jazzsessie onder leiding van Bob Roos. De donderdagavonden staan in het teken van jazz, talentontwikkeling en muzikale ontmoeting. De sessie begint met een openingsset van een uur, waarbij de host musici uitnodigt om een ode te brengen aan de…",
+          "url": "https://www.podiuminfo.nl/concert/503294/ULTRAJAZZ-x-TivoliVredenburg/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "490790",
+          "title": "Spite House",
+          "start": "2026-12-04T08:00:00+01:00",
+          "end": "2026-12-04T10:00:00.000Z",
+          "location": "dB's, Vlampijpstraat 63, Utrecht",
+          "description": "De Canadese band Spite House presenteert een dynamische mix van emo, post-hardcore en indierock, waarin de melodieuze klanken van de alternatieve jaren negentig samensmelten met rauwe energie. Hun titelloze debuutalbum uit 2022 toont de kracht van frontman Max Lajoie, die in ruim 29 minuten een…",
+          "url": "https://www.podiuminfo.nl/concert/490790/Spite-House/dBs/",
+          "tags": []
+        },
+        {
+          "id": "502147",
+          "title": "Lunchconcert Jazz - HOT Colors of Hendrix",
+          "start": "2026-12-04T12:30:00+01:00",
+          "end": "2026-12-04T14:30:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Tijdens dit Lunchconcert Jazz speelt HOT Het Orgel Trio het programma Colors of Hendrix. Het trio geeft daarin een akoestische interpretatie aan de muziek van Jimi Hendrix. Centraal staan het samenspel van orgel en de cello van Pau Sofa Masafrets, zonder versterkte gitaren. Op het programma staan…",
+          "url": "https://www.podiuminfo.nl/concert/502147/Lunchconcert-Jazz-HOT-Colors-of-Hendrix/TivoliVredenburg/",
+          "tags": []
         }
       ]
     },
@@ -1969,6 +1939,16 @@
           "end": "2026-12-02T22:00:00+01:00",
           "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
           "description": "OONGA BOONGA of Cthulhu: 28,000 BC (Beginner Friendly) Wed 2/12 7-10pm at Subcultures @Silver Heron Studios English, Call of Cthulhu Written by Sandy Petersen Call of Cthulhu is a horror fiction role-playing game based on H. P. Lovecraft's story of the same name and the associated Cthulhu Mythos. ᛭…",
+          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
+          "tags": []
+        },
+        {
+          "id": "615019",
+          "title": "Mouth Brood - Ecological sci-fi horror adventure (Beginner Friendly)",
+          "start": "2026-12-02T19:00:00+01:00",
+          "end": "2026-12-02T22:00:00+01:00",
+          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
+          "description": "Mouth Brood - Ecological sci-fi horror adventure (Beginner Friendly) Wed 2/12 7-10pm at Subcultures @Silver Heron Studios English, Indie RPG Written by Amanda Lee Franck Inspired by the likes of Annihilation and Roadside Picnic, Amanda's interpretation of the Manifestus Omnivorous will speak to…",
           "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
           "tags": []
         },
@@ -2029,6 +2009,16 @@
           "end": "2026-12-09T22:00:00+01:00",
           "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
           "description": "Campagne: De Mist van Aelendyn Wed 9/12 7-10pm at Subcultures @De Bierkantine Dutch; Flemish, Indie RPG Written by Reinier van Eck We spelen in de wereld van Ysailon en met rollenspelsysteem Tactique. Wereld en systeem zijn in de jaren '90 ontworpen door een groep gedreven spelers en door de tijd…",
+          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
+          "tags": []
+        },
+        {
+          "id": "615024",
+          "title": "Wanderhome - this one's not gonna be that cozy",
+          "start": "2026-12-09T19:00:00+01:00",
+          "end": "2026-12-09T22:00:00+01:00",
+          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
+          "description": "Wanderhome - this one's not gonna be that cozy Wed 9/12 7-10pm at Subcultures @Silver Heron Studios English, Wanderhome Written by Jay Dragon Wanderhome is a pastoral fantasy role-playing game about traveling animal-folk, the world they inhabit, and the way the seasons change. It is a game filled…",
           "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
           "tags": []
         },
@@ -2530,20 +2520,6 @@
       "feedUrl": "https://clubbasis.nl/events/?ical=1",
       "events": [
         {
-          "id": "basis-utrecht-10001519-1795822200-1795845600",
-          "title": "BASIS/ Helena Lauwaert/ Kalou/ Mirage/ S3PPA",
-          "start": "2026-11-27T23:30:00+01:00",
-          "end": "2026-11-28T06:00:00+01:00",
-          "location": "BASIS, Oudegracht aan de Werf 97, Utrecht, 3511 AL, Netherlands",
-          "description": "//www.youtube.com/@basisclubutrecht",
-          "url": "https://clubbasis.nl/event/basis-helena-lauwaert-kalou-mirage-s3ppa/",
-          "tags": [
-            "Hard house",
-            "Trance",
-            "UK Garage"
-          ]
-        },
-        {
           "id": "basis-utrecht-10001506-1795906800-1795932000",
           "title": "BASIS x Aphøtic Invites/ Kevin Makkinga/ nota./ Ornella",
           "start": "2026-11-28T23:00:00+01:00",
@@ -2976,26 +2952,6 @@
       "scene": "orkest",
       "feedUrl": "https://www.moviesinconcert.nl/index.php?page=concertlist&sorter=datum",
       "events": [
-        {
-          "id": "74008",
-          "title": "The Music of Hans Zimmer & Alan Silvestri",
-          "start": "2026-11-27T20:00:00.000Z",
-          "end": "2026-11-27T23:00:00.000Z",
-          "location": "Rotterdam, Netherlands",
-          "url": "https://www.moviesinconcert.nl/index.php?page=view&id=74008",
-          "description": "The Music of Hans Zimmer, Alan Silvestri, John Williams: The new international production!<BR><BR>After the success of Hans Zimmer vs John Williams, the \"Grand Symphonique\" and its 50 musicians, choristers and soloists return for a new exceptional concert!<BR><BR>More than a concer",
-          "tags": []
-        },
-        {
-          "id": "75502",
-          "title": "Anime in Concert",
-          "start": "2026-11-27T20:00:00.000Z",
-          "end": "2026-11-27T23:00:00.000Z",
-          "location": "Leeuwarden, Netherlands",
-          "url": "https://www.moviesinconcert.nl/index.php?page=view&id=75502",
-          "description": "Noord Nederlands Orkest<BR>Christophe Mangou, conductor<BR>Noord Nederlands Concertkoor<BR>Bobbie Blommensteijn, soprano<BR><BR>A packed stage with anime music that tells stories from wonder to suspense, even without images.<BR><BR>In Japanese animations – Anime – music is not an aft",
-          "tags": []
-        },
         {
           "id": "71808",
           "title": "The Witcher in Concert",
@@ -5788,6 +5744,17 @@
       "scene": "buhurt",
       "feedUrl": "https://www.buhurtinternational.com/tournaments",
       "events": [
+        {
+          "id": "bi-dame-dacier-2027",
+          "title": "Dame d&#39;Acier 2027",
+          "start": "2027-01-09T00:00:00+01:00",
+          "end": "2027-01-09T23:00:00+01:00",
+          "location": "France",
+          "country": "France",
+          "description": "Buhurt-toernooi in France.",
+          "url": "https://www.buhurtinternational.com/tournament/dame-dacier-2027",
+          "tags": []
+        },
         {
           "id": "bi-bellum-vitudurum",
           "title": "Bellum Vitudurum",

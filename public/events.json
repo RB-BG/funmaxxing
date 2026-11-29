@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T13:58:32.942Z",
+  "updatedAt": "2026-11-29T14:00:17.725Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -9,32 +9,6 @@
       "scene": "utrecht",
       "feedUrl": "https://dbstudio.nl/events/?ical=1",
       "events": [
-        {
-          "id": "17942",
-          "title": "ZALZALA FEST feat. TAQBIR + Defacement + Snake Eater + Resist + Flyssa + Bottled Violence",
-          "start": "2026-11-28T14:00:00+01:00",
-          "end": "2026-11-28T23:00:00+01:00",
-          "location": "dB's, Vlampijpstraat 63, Utrecht",
-          "description": "//www.youtube.com/watch?v=WqeBxeNZREg",
-          "url": "https://dbstudio.nl/event/zalzala-fest-feat-taqbir/",
-          "tags": [
-            "Concert",
-            "Hardcore",
-            "Punk"
-          ]
-        },
-        {
-          "id": "18181",
-          "title": "BALLROOM BLITZ DISCO",
-          "start": "2026-11-28T23:00:00+01:00",
-          "end": "2026-11-29T03:00:00+01:00",
-          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
-          "description": "de 𝗕𝗔𝗟𝗟𝗥𝗢𝗢𝗠 𝗕𝗟𝗜𝗧𝗭. \nVoor cheeky dansers, verloren zielen en mensen met slechte ideeën. Lekkere deunen, zweterige lijven en laat vooral je waardigheid at the door. Ongegeneerde gezelligheid staat buiten kijf! \nHeb je een onbedwingbare drang tot dansen maar zijn er veel te veel puppies…",
-          "url": "https://dbstudio.nl/event/ballroom-blitz-disco/",
-          "tags": [
-            "Ballroom Blitz"
-          ]
-        },
         {
           "id": "18034",
           "title": "Cora Kemperman & de Schuurmachines release party",
@@ -412,6 +386,33 @@
             "Indie Rock",
             "Klassiek"
           ]
+        },
+        {
+          "id": "17916",
+          "title": "THE LEGENDARY PINK DOTS",
+          "start": "2027-02-19T20:00:00+01:00",
+          "end": "2027-02-19T23:00:00+01:00",
+          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
+          "description": "//www.youtube.com/watch?v=2DT1YaYne2k",
+          "url": "https://dbstudio.nl/event/the-legendary-pink-dots/",
+          "tags": [
+            "Concert",
+            "Psychedelic",
+            "spacerock"
+          ]
+        },
+        {
+          "id": "18463",
+          "title": "THE LOVE BUZZ (IR)",
+          "start": "2027-02-24T20:00:00+01:00",
+          "end": "2027-02-24T23:00:00+01:00",
+          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
+          "description": "//www.youtube.com/watch?v=gX-Tk6be05Q",
+          "url": "https://dbstudio.nl/event/dbs-tivolivredenburg-present-the-love-buzz-ir/",
+          "tags": [
+            "Indie Rock",
+            "Pop Punk"
+          ]
         }
       ]
     },
@@ -491,26 +492,6 @@
           "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
           "description": "Tussen kerst en oud en nieuw verruilen we de laatste editie van Diep In De Groef met een gepaste hoeveelheid bloed, zweet en tranen voor Diep In De Kroeg. Ter ere van het robijnen jubileum van Partycentrum de EKKO vieren we het deze keer op een bijzondere manier, namelijk rondom het thema FEEST! En…",
           "url": "https://ekko.nl/event/diep-in-de-kroeg-6/",
-          "tags": []
-        },
-        {
-          "id": "31702",
-          "title": "Club EKKO",
-          "start": "2026-11-28T23:30:00+01:00",
-          "end": "2026-11-29T04:00:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Een nieuwe Club EKKO, met liefde geselecteerd door ons voor jullie (en ons eigen) dansgenot. Dit keer met Ineffekt en Razzmic, die in hun sets het verleden naadloos met de toekomst verweven. Ineffekt Dansvloerfanaticus Ineffekt is niet te omschrijven in één zin. Hij creëert een sound die zowel…",
-          "url": "https://ekko.nl/event/club-ekko-36/",
-          "tags": []
-        },
-        {
-          "id": "29941",
-          "title": "Iron Jinn & Temple Fang",
-          "start": "2026-11-28T20:00:00+01:00",
-          "end": "2026-11-28T22:30:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Verbonden door een rijk heden en verleden in bands als Death Alley en Geishas of Doom en een voorliefde voor geestverruimende, avontuurlijke en vooral diep-psychedelische rock, zullen deze twee bands samen zorgen voor een onvergetelijke avond gitaarmuziek van de bovenste plank en laten horen en…",
-          "url": "https://ekko.nl/event/iron-jinn-temple-fang/",
           "tags": []
         },
         {
@@ -1003,26 +984,6 @@
       "scene": "utrecht",
       "feedUrl": "https://dehelling.nl/agenda",
       "events": [
-        {
-          "id": "helling-the-hillbilly-moonshiners-28-11-2026",
-          "title": "The Hillbilly Moonshiners",
-          "start": "2026-11-28T20:15:00+01:00",
-          "end": "2026-11-28T22:05:00+01:00",
-          "location": "De Helling, Helling 7, Utrecht",
-          "description": "Je favoriete hits in een bruinleren bluegrassjasje",
-          "url": "https://dehelling.nl/agenda/the-hillbilly-moonshiners-28-11-2026/",
-          "tags": []
-        },
-        {
-          "id": "helling-10eurodance-28-11-2026",
-          "title": "10EURODANCE",
-          "start": "2026-11-28T23:30:00+01:00",
-          "end": "2026-11-29T04:00:00+01:00",
-          "location": "De Helling, Helling 7, Utrecht",
-          "description": "Ongegeneerd losgaan op de beste 90's eurodance hits en club bangers",
-          "url": "https://dehelling.nl/agenda/10eurodance-28-11-2026/",
-          "tags": []
-        },
         {
           "id": "helling-metal-sunday-29-11-2026",
           "title": "Metal Sunday",
@@ -1664,86 +1625,6 @@
       "feedUrl": "https://www.podiuminfo.nl/podium/3071/concerten/TivoliVredenburg/Utrecht/",
       "events": [
         {
-          "id": "475126",
-          "title": "Rijck",
-          "start": "2026-11-28T20:00:00+01:00",
-          "end": "2026-11-28T22:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "De Rotterdamse rapper Rijck staat ook wel bekend als ‘de kakker uit de ghetto’. Vanaf jonge leeftijd zocht hij de balans tussen deze twee uitersten, maar pas toen hij zijn dualiteit omarmde, werd Rijck geboren. Op zijn debuut-ep Zó Dan (2025) wist hij meteen de grootste namen uit de Nederlandse…",
-          "url": "https://www.podiuminfo.nl/concert/475126/Rijck/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "452909",
-          "title": "Dawn Brothers",
-          "start": "2026-11-28T20:30:00+01:00",
-          "end": "2026-11-28T22:30:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "De Rotterdamse americanaband Dawn Brothers speelt 50 jaar na dato The Last Waltz, het legendarische afscheidsconcert van The Band waarvan de film (regie: Martin Scorsese) een cultureel ijkpunt werd. Voor deze TivoliVredenburg-editie worden de Dawn Brothers vergezeld door speciale gasten:…",
-          "url": "https://www.podiuminfo.nl/concert/452909/Dawn-Brothers/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "462646",
-          "title": "Alain Clark - Date Night",
-          "start": "2026-11-28T20:30:00+01:00",
-          "end": "2026-11-28T22:30:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Alain Clark nodigt het publiek uit voor 'Date Night', een intieme theatershow waarin muziek en verhaal samenkomen. Alleen met zijn stem en gitaar deelt Clark zijn bekendste nummers en neemt hij de bezoeker mee naar het hart van zijn muziek. Hij vertelt openhartig over zijn persoonlijke reis, de…",
-          "url": "https://www.podiuminfo.nl/concert/462646/Alain-Clark-Date-Night/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "497645",
-          "title": "Poizi",
-          "start": "2026-11-28T20:30:00+01:00",
-          "end": "2026-11-28T22:30:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "POIZI vertegenwoordigt een nieuwe generatie Turkse artiesten die pop, trap en arabesk naadloos combineert. Zijn muziek is gekenmerkt door melodieuze en melancholische songs, waarin thema's als liefdesverdriet, slapeloze nachten en onvergetelijke relaties centraal staan. In nummers zoals 'PERDE',…",
-          "url": "https://www.podiuminfo.nl/concert/497645/Poizi/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "463374",
-          "title": "Stay Away From Dante!",
-          "start": "2026-11-28T20:45:00+01:00",
-          "end": "2026-11-28T22:45:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "stay away from dante! is niet voor één gat te vangen. Hij rapt, zingt en produceert al zijn muziek zelf, maar naast veelzijdig artiest is hij bovenal een verhalenverteller. Of nog beter, een wereldbouwer.\r\n\r\nTijdens zijn show neemt Dante het publiek mee in zijn fantasierijke wereld. Een wereld vol…",
-          "url": "https://www.podiuminfo.nl/concert/463374/Stay-Away-From-Dante!/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "495433",
-          "title": "Park 6",
-          "start": "2026-11-28T22:00:00+01:00",
-          "end": "2026-11-29T00:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Park 6 is de gratis hangout van Utrecht die direct in de weekendsfeer brengt, met een mix van goede muziek, games, videokunst, speciaalbier en cocktails. Het concept nodigt iedereen uit om na een show te blijven hangen, zich op te warmen voor een clubavond, of simpelweg de werkweek af te sluiten.…",
-          "url": "https://www.podiuminfo.nl/concert/495433/Park-6/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "455726",
-          "title": "Housequake: History Of House",
-          "start": "2026-11-28T23:30:00+01:00",
-          "end": "2026-11-29T01:30:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Housequake keert terug met de ‘History of House’ tour, een avond gevuld met de grootste house-knallers van de afgelopen twintig jaar, gemixt met hedendaagse sounds. Roog en Erick E, de legendarische dj's achter Housequake, hebben gemerkt dat zowel hun trouwe achterban als een nieuwe generatie…",
-          "url": "https://www.podiuminfo.nl/concert/455726/Housequake-History-Of-House/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "497287",
-          "title": "Zer00's Heroes",
-          "start": "2026-11-28T23:55:00+01:00",
-          "end": "2026-11-29T01:55:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Zer00’s Heroes brengt bezoekers terug naar de hoogtijdagen van de jaren 2000 tot 2009, een periode vol low rise spijkerbroeken, shutter shades en stoffige Nokia’s. Het evenement viert de vergeten en tijdloze hits van artiesten zoals Britney Spears, 50 Cent, Arctic Monkeys en Avril Lavigne,…",
-          "url": "https://www.podiuminfo.nl/concert/497287/Zer00s-Heroes/TivoliVredenburg/",
-          "tags": []
-        },
-        {
           "id": "474504",
           "title": "Paradox Jazz Orchestra & James Carter",
           "start": "2026-11-29T15:00:00+01:00",
@@ -1912,6 +1793,86 @@
           "description": "Tijdens dit Lunchconcert Jazz speelt HOT Het Orgel Trio het programma Colors of Hendrix. Het trio geeft daarin een akoestische interpretatie aan de muziek van Jimi Hendrix. Centraal staan het samenspel van orgel en de cello van Pau Sofa Masafrets, zonder versterkte gitaren. Op het programma staan…",
           "url": "https://www.podiuminfo.nl/concert/502147/Lunchconcert-Jazz-HOT-Colors-of-Hendrix/TivoliVredenburg/",
           "tags": []
+        },
+        {
+          "id": "499145",
+          "title": "3voor12 Song van het jaar",
+          "start": "2026-12-04T16:00:00+01:00",
+          "end": "2026-12-04T18:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "De bekendmaking van de Song van het Jaar 2026 vindt dit jaar opnieuw plaats in onze Pandora en wordt omlijst met een live-uitzending op 3FM en vijf optredens van artiesten & bands die het geluid van dit jaar bepalen. Tussendoor kun je wat eten of geniet je van onze dj's. Er is een beperkt aantal…",
+          "url": "https://www.podiuminfo.nl/concert/499145/3voor12-Song-van-het-jaar-/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "456766",
+          "title": "Bertolf - Bluefinger Vol. 2",
+          "start": "2026-12-04T20:00:00+01:00",
+          "end": "2026-12-04T22:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "De Nederlandse singer-songwriter Bertolf keert terug naar zijn muzikale roots met bluegrass, het genre waar zijn hart ligt. Na het succesvolle album 'Bluefinger' uit 2023, opgenomen in Nashville met Amerikaanse muzikanten, brengt Bertolf nu 'Bluefinger Volume 2' uit. Dit nieuwe album bevat…",
+          "url": "https://www.podiuminfo.nl/concert/456766/Bertolf-Bluefinger-Vol-2/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "474172",
+          "title": "Froukje",
+          "start": "2026-12-04T20:00:00+01:00",
+          "end": "2026-12-04T22:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "\"Ik ga weer op clubtour!!!! 🫨😍✨En ik kijk daar ZO naar uit. Muziek maken is al heel leuk, maar bij mijn shows komt alles voor mij pas echt tot leven omdat jullie daar zijn. Ik kan niet wachten om deze ‘Kijk Je Naar Mij?’-era samen met jullie te beleven en de nieuwe muziek (jullie kennende)…",
+          "url": "https://www.podiuminfo.nl/concert/474172/Froukje/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "493403",
+          "title": "Nathan Surquin – Ambre",
+          "start": "2026-12-04T20:00:00+01:00",
+          "end": "2026-12-04T22:00:00.000Z",
+          "location": "Muziekhuis, Loevenhoutsedijk 301, Utrecht",
+          "description": "In de serie Nieuwe Jazz, georganiseerd door UJazz, ZenneZ records en TivoliVredenburg, presenteert trombonist en componist Nathan Surquin zijn debuutalbum 'Ambre'. Dit album is een zeer persoonlijke verzameling van door Nathan gecomponeerde stukken, opgedragen aan zijn dochter. Het verhaal achter…",
+          "url": "https://www.podiuminfo.nl/concert/493403/Nathan-Surquin-Ambre/Muziekhuis/",
+          "tags": []
+        },
+        {
+          "id": "495854",
+          "title": "Juwls",
+          "start": "2026-12-04T20:30:00+01:00",
+          "end": "2026-12-04T22:30:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Achter de artiestennaam Juwls gaat de jonge Nederlandse zangeres Julia Horsten schuil, bekend van catchy popnummers zoals Huisje Boompje Feestje, Small Talk en Glow-Up Era. Haar teksten behandelen thema's als liefde, onzekerheid, vriendschap en zelfvertrouwen. Juwls brengt haar groeiende fanbase…",
+          "url": "https://www.podiuminfo.nl/concert/495854/Juwls/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "503296",
+          "title": "Norah Rhodes",
+          "start": "2026-12-04T22:30:00+01:00",
+          "end": "2026-12-05T00:30:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Norah Rhodes maakt dromerige, soms melancholische muziek met persoonlijke verhalen en een kwetsbare toon. Ze begon als kind met pianospelen en bracht als tiener haar eerste single, ‘Fly Away’, uit. Sindsdien verschenen meerdere singles en een debuut-ep. In haar werk zijn invloeden te horen van…",
+          "url": "https://www.podiuminfo.nl/concert/503296/Norah-Rhodes/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "490282",
+          "title": "Joris Voorn, Nicky Elisabeth",
+          "start": "2026-12-04T23:55:00+01:00",
+          "end": "2026-12-05T01:55:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Joris Voorn behoort al jaren tot de absolute top van de internationale house- en technoscene. Met zijn gevoel voor melodie en brede muzikale smaak verovert hij de harten van muziekliefhebbers. De Nederlandse producer en dj staat bekend om zijn zorgvuldig opgebouwde sets, gekenmerkt door sterke en…",
+          "url": "https://www.podiuminfo.nl/concert/490282/Joris-Voorn-Nicky-Elisabeth/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "498051",
+          "title": "Midnight Melodies",
+          "start": "2026-12-04T23:55:00+01:00",
+          "end": "2026-12-05T01:55:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Midnight Melodies keert terug naar Pandora met een onvergetelijke R&B-ervaring in Utrecht en viert het volledige spectrum van het genre. Bezoekers kunnen vanuit volle borst meezingen met de zoetste R&B-lovesongs en losgaan op hun favoriete anthems. Het evenement omvat een mix van tijdloze…",
+          "url": "https://www.podiuminfo.nl/concert/498051/Midnight-Melodies/TivoliVredenburg/",
+          "tags": []
         }
       ]
     },
@@ -1939,6 +1900,16 @@
           "end": "2026-12-02T22:00:00+01:00",
           "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
           "description": "OONGA BOONGA of Cthulhu: 28,000 BC (Beginner Friendly) Wed 2/12 7-10pm at Subcultures @Silver Heron Studios English, Call of Cthulhu Written by Sandy Petersen Call of Cthulhu is a horror fiction role-playing game based on H. P. Lovecraft's story of the same name and the associated Cthulhu Mythos. ᛭…",
+          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
+          "tags": []
+        },
+        {
+          "id": "615143",
+          "title": "D&D 5.5e A request from Zybilna",
+          "start": "2026-12-02T19:00:00+01:00",
+          "end": "2026-12-02T22:00:00+01:00",
+          "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
+          "description": "D&amp;D 5.5e A request from Zybilna Wed 2/12 7-10pm at Subcultures @De Bierkantine English, Dungeons &amp; Dragons 5th Edition Allong the Sword Coast travels a Carnival, entertaining the masses. It has a clear route, going from south to north, apparently looking for something. Even among the…",
           "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
           "tags": []
         },
@@ -2091,7 +2062,32 @@
       "icon": "🃏",
       "scene": "games",
       "feedUrl": "https://www.lab-monkey.nl/wp-json/tribe/events/v1/events",
-      "events": []
+      "events": [
+        {
+          "id": "lab-monkey-23941",
+          "title": "Commander Tuesday",
+          "start": "2026-11-29T18:00:00+01:00",
+          "end": "2026-11-29T23:00:00+01:00",
+          "location": "t Lab, Utrecht",
+          "description": "De gebruikelijke Commander Tuesday bij &#8217;t Lab. &nbsp; Maximaal 44 spelers per event, dus weer er snel bij! Een paar kleine mededelingen: • Kom niet voor eventjes en kom op tijd. Zo ontneem je de beperkte plek van de spelers die wel een hele avond kunnen. • Hoard niet alle ticket maar geef…",
+          "url": "https://www.lab-monkey.nl/event_new/commander-tuesday-254/",
+          "tags": [
+            "Commander"
+          ]
+        },
+        {
+          "id": "lab-monkey-23939",
+          "title": "Weekly Draft",
+          "start": "2026-12-03T19:00:00+01:00",
+          "end": "2026-12-03T23:00:00+01:00",
+          "location": "t Lab, Utrecht",
+          "description": "Elke week kan je bij &#8216;T Lab in Utrecht terecht voor een Booster Draft van de nieuwste Magic the Gathering set. We beginnen stipt om 19:00, dus wees op tijd! Boosterprijzen worden toegekend op basis van je succes op het toernooi. Draft Deelnamekosten: €27,50 We spelen 3 rondes Swiss (je kunt…",
+          "url": "https://www.lab-monkey.nl/event_new/weekly-draft-137/",
+          "tags": [
+            "Draft"
+          ]
+        }
+      ]
     },
     {
       "id": "casual-carnage",
@@ -2212,16 +2208,6 @@
       "feedUrl": "https://www.meetup.com/weighted-dice-board-gaming-community/events/ical/",
       "events": [
         {
-          "id": "weighted-dice-event_316826710",
-          "title": "November Board Gaming Meetup",
-          "start": "2026-11-28T13:00:00+01:00",
-          "end": "2026-11-28T22:00:00+01:00",
-          "location": "Weighted Dice Utrecht, Utrecht",
-          "description": "P\n\nYou can bring your own games or play those brought by others. There are also dozens of games available for us at Het Lab.\nNo need to know the rules to a game beforehand. Usually people are happy to explain the rules.\nFeel free to drop a comment in the event's comments section to look for players…",
-          "url": "https://www.meetup.com/weighted-dice-board-gaming-community/events/316826710/",
-          "tags": []
-        },
-        {
           "id": "weighted-dice-event_317304351",
           "title": "December Board Games Meetup (HOLIDAY GIVE AWAY)",
           "start": "2026-12-12T13:00:00+01:00",
@@ -2277,18 +2263,6 @@
       "scene": "utrecht",
       "feedUrl": "https://www.vechtclub.nl/beton-t/agenda",
       "events": [
-        {
-          "id": "beton-lan-tine-league-of-legends",
-          "title": "LAN-tine: League of Legends",
-          "start": "2026-11-29T00:00:00+01:00",
-          "end": "2026-11-29T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/lan-tine-league-of-legends/",
-          "tags": [
-            "Kantine"
-          ]
-        },
         {
           "id": "beton-cursus-pottenbakken-meerdere-dagen-en-tijden-27",
           "title": "Cursus pottenbakken – meerdere dagen en tijden",
@@ -2519,19 +2493,6 @@
       "scene": "utrecht",
       "feedUrl": "https://clubbasis.nl/events/?ical=1",
       "events": [
-        {
-          "id": "basis-utrecht-10001506-1795906800-1795932000",
-          "title": "BASIS x Aphøtic Invites/ Kevin Makkinga/ nota./ Ornella",
-          "start": "2026-11-28T23:00:00+01:00",
-          "end": "2026-11-29T06:00:00+01:00",
-          "location": "BASIS, Oudegracht aan de Werf 97, Utrecht, 3511 AL, Netherlands",
-          "description": "//www.youtube.com/@basisclubutrecht",
-          "url": "https://clubbasis.nl/event/basis-x-aphotic-invites-kevin-makkinga-nota-ornella/",
-          "tags": [
-            "Hardtechno",
-            "Schranz"
-          ]
-        },
         {
           "id": "basis-utrecht-10001531-1796425200-1796450400",
           "title": "BASIS/ Luca Agnelli/ Jo3y3t/ BP-EM/ Ultimo",
@@ -2952,46 +2913,6 @@
       "scene": "orkest",
       "feedUrl": "https://www.moviesinconcert.nl/index.php?page=concertlist&sorter=datum",
       "events": [
-        {
-          "id": "71808",
-          "title": "The Witcher in Concert",
-          "start": "2026-11-28T20:00:00.000Z",
-          "end": "2026-11-28T23:00:00.000Z",
-          "location": "Rotterdam, Netherlands",
-          "url": "https://www.moviesinconcert.nl/index.php?page=view&id=71808",
-          "description": "The Witcher in Concert is coming to celebrate the 10th anniversary of the critically acclaimed The Witcher 3: Wild Hunt! What better way to commemorate all these years of adventures and monster slaying than through part of the game itself - its music!<BR><BR>The Witcher in Concert will be an innovat",
-          "tags": []
-        },
-        {
-          "id": "73286",
-          "title": "The Epic Music of Lord of the Rings, The Hobbit & The Rings of Power",
-          "start": "2026-11-28T20:00:00.000Z",
-          "end": "2026-11-28T23:00:00.000Z",
-          "location": "Leiden, Netherlands",
-          "url": "https://www.moviesinconcert.nl/index.php?page=view&id=73286",
-          "description": "The Hobbits are coming! Experience The Lord of the Rings, The Hobbit and The Rings of Power in Concert – presented by a star guest from the films! Enjoy the unique music worlds of J.R.R. Tolkien in a magnificent concert featuring world-class star soloists, the voice of legendary Saruman actor",
-          "tags": []
-        },
-        {
-          "id": "74796",
-          "title": "The music of Hans Zimmer & Others",
-          "start": "2026-11-28T20:00:00.000Z",
-          "end": "2026-11-28T23:00:00.000Z",
-          "location": "Leiden, Netherlands",
-          "url": "https://www.moviesinconcert.nl/index.php?page=view&id=74796",
-          "description": "&laquo; The Lion King &raquo; , &laquo; Dune &raquo;, &laquo; Top Gun &raquo;, &laquo; Pirates of the Caribbean &raquo;, &laquo; Gladiator &raquo;, &laquo; The Dark Knight &raquo;, &laquo; Man of Steel &raquo;, &laquo; Spiderman &raquo;, &laquo; Inception &raquo;, &laquo; Interstellar &raquo;, &laqu",
-          "tags": []
-        },
-        {
-          "id": "79436",
-          "title": "Royaal",
-          "start": "2026-11-28T20:00:00.000Z",
-          "end": "2026-11-28T23:00:00.000Z",
-          "location": "Tilburg, Netherlands",
-          "url": "https://www.moviesinconcert.nl/index.php?page=view&id=79436",
-          "description": "With ROYAAL, the Euregio Youth Orchestra presents a program full of grandeur and lavish imagination. The young musicians take the audience to royal courts, fairytale palaces, and mythical realms.<BR>The concert opens with the festive coronation march Orb and Sceptre by William Walton, written for th",
-          "tags": []
-        },
         {
           "id": "71807",
           "title": "The Witcher in Concert",
@@ -5757,7 +5678,7 @@
         },
         {
           "id": "bi-bellum-vitudurum",
-          "title": "Bellum Vitudurum",
+          "title": "Bellum Vitudurum 2027",
           "start": "2027-08-28T00:00:00+02:00",
           "end": "2027-08-28T23:00:00+02:00",
           "location": "Switzerland",
@@ -5768,7 +5689,7 @@
         },
         {
           "id": "bi-granit-cup",
-          "title": "Granit-Cup",
+          "title": "Granit-Cup 2027",
           "start": "2027-08-07T00:00:00+02:00",
           "end": "2027-08-07T23:00:00+02:00",
           "location": "Austria",

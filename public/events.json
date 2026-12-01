@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T16:41:03.387Z",
+  "updatedAt": "2026-12-01T23:34:47.473Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -222,6 +222,19 @@
           ]
         },
         {
+          "id": "18890",
+          "title": "IndieRockFest 2027",
+          "start": "2027-01-09T19:30:00+01:00",
+          "end": "2027-01-10T00:00:00+01:00",
+          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
+          "description": "ongepolijste alternatieve rock",
+          "url": "https://dbstudio.nl/event/indierockfest-2027/",
+          "tags": [
+            "Indie Rock",
+            "Indierock"
+          ]
+        },
+        {
           "id": "17721",
           "title": "Boppin' the Rock presents THE SPUNYBOYS (Fr) + Jumpin' Jiri & the Blue Boys",
           "start": "2027-01-10T16:00:00+01:00",
@@ -362,6 +375,20 @@
           ]
         },
         {
+          "id": "18882",
+          "title": "CERVUS Release Party + Killerwives + Desert Colossus",
+          "start": "2027-02-13T19:00:00+01:00",
+          "end": "2027-02-13T23:00:00+01:00",
+          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
+          "description": "//www.youtube.com/watch?v=0xkmPOerY-Q",
+          "url": "https://dbstudio.nl/event/cervus-release-party-killerwives-desert-colossus/",
+          "tags": [
+            "Desert Rock",
+            "Doom",
+            "Stoner"
+          ]
+        },
+        {
           "id": "17956",
           "title": "GET WELL SOON (DE)",
           "start": "2027-02-16T20:00:00+01:00",
@@ -388,33 +415,6 @@
             "Psychedelic",
             "spacerock"
           ]
-        },
-        {
-          "id": "18463",
-          "title": "THE LOVE BUZZ (IR)",
-          "start": "2027-02-24T20:00:00+01:00",
-          "end": "2027-02-24T23:00:00+01:00",
-          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
-          "description": "//www.youtube.com/watch?v=gX-Tk6be05Q",
-          "url": "https://dbstudio.nl/event/dbs-tivolivredenburg-present-the-love-buzz-ir/",
-          "tags": [
-            "Indie Rock",
-            "Pop Punk"
-          ]
-        },
-        {
-          "id": "18290",
-          "title": "LIONSTORM",
-          "start": "2027-02-26T20:00:00+01:00",
-          "end": "2027-02-26T23:00:00+01:00",
-          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
-          "description": "//www.youtube.com/watch?v=cEIFichJl0g",
-          "url": "https://dbstudio.nl/event/18290/",
-          "tags": [
-            "Industrial",
-            "Queer",
-            "Queercore"
-          ]
         }
       ]
     },
@@ -426,6 +426,26 @@
       "scene": "utrecht",
       "feedUrl": "https://ekko.nl/wp-json/wp/v2/event",
       "events": [
+        {
+          "id": "32439",
+          "title": "Club Weeb",
+          "start": "2026-12-06T19:00:00+01:00",
+          "end": "2026-12-06T23:59:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Welkom bij de kersteditie van Club Weeb: een dansavond voor weebs, met exclusieve focus op Japanse popmuziek en anime. Deze keer met happy hardcore producer LaXal, Vocaloid-producer Levia en exclusieve anime-sets van Kuro, Yakkaiser en het Club Weeb DJ Team. Van anime in de bioscoop tot J-pop in…",
+          "url": "https://ekko.nl/event/club-weeb/",
+          "tags": []
+        },
+        {
+          "id": "32770",
+          "title": "Woody Grooves",
+          "start": "2027-04-24T20:00:00+02:00",
+          "end": "2027-04-24T22:30:00+02:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Woody Grooves is een Utrechtse formatie die muzikaal niet graag binnen de lijntjes kleurt. De rode draad in hun muziek is het maatschappelijke engagement, dat in verschillende vormen terugkomt in hun songs als een sonische samensmelting van Doe Maar, IJSLAND en Green Day. Ook buiten het podium…",
+          "url": "https://ekko.nl/event/woody-grooves/",
+          "tags": []
+        },
         {
           "id": "32214",
           "title": "Diep in de Groef 3voor12 Song van het Jaar",
@@ -707,16 +727,6 @@
           "tags": []
         },
         {
-          "id": "32439",
-          "title": "Club Weeb",
-          "start": "2026-12-06T19:00:00+01:00",
-          "end": "2026-12-06T23:59:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Welkom bij de kersteditie van Club Weeb: een dansavond voor weebs, met exclusieve focus op Japanse popmuziek en anime. Deze keer met happy hardcore producer LaXal, Vocaloid-producer Levia en exclusieve anime-sets van Kuro, Yakkaiser en het Club Weeb DJ Team. Van anime in de bioscoop tot J-pop in…",
-          "url": "https://ekko.nl/event/club-weeb/",
-          "tags": []
-        },
-        {
           "id": "31886",
           "title": "Eosine",
           "start": "2027-03-10T20:30:00+01:00",
@@ -987,16 +997,6 @@
       "feedUrl": "https://dehelling.nl/agenda",
       "events": [
         {
-          "id": "helling-tophouse-support-raynes-30-11-2026",
-          "title": "Tophouse + support Raynes",
-          "start": "2026-11-30T20:00:00+01:00",
-          "end": "2026-11-30T23:00:00+01:00",
-          "location": "De Helling, Helling 7, Utrecht",
-          "description": "Moderne troubadours steken folk en bluegrass in een poppy houthakkersjasje",
-          "url": "https://dehelling.nl/agenda/tophouse-support-raynes-30-11-2026/",
-          "tags": []
-        },
-        {
           "id": "helling-spktr-03-12-2026",
           "title": "SPKtR",
           "start": "2026-12-03T20:45:00+01:00",
@@ -1194,6 +1194,16 @@
           "location": "De Helling, Helling 7, Utrecht",
           "description": "Psychedelic New Years Revolution",
           "url": "https://dehelling.nl/agenda/psychedelic-grateful-punks-new-years-revolution-15-01-2027/",
+          "tags": []
+        },
+        {
+          "id": "helling-hiz-ya-wiz-16-01-2027",
+          "title": "Hiz Ya Wiz",
+          "start": "2027-01-16T23:00:00+01:00",
+          "end": "2027-01-17T05:00:00+01:00",
+          "location": "De Helling, Helling 7, Utrecht",
+          "description": "Arabic pop and dance all night: ’90s singalongs, today’s hits and dabke",
+          "url": "https://dehelling.nl/agenda/hiz-ya-wiz-16-01-2027/",
           "tags": []
         },
         {
@@ -1617,36 +1627,6 @@
       "feedUrl": "https://www.podiuminfo.nl/podium/3071/concerten/TivoliVredenburg/Utrecht/",
       "events": [
         {
-          "id": "495434",
-          "title": "Het Danspaleis is jarig!",
-          "start": "2026-11-30T14:00:00+01:00",
-          "end": "2026-11-30T16:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Het Danspaleis viert zijn 15-jarig jubileum met een ouderwets gezellige dansmiddag, speciaal gericht op ouderen en iedereen die van swingen houdt. Met de missie om ouderen vitaal en betrokken te houden, gebruikt Het Danspaleis muziek als een magisch middel om mensen te verbinden en te activeren.…",
-          "url": "https://www.podiuminfo.nl/concert/495434/Het-Danspaleis-is-jarig!/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "465330",
-          "title": "Paris Paloma",
-          "start": "2026-11-30T20:00:00+01:00",
-          "end": "2026-11-30T22:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Paris Paloma komt met haar grootste headline shows in Nederland tot nu toe. Met haar krachtige stem, filmische producties en indrukwekkende storytelling weet ze wereldwijd een groeiend publiek te raken.\r\n\r\nNa het wereldwijde succes van “Labour” en haar veelgeprezen debuutalbum Cacophony luidt Paris…",
-          "url": "https://www.podiuminfo.nl/concert/465330/Paris-Paloma/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "467743",
-          "title": "Tori Kelly - God Must Really Love Me Europe Tour",
-          "start": "2026-11-30T20:00:00+01:00",
-          "end": "2026-11-30T22:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "De soulvolle Amerikaanse popzangeres Tori Kelly kreeg vorig jaar veel nieuwe Europese fans als voorprogramma van Ed Sheeran. Sinds haar debuutalbum 'Unbreakable Smile' is ze al populair in haar thuisland. Kelly maakt een aanstekelijke mix van r&b, soul, pop en gospel, met invloeden van Mary Mary,…",
-          "url": "https://www.podiuminfo.nl/concert/467743/Tori-Kelly-God-Must-Really-Love-Me-Europe-Tour/TivoliVredenburg/",
-          "tags": []
-        },
-        {
           "id": "462683",
           "title": "Chuck Prophet & The Amsterdam String Ensemble",
           "start": "2026-12-02T20:30:00+01:00",
@@ -1865,6 +1845,36 @@
           "description": "Göksel beweegt zich al jaren op het snijvlak van melancholie en elegantie. Haar nummers klinken alsof ze rechtstreeks uit de nacht van Istanbul zijn geplukt: weemoedig, stijlvol en met een subtiele spanning die diep raakt zonder overdreven te zijn. Waar veel Turkse popmuziek neigt naar drama, zoekt…",
           "url": "https://www.podiuminfo.nl/concert/473654/Goksel/TivoliVredenburg/",
           "tags": []
+        },
+        {
+          "id": "499308",
+          "title": "Park 6",
+          "start": "2026-12-05T22:30:00+01:00",
+          "end": "2026-12-06T00:30:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Park 6 is een gratis hangout in Utrecht, ideaal om in de weekendsfeer te komen. Bezoekers kunnen er genieten van goede muziek, vrienden uitdagen aan de tafeltennistafel of andere spellen spelen. Het is een laagdrempelige plek om na een show te blijven hangen, je op te warmen voor een clubnight, of…",
+          "url": "https://www.podiuminfo.nl/concert/499308/Park-6/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "499511",
+          "title": "MOTIV: Moody Mehran, Kara Okay, CVNTS & more",
+          "start": "2026-12-05T23:55:00+01:00",
+          "end": "2026-12-06T01:55:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Het MOTIV-collectief keert terug, al twee jaar een invloedrijke factor in de hardhouse scene met hun focus op pure, energieke dansvloermuziek. Deze avond brengt alles samen waar MOTIV voor staat, met onder meer een twee uur durende back-to-back set van Moody Mehran en Kara Okay. Moody Mehran staat…",
+          "url": "https://www.podiuminfo.nl/concert/499511/MOTIV-Moody-Mehran-Kara-Okay-CVNTS-more/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "499512",
+          "title": "Wasserette december",
+          "start": "2026-12-05T23:55:00+01:00",
+          "end": "2026-12-06T01:55:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "In december wordt de Ronda-zaal opnieuw omgetoverd met tropische klanken, met een levendige mix van Dancehall, Afro, R&B, Latin en meer. Bezoekers kunnen zich opmaken voor een avond vol energieke danspasjes en onvergetelijke ritmes. Het event belooft een bruisende sfeer waarin verschillende…",
+          "url": "https://www.podiuminfo.nl/concert/499512/Wasserette-december/TivoliVredenburg/",
+          "tags": []
         }
       ]
     },
@@ -2007,11 +2017,11 @@
         },
         {
           "id": "615187",
-          "title": "The Sunken Lair, A D&D 5th (2014) edition one shot",
+          "title": "The Sunken Lair, A 4th Level D&D 5th (2014) edition one shot",
           "start": "2026-12-16T19:00:00+01:00",
           "end": "2026-12-16T22:00:00+01:00",
           "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
-          "description": "The Sunken Lair, A D&amp;D 5th (2014) edition one shot Wed 16/12 7-10pm at Subcultures @De Bierkantine English, Dungeons &amp; Dragons 5th Edition Note: This will be the first time this player has ever DM'ed. So expect this one shot to be average at best. Captain Shipbeard unfortunately has not…",
+          "description": "The Sunken Lair, A 4th Level D&amp;D 5th (2014) edition one shot Wed 16/12 7-10pm at Subcultures @De Bierkantine English, Dungeons &amp; Dragons 5th Edition Note: This will be the first time this player has ever DM'ed. So expect this one shot to be average at best. Captain Shipbeard unfortunately…",
           "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
           "tags": []
         },
@@ -2085,6 +2095,18 @@
           "url": "https://www.lab-monkey.nl/event_new/weekly-draft-137/",
           "tags": [
             "Draft"
+          ]
+        },
+        {
+          "id": "lab-monkey-11402",
+          "title": "Ladies Knight",
+          "start": "2026-12-08T19:00:00+01:00",
+          "end": "2026-12-08T23:00:00+01:00",
+          "location": "t Lab, Utrecht",
+          "description": "Zin om Magic te spelen met andere vrouwen+? Voelt het weleens intimiderend of wat ongemakkelijk om de enige niet-man aan tafel te zijn? Kom dan naar Ladies Knight! We spelen allerlei formaten, zoals limited (Draft/Sealed), Commander en Jumpstart. Geen idee hoe het moet? Maakt niks uit, we leren het…",
+          "url": "https://www.lab-monkey.nl/event_new/ladiesknight-2023/",
+          "tags": [
+            "Ladies'(K)night"
           ]
         }
       ]
@@ -2302,6 +2324,101 @@
             "Film",
             "Kantine"
           ]
+        },
+        {
+          "id": "beton-lieve-goede-synthpunk",
+          "title": "Lieve Goede Synthpunk",
+          "start": "2026-12-05T00:00:00+01:00",
+          "end": "2026-12-05T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/lieve-goede-synthpunk/",
+          "tags": [
+            "Muziek",
+            "Kantine"
+          ]
+        },
+        {
+          "id": "beton-gentle-yoga-5",
+          "title": "Gentle Yoga",
+          "start": "2026-12-06T00:00:00+01:00",
+          "end": "2026-12-06T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/gentle-yoga-5/",
+          "tags": [
+            "Gratis",
+            "Workshop",
+            "Kantine"
+          ]
+        },
+        {
+          "id": "beton-fieb-x-bakkerij-kadet-wijnproeverij",
+          "title": "Fieb x bakkerij Kadet wijnproeverij",
+          "start": "2026-12-06T00:00:00+01:00",
+          "end": "2026-12-06T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/fieb-x-bakkerij-kadet-wijnproeverij/",
+          "tags": [
+            "Eten / Drinken",
+            "Kantine"
+          ]
+        },
+        {
+          "id": "beton-cursus-pottenbakken-meerdere-dagen-en-tijden-28",
+          "title": "Cursus pottenbakken – meerdere dagen en tijden",
+          "start": "2026-12-07T00:00:00+01:00",
+          "end": "2026-12-07T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/cursus-pottenbakken-meerdere-dagen-en-tijden-28/",
+          "tags": [
+            "Workshop",
+            "Vechtclub XL"
+          ]
+        },
+        {
+          "id": "beton-schilderles-diverse-dagen-48",
+          "title": "Schilderles – diverse dagen",
+          "start": "2026-12-07T00:00:00+01:00",
+          "end": "2026-12-07T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/schilderles-diverse-dagen-48/",
+          "tags": [
+            "Kunst",
+            "Workshop",
+            "Vechtclub XL"
+          ]
+        },
+        {
+          "id": "beton-robotics-lessen-voor-kinderen-diverse-dagen-33",
+          "title": "Robotics lessen voor kinderen – diverse dagen",
+          "start": "2026-12-07T00:00:00+01:00",
+          "end": "2026-12-07T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/robotics-lessen-voor-kinderen-diverse-dagen-33/",
+          "tags": [
+            "Kinderen",
+            "Workshop",
+            "Vechtclub XL"
+          ]
+        },
+        {
+          "id": "beton-beton-gieten-diverse-dagen-50",
+          "title": "Beton gieten – diverse dagen",
+          "start": "2026-12-07T00:00:00+01:00",
+          "end": "2026-12-07T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/beton-gieten-diverse-dagen-50/",
+          "tags": [
+            "Kunst",
+            "Workshop",
+            "Vechtclub XL"
+          ]
         }
       ]
     },
@@ -2313,6 +2430,16 @@
       "scene": "utrecht",
       "feedUrl": "https://acu.nl/events/feed/",
       "events": [
+        {
+          "id": "acu-20261219-quatsch-2",
+          "title": "Quatsch",
+          "start": "2026-12-19T00:00:00+01:00",
+          "end": "2026-12-19T00:00:00+01:00",
+          "location": "ACU, Voorstraat 71, Utrecht",
+          "description": "December 19th. Queerfuif. Het is weer tijd voor queer Quatsch. Met elektrieke muziek, pogo pop en brisante beats van oa DJ Blauwbaard om onzinnig van uit je plaat te gaan. Bipsig. Baldadig. Parlez-Vous poespas? C’est Quatsch!",
+          "url": "https://acu.nl/events/20261219/quatsch-2",
+          "tags": []
+        },
         {
           "id": "acu-20270108-mo-kush-band-fit-ebaa-monther",
           "title": "Mo& kush band fit Ebaa Monther",
@@ -2389,7 +2516,7 @@
           "start": "2026-12-31T00:00:00+01:00",
           "end": "2026-12-31T00:00:00+01:00",
           "location": "ACU, Voorstraat 71, Utrecht",
-          "description": "December 31st. Queer NYE party. More news coming soon…",
+          "description": "December 31st. Queer NYE party. Be Gay Do Crime is BACK at ACU this New Years, for our very own Queer party. “Be Gay Do NYE” NO dress codes, NO judgement, just hot queer vibes, 3 iconic DJ’s and a New Years Party to remember. Shake your ass off to a mix of upbeat techno,...",
           "url": "https://acu.nl/events/20261231/be-gay-do-nye",
           "tags": []
         },
@@ -2401,16 +2528,6 @@
           "location": "ACU, Voorstraat 71, Utrecht",
           "description": "April 23rd. (cunty techno, roze trap, activist drum-’n-bass, glitterpunk). Marije Bruinsma is een activistische techno-cultleider en zelfbenoemd popicoon. Een kruising tussen Charli xcx en Brigitte Kaandorp met een klein vleugje Famke Louise. Maar dan nog rebelser. Met nummers als ‘Ieuw een…",
           "url": "https://acu.nl/events/20270423/marije-bruinsma-album-release-show",
-          "tags": []
-        },
-        {
-          "id": "acu-20261213-happy-acab-day-matinee",
-          "title": "Happy ACAB Day Matinee",
-          "start": "2026-12-13T00:00:00+01:00",
-          "end": "2026-12-13T00:00:00+01:00",
-          "location": "ACU, Voorstraat 71, Utrecht",
-          "description": "December 13th. Holocausts / Homunculoid / Flyssa. Yay it´s almost ACAB DAY! Come to this matinee to celebrate with: Holocausts (crust punk) Antzionist Chaos Punk from Occupied Palestine We stand against the Cynical Use of the Jewish Holocaust in order Weaponise it and justify Occupation,…",
-          "url": "https://acu.nl/events/20261213/happy-acab-day-matinee",
           "tags": []
         }
       ]
@@ -2650,6 +2767,19 @@
           ]
         },
         {
+          "id": "basis-utrecht-10001550-1802559600-1802584800",
+          "title": "BASIS/ DJ GUESTLIST/ DEZART/ JOKESONYOU/ SUTEFU",
+          "start": "2027-02-13T23:00:00+01:00",
+          "end": "2027-02-14T06:00:00+01:00",
+          "location": "BASIS, Oudegracht aan de Werf 97, Utrecht, 3511 AL, Netherlands",
+          "description": "//www.youtube.com/@basisclubutrecht",
+          "url": "https://clubbasis.nl/event/basis-dj-guestlist-dezart-jokesonyou-sutefu/",
+          "tags": [
+            "Bounce",
+            "Trance"
+          ]
+        },
+        {
           "id": "basis-utrecht-10001545-1803078000-1803103200",
           "title": "BASIS/ Kara Okay All Night Long",
           "start": "2027-02-19T23:00:00+01:00",
@@ -2791,6 +2921,16 @@
           "location": "Fort Vechten, Utrecht",
           "description": "Check hier alle info (tickets & line-up) over Geheime Liefde 2027. Dit festival vindt plaats op 1 & 8 mei op Fort Vechten (Utrecht).",
           "url": "https://festivalfans.nl/event/geheime-liefde/",
+          "tags": []
+        },
+        {
+          "id": "soenda-festival",
+          "title": "Soenda Festival",
+          "start": "2027-05-29T12:00:00+00:00",
+          "end": "2027-05-29T12:00:00+00:00",
+          "location": "Ruigenhoekse Polder, Utrecht",
+          "description": "Soenda Festival viert weer feest op 29 mei 2027. Lees op deze pagina alles over de ticketprijzen en de line-up.",
+          "url": "https://festivalfans.nl/event/soenda-festival/",
           "tags": []
         },
         {
@@ -4666,7 +4806,7 @@
         },
         {
           "id": "larp-2361-seven-realms-08",
-          "title": "Seven Realms: 08",
+          "title": "Seven Realms 08: Zand, Zweet en Zelfoverschatting",
           "start": "2027-04-09T00:00:00+02:00",
           "end": "2027-04-11T23:59:00+02:00",
           "location": "Buitencentrum De Voshaar, Oude Boekelerdijk 40 Enschede",
@@ -5747,6 +5887,19 @@
           "location": "Lorentzweg 26 &#8211; Groot-Ammers, Groot-Ammers (Zuid-Holland)",
           "description": "Meer informatie volgt!",
           "url": "https://brommerritten.nl/ritten/cavemenrit-groot-ammers/",
+          "tags": [
+            "Bromfiets"
+          ],
+          "country": "Nederland"
+        },
+        {
+          "id": "brommerritten-nl-943",
+          "title": "Brommertoertocht “de Ienpitter” Bontebok",
+          "start": "2027-06-26T09:00:00+02:00",
+          "end": "2027-06-26T17:00:00+02:00",
+          "location": "Eerste Compagnonsweg 11A Bontebok, Bontebok (Friesland)",
+          "description": "Op zaterdag 26 juni 2027 organiseert de Klassike brommertoerklup ‘de Ienpitter’ hun jaarlijkse toertocht in het prachtige Bontebok en omstreken. Een bepijlde route in onze mooie noordelijke omgeving van circa 80 kilometer. Bezemwagen is aanwezig. Kosten € 8,00 inclusief kop koffie met koek, en een…",
+          "url": "https://brommerritten.nl/ritten/brommertoertocht-de-ienpitter-bontebok/",
           "tags": [
             "Bromfiets"
           ],

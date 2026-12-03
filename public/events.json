@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T23:34:47.473Z",
+  "updatedAt": "2026-12-03T04:43:12.387Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -9,20 +9,6 @@
       "scene": "utrecht",
       "feedUrl": "https://dbstudio.nl/events/?ical=1",
       "events": [
-        {
-          "id": "16800",
-          "title": "DŸSE (D) + Jättebra",
-          "start": "2026-12-02T20:00:00+01:00",
-          "end": "2026-12-02T23:00:00+01:00",
-          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
-          "description": "//www.youtube.com/watch?v=fZ3fIMuz7gw",
-          "url": "https://dbstudio.nl/event/dyse-d/",
-          "tags": [
-            "Noise",
-            "Postrock",
-            "Punk"
-          ]
-        },
         {
           "id": "17774",
           "title": "A FOREST OF STARS (UK) + Nemorous (UK)",
@@ -39,8 +25,8 @@
         {
           "id": "17835",
           "title": "SPITE HOUSE (CAN) + Prize Horse (US) + Feverchild (BE)",
-          "start": "2026-12-04T08:00:00+01:00",
-          "end": "2026-12-04T20:00:00+01:00",
+          "start": "2026-12-04T19:30:00+01:00",
+          "end": "2026-12-04T23:00:00+01:00",
           "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
           "description": "//www.youtube.com/watch?v=a7nvVmQpWfE",
           "url": "https://dbstudio.nl/event/dbs-tivolivredenburg-present-spite-house-can-prize-horse-us-feverchild-be/",
@@ -415,6 +401,19 @@
             "Psychedelic",
             "spacerock"
           ]
+        },
+        {
+          "id": "18463",
+          "title": "THE LOVE BUZZ (IR)",
+          "start": "2027-02-24T20:00:00+01:00",
+          "end": "2027-02-24T23:00:00+01:00",
+          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
+          "description": "//www.youtube.com/watch?v=gX-Tk6be05Q",
+          "url": "https://dbstudio.nl/event/dbs-tivolivredenburg-present-the-love-buzz-ir/",
+          "tags": [
+            "Indie Rock",
+            "Pop Punk"
+          ]
         }
       ]
     },
@@ -426,6 +425,26 @@
       "scene": "utrecht",
       "feedUrl": "https://ekko.nl/wp-json/wp/v2/event",
       "events": [
+        {
+          "id": "32818",
+          "title": "Omroep EKKO: YOSHI",
+          "start": "2026-12-17T17:00:00+01:00",
+          "end": "2026-12-17T18:00:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Onder de noemer Omroep EKKO nemen wij eens per maand de digitale radiogolven van Stranded FM over voor een uur gevuld met door ons geselecteerd talent. Zo komen in dit plezante uurtje radio opkomende dj’s uit onze dj-course voorbij, of hoor je een uur gewijd aan een van onze clubavonden of…",
+          "url": "https://ekko.nl/event/omroep-ekko-yoshi/",
+          "tags": []
+        },
+        {
+          "id": "32214",
+          "title": "Diep in de Groef 3voor12 Song van het Jaar",
+          "start": "2026-12-04T23:30:00+01:00",
+          "end": "2026-12-05T03:30:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Deze editie dopen we Diep in de Groef om tot de afterparty van de 3voor12 Song van het Jaar, die ’s avonds wordt gevierd in TivoliVredenburg. Wie er wint weten we nog niet, maar vast staat dat de dj’s de hele nacht de beste tracks van 2026 zullen draaien. Op vertoon van je ticket voor de Song van…",
+          "url": "https://ekko.nl/event/diep-in-de-groef-237/",
+          "tags": []
+        },
         {
           "id": "32439",
           "title": "Club Weeb",
@@ -444,16 +463,6 @@
           "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
           "description": "Woody Grooves is een Utrechtse formatie die muzikaal niet graag binnen de lijntjes kleurt. De rode draad in hun muziek is het maatschappelijke engagement, dat in verschillende vormen terugkomt in hun songs als een sonische samensmelting van Doe Maar, IJSLAND en Green Day. Ook buiten het podium…",
           "url": "https://ekko.nl/event/woody-grooves/",
-          "tags": []
-        },
-        {
-          "id": "32214",
-          "title": "Diep in de Groef 3voor12 Song van het Jaar",
-          "start": "2026-12-04T23:30:00+01:00",
-          "end": "2026-12-05T03:30:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Deze editie dopen we Diep in de Groef om tot de afterparty van de 3voor12 Song van het Jaar, die ’s avonds wordt gevierd in TivoliVredenburg. Wie er wint weten we nog niet, maar vast staat dat de dj’s de hele nacht de beste tracks van 2026 zullen draaien. Op vertoon van je ticket voor de Song van…",
-          "url": "https://ekko.nl/event/diep-in-de-groef-237/",
           "tags": []
         },
         {
@@ -494,16 +503,6 @@
           "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
           "description": "Sarah Julia maakt gelaagde indiefolk waarin tederheid en persoonlijke verhalen centraal staan. De twee zussen schrijven vanuit hun gedeelde jeugd en brengen intieme thema’s als liefde, verlies en familie samen in warme harmonieën en dagboekachtige teksten. Met hun tweede EP ‘Only Making It Worse’…",
           "url": "https://ekko.nl/event/sarah-julia-1/",
-          "tags": []
-        },
-        {
-          "id": "31638",
-          "title": "Evanora Unlimited",
-          "start": "2026-12-02T20:00:00+01:00",
-          "end": "2026-12-02T23:00:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Evanora Unlimited is het muzikale universum van de in Oakland geboren en in Kroatië gevestigde artiest Orion Ohana. Verwacht een onvoorspelbare mix van experimentele pop, noise, elektronica en industriële beats, verpakt in een wereld waarin muziek, film, mode en performance samenkomen. Met releases…",
-          "url": "https://ekko.nl/event/evanora-unlimited/",
           "tags": []
         },
         {
@@ -1077,13 +1076,13 @@
           "tags": []
         },
         {
-          "id": "helling-the-smiths-presumably-12-12-2026",
-          "title": "The Smiths Presumably",
+          "id": "helling-the-smiths-presumably-alternative-80s-12-12-2026",
+          "title": "The Smiths Presumably + Alternative 80’s",
           "start": "2026-12-12T20:30:00+01:00",
           "end": "2026-12-12T22:15:00+01:00",
           "location": "De Helling, Helling 7, Utrecht",
           "description": "Smiths-tributeband met internationale reputatie",
-          "url": "https://dehelling.nl/agenda/the-smiths-presumably-12-12-2026/",
+          "url": "https://dehelling.nl/agenda/the-smiths-presumably-alternative-80s-12-12-2026/",
           "tags": []
         },
         {
@@ -1379,7 +1378,7 @@
         {
           "id": "helling-ripe-26-02-2027",
           "title": "Ripe",
-          "start": "2027-02-26T20:15:00+01:00",
+          "start": "2027-02-26T20:00:00+01:00",
           "end": "2027-02-26T23:00:00+01:00",
           "location": "De Helling, Helling 7, Utrecht",
           "description": "Funky partymachine met conservatorium-chops en kelderklasse-teamspirit ",
@@ -1427,13 +1426,13 @@
           "tags": []
         },
         {
-          "id": "helling-turn-the-dice-iii-parra-dice-13-03-2027",
-          "title": "Turn The Dice III – PARRA.DICE",
+          "id": "helling-turn-the-dice-iii-parra-dice-kymara-cafe-fataal-13-03-2027",
+          "title": "Turn The Dice III – PARRA.DICE + Kymara + Café Fataal",
           "start": "2027-03-13T19:20:00+01:00",
           "end": "2027-03-13T22:00:00+01:00",
           "location": "De Helling, Helling 7, Utrecht",
           "description": "Dans alle genres, kaders en hokjes van je af ",
-          "url": "https://dehelling.nl/agenda/turn-the-dice-iii-parra-dice-13-03-2027/",
+          "url": "https://dehelling.nl/agenda/turn-the-dice-iii-parra-dice-kymara-cafe-fataal-13-03-2027/",
           "tags": []
         },
         {
@@ -1557,6 +1556,16 @@
           "tags": []
         },
         {
+          "id": "helling-the-doors-alive-20-05-2027",
+          "title": "The Doors Alive",
+          "start": "2027-05-20T20:15:00+02:00",
+          "end": "2027-05-20T23:00:00+02:00",
+          "location": "De Helling, Helling 7, Utrecht",
+          "description": "‘s Werelds beste Doors-tribute brengt de mythe weer tot leven ",
+          "url": "https://dehelling.nl/agenda/the-doors-alive-20-05-2027/",
+          "tags": []
+        },
+        {
           "id": "helling-quentyn-05-06-2027",
           "title": "Quentyn",
           "start": "2027-06-05T20:15:00+02:00",
@@ -1626,16 +1635,6 @@
       "scene": "utrecht",
       "feedUrl": "https://www.podiuminfo.nl/podium/3071/concerten/TivoliVredenburg/Utrecht/",
       "events": [
-        {
-          "id": "462683",
-          "title": "Chuck Prophet & The Amsterdam String Ensemble",
-          "start": "2026-12-02T20:30:00+01:00",
-          "end": "2026-12-02T22:30:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "De Amerikaanse zanger en gitarist Chuck Prophet heeft zich sinds 1990, na zijn periode in Green on Red, ontwikkeld tot een all-american rocker. Zijn stijl wordt vaak vergeleken met die van Tom Petty, Alex Chilton en John Mellencamp. Tijdens een speciale Europese tour treedt Prophet op met de…",
-          "url": "https://www.podiuminfo.nl/concert/462683/Chuck-Prophet-The-Amsterdam-String-Ensemble/TivoliVredenburg/",
-          "tags": []
-        },
         {
           "id": "500525",
           "title": "Patra",
@@ -1875,6 +1874,16 @@
           "description": "In december wordt de Ronda-zaal opnieuw omgetoverd met tropische klanken, met een levendige mix van Dancehall, Afro, R&B, Latin en meer. Bezoekers kunnen zich opmaken voor een avond vol energieke danspasjes en onvergetelijke ritmes. Het event belooft een bruisende sfeer waarin verschillende…",
           "url": "https://www.podiuminfo.nl/concert/499512/Wasserette-december/TivoliVredenburg/",
           "tags": []
+        },
+        {
+          "id": "472083",
+          "title": "Nu Art Orchestra feat. Anna Webber - Juno",
+          "start": "2026-12-06T15:00:00+01:00",
+          "end": "2026-12-06T17:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "In december 2026 presenteert het Nu Art Orchestra een speciale concertreeks, met als centrale gast de Canadese saxofonist, fluitist en componist Anna Webber. Dit project, getiteld 'Juno', richt zich op het werk van vrouwelijke jazzcomponisten en belooft een unieke muzikale ervaring. Het Nu Art…",
+          "url": "https://www.podiuminfo.nl/concert/472083/Nu-Art-Orchestra-feat-Anna-Webber-Juno/TivoliVredenburg/",
+          "tags": []
         }
       ]
     },
@@ -1895,76 +1904,6 @@
       "scene": "games",
       "feedUrl": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
       "events": [
-        {
-          "id": "614971",
-          "title": "OONGA BOONGA of Cthulhu: 28,000 BC (Beginner Friendly)",
-          "start": "2026-12-02T19:00:00+01:00",
-          "end": "2026-12-02T22:00:00+01:00",
-          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
-          "description": "OONGA BOONGA of Cthulhu: 28,000 BC (Beginner Friendly) Wed 2/12 7-10pm at Subcultures @Silver Heron Studios English, Call of Cthulhu Written by Sandy Petersen Call of Cthulhu is a horror fiction role-playing game based on H. P. Lovecraft's story of the same name and the associated Cthulhu Mythos. ᛭…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
-        {
-          "id": "615143",
-          "title": "D&D 5.5e A request from Zybilna",
-          "start": "2026-12-02T19:00:00+01:00",
-          "end": "2026-12-02T22:00:00+01:00",
-          "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
-          "description": "D&amp;D 5.5e A request from Zybilna Wed 2/12 7-10pm at Subcultures @De Bierkantine English, Dungeons &amp; Dragons 5th Edition Allong the Sword Coast travels a Carnival, entertaining the masses. It has a clear route, going from south to north, apparently looking for something. Even among the…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
-        {
-          "id": "615301",
-          "title": "One Rotten Apple - Legend in the Mist [Beginner Friendly!]",
-          "start": "2026-12-02T19:00:00+01:00",
-          "end": "2026-12-02T22:00:00+01:00",
-          "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
-          "description": "One Rotten Apple - Legend in the Mist [Beginner Friendly!] Wed 2/12 7-10pm at Subcultures @De Bierkantine English, Indie RPG Ready to defend the Dales against Creatures of Twilight and embark on a fantastical journey of discovery? Inspired by the likes of The Lord of the Rings, Princess Mononoke…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
-        {
-          "id": "615019",
-          "title": "Mouth Brood - Ecological sci-fi horror adventure (Beginner Friendly)",
-          "start": "2026-12-02T19:00:00+01:00",
-          "end": "2026-12-02T22:00:00+01:00",
-          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
-          "description": "Mouth Brood - Ecological sci-fi horror adventure (Beginner Friendly) Wed 2/12 7-10pm at Subcultures @Silver Heron Studios English, Indie RPG Written by Amanda Lee Franck Inspired by the likes of Annihilation and Roadside Picnic, Amanda's interpretation of the Manifestus Omnivorous will speak to…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
-        {
-          "id": "614425",
-          "title": "🍲PF2 Bounty 5: Witch's Winter Holiday🎄",
-          "start": "2026-12-02T19:00:00+01:00",
-          "end": "2026-12-02T22:00:00+01:00",
-          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
-          "description": "🍲PF2 Bounty 5: Witch's Winter Holiday🎄 Wed 2/12 7-10pm at Subcultures @Silver Heron Studios English, Pathfinder Roleplaying Game (2nd Edition), Pathfinder Society (2nd edition), Repeatable Character level 1 Written by Patrick Hurley Everyone loves Winter Week! But a witch in a quiet town isn’t…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
-        {
-          "id": "614483",
-          "title": "Scum & Villainy - Sci-Fi Space Opera",
-          "start": "2026-12-02T19:00:00+01:00",
-          "end": "2026-12-02T22:00:00+01:00",
-          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
-          "description": "Scum &amp; Villainy - Sci-Fi Space Opera Wed 2/12 7-10pm at Subcultures @Silver Heron Studios English, Scum and Villainy Written by Stras Acimovic, John LeBoeuf-Little Unwise deals. Blaster fights. High adventure among the stars. Welcome to the world of Scum and Villainy. Scum and Villainy is a…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
-        {
-          "id": "614435",
-          "title": "Campagne: Golven in Oevervoorde",
-          "start": "2026-12-02T19:00:00+01:00",
-          "end": "2026-12-02T22:00:00+01:00",
-          "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
-          "description": "Campagne: Golven in Oevervoorde Wed 2/12 7-10pm at Subcultures @De Bierkantine Dutch; Flemish, Indie RPG Written by Reinier van Eck We spelen in de wereld van Ysailon en met rollenspelsysteem Tactique. Wereld en systeem zijn in de jaren '90 ontworpen door een groep gedreven spelers en door de tijd…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
         {
           "id": "614911",
           "title": "D&D 5.5e Phandelver: Thralls of Eternality",
@@ -2286,20 +2225,6 @@
       "feedUrl": "https://www.vechtclub.nl/beton-t/agenda",
       "events": [
         {
-          "id": "beton-annes-werkplaats-kaarsen-maken",
-          "title": "Anne’s Werkplaats: Kaarsen maken",
-          "start": "2026-12-02T00:00:00+01:00",
-          "end": "2026-12-02T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/annes-werkplaats-kaarsen-maken/",
-          "tags": [
-            "Gratis",
-            "Workshop",
-            "Kantine"
-          ]
-        },
-        {
           "id": "beton-radio-2b-4",
           "title": "Radio 2b",
           "start": "2026-12-04T00:00:00+01:00",
@@ -2481,16 +2406,6 @@
           "tags": []
         },
         {
-          "id": "acu-20261203-uphoria",
-          "title": "Uphoria",
-          "start": "2026-12-03T00:00:00+01:00",
-          "end": "2026-12-03T00:00:00+01:00",
-          "location": "ACU, Voorstraat 71, Utrecht",
-          "description": "December 3rd. JUNGLIST MASSIVE. JUNGLIST MASSIVE Uphoria is all about bringing back the illegal 90’s UK warehouse rave. This time, they’re organizing a jungle only edition. ALL JUNGLIST UNITE <3”",
-          "url": "https://acu.nl/events/20261203/uphoria",
-          "tags": []
-        },
-        {
           "id": "acu-20261220-bodies-out-of-service",
           "title": "Bodies Out Of Service",
           "start": "2026-12-20T00:00:00+01:00",
@@ -2566,9 +2481,9 @@
           ]
         },
         {
-          "id": "basis-utrecht-10001521-1797030000-1797055200",
+          "id": "basis-utrecht-10001521-1797031800-1797055200",
           "title": "BASIS/ BØĘRY/ D|K|OXY/ Jaz Jagers/ SEMPLIFIER",
-          "start": "2026-12-11T23:00:00+01:00",
+          "start": "2026-12-11T23:30:00+01:00",
           "end": "2026-12-12T06:00:00+01:00",
           "location": "BASIS, Oudegracht aan de Werf 97, Utrecht, 3511 AL, Netherlands",
           "description": "//www.youtube.com/@basisclubutrecht",
@@ -2807,6 +2722,19 @@
           ]
         },
         {
+          "id": "basis-utrecht-10001553-1803772740-1803794400",
+          "title": "BASIS x MCR-T IRL Tour/ Gyatso/ GYRA/ MCR-T/ Raven Karijo",
+          "start": "2027-02-27T23:59:00+01:00",
+          "end": "2027-02-28T06:00:00+01:00",
+          "location": "BASIS, Oudegracht aan de Werf 97, Utrecht, 3511 AL, Netherlands",
+          "description": "//www.youtube.com/@basisclubutrecht",
+          "url": "https://clubbasis.nl/event/basis-x-mcr-t-irl-tour-gyatso-gyra-mcr-t-raven-karijo/",
+          "tags": [
+            "Ghetto house",
+            "Ghetto Tech"
+          ]
+        },
+        {
           "id": "basis-utrecht-10001543-1804287600-1804312800",
           "title": "BASIS/ Oguz All Night Long",
           "start": "2027-03-05T23:00:00+01:00",
@@ -2832,6 +2760,18 @@
             "Bounce",
             "Trance"
           ]
+        },
+        {
+          "id": "basis-utrecht-10001555-1804978800-1805004000",
+          "title": "BASIS/ AMARA/ Jeno/ PRADA2000/ STORM",
+          "start": "2027-03-13T23:00:00+01:00",
+          "end": "2027-03-14T06:00:00+01:00",
+          "location": "BASIS, Oudegracht aan de Werf 97, Utrecht, 3511 AL, Netherlands",
+          "description": "//www.youtube.com/@basisclubutrecht",
+          "url": "https://clubbasis.nl/event/basis-amara-jeno-prada2000-storm/",
+          "tags": [
+            "Bounce"
+          ]
         }
       ]
     },
@@ -2849,7 +2789,7 @@
           "start": "2027-04-27T14:00:00+02:00",
           "end": "2027-04-27T21:00:00.000Z",
           "location": "Strand Oog in Al, Hof van Transwijk, Utrecht",
-          "description": "SOIA Koningsdag 2027 Maandag 27/04/2027 14:00 - 23:00 Ook volgend jaar staat je favoriete Koningsdag gathering weer op de planning. Verspreid over twee stages maken we er weer één groot feest van. Pre-registratie SOIA Koningsdag geopend Dit jaar werken we met een pre-registratie. Deze verkoop is…",
+          "description": "SOIA Koningsdag 2027 Maandag 27/04/2027 14:00 - 23:00 Ook volgend jaar staat je favoriete Koningsdag gathering weer op de planning. Verspreid over twee stages maken we er weer één groot feest van. Pre-registratie Soia Koningsdag gesloten Dit jaar werken we met een pre-registratie. Deze verkoop is…",
           "url": "https://soia.nl/agenda/soia-koningsdag/",
           "tags": []
         },
@@ -4284,7 +4224,8 @@
           "url": "https://polderslot.info/agenda/#/polderslot/29-oct-2027/polderslot-s-40th-anniversary-celebration",
           "tags": []
         }
-      ]
+      ],
+      "broken": true
     },
     {
       "id": "castlefest",
@@ -4382,13 +4323,13 @@
           "tags": []
         },
         {
-          "id": "muiderslot-kasteel-kookclub-muiderslot-thema-winter-2026",
-          "title": "Kasteel Kookclub Muiderslot Thema Winter",
-          "start": "2026-12-18T10:00:00+01:00",
-          "end": "2027-02-19T18:00:00+01:00",
+          "id": "muiderslot-winterkasteel-2026",
+          "title": "Winterkasteel",
+          "start": "2026-12-12T10:00:00+01:00",
+          "end": "2027-01-11T18:00:00+01:00",
           "location": "Muiderslot, Muiden",
           "description": "",
-          "url": "https://muiderslot.nl/activiteit/kasteel-kookclub-muiderslot-thema-winter/",
+          "url": "https://muiderslot.nl/activiteit/winterkasteel/",
           "tags": []
         },
         {
@@ -4399,6 +4340,16 @@
           "location": "Muiderslot, Muiden",
           "description": "",
           "url": "https://muiderslot.nl/activiteit/het-muiderslot-bij-kaarslicht/",
+          "tags": []
+        },
+        {
+          "id": "muiderslot-kasteel-kookclub-muiderslot-thema-winter-2026",
+          "title": "Kasteel Kookclub Muiderslot Thema Winter",
+          "start": "2026-12-18T10:00:00+01:00",
+          "end": "2027-02-19T18:00:00+01:00",
+          "location": "Muiderslot, Muiden",
+          "description": "",
+          "url": "https://muiderslot.nl/activiteit/kasteel-kookclub-muiderslot-thema-winter/",
           "tags": []
         },
         {
@@ -4709,19 +4660,6 @@
           ]
         },
         {
-          "id": "larp-2132-together-at-last-9",
-          "title": "Together at Last 9",
-          "start": "2027-02-20T00:00:00+01:00",
-          "end": "2027-02-23T23:59:00+01:00",
-          "location": "Groepaccomodatie Maikenshof, Berg en Dal",
-          "country": "Nederland",
-          "description": "Anders — Binnen slapen · Vanaf 18 jaar",
-          "url": "https://www.larp-platform.nl/evenement/2132-together-at-last-9/",
-          "tags": [
-            "Anders"
-          ]
-        },
-        {
           "id": "larp-2071-irrealis-27",
           "title": "Irrealis 27 (special)",
           "start": "2027-02-20T00:00:00+01:00",
@@ -4736,6 +4674,19 @@
           ]
         },
         {
+          "id": "larp-2132-together-at-last-9",
+          "title": "Together at Last 9",
+          "start": "2027-02-20T00:00:00+01:00",
+          "end": "2027-02-23T23:59:00+01:00",
+          "location": "Groepaccomodatie Maikenshof, Berg en Dal",
+          "country": "Nederland",
+          "description": "Anders — Binnen slapen · Vanaf 18 jaar",
+          "url": "https://www.larp-platform.nl/evenement/2132-together-at-last-9/",
+          "tags": [
+            "Anders"
+          ]
+        },
+        {
           "id": "larp-2134-together-at-last-10",
           "title": "Together at Last 10",
           "start": "2027-02-25T00:00:00+01:00",
@@ -4746,6 +4697,22 @@
           "url": "https://www.larp-platform.nl/evenement/2134-together-at-last-10/",
           "tags": [
             "Anders"
+          ]
+        },
+        {
+          "id": "larp-2260-postapobob-19-standing-in-v-formation",
+          "title": "PostApoBob #19 – Standing in V-formation",
+          "start": "2027-03-19T00:00:00+01:00",
+          "end": "2027-03-21T23:59:00+01:00",
+          "location": "Kampeerboerderij Fleuren; De Mortel",
+          "country": "Nederland",
+          "description": "Horror, Low-fantasy, Modern, Post-Apo — Binnen- of buiten slapen · Vanaf 16 jaar",
+          "url": "https://www.larp-platform.nl/evenement/2260-postapobob-19-standing-in-v-formation/",
+          "tags": [
+            "Horror",
+            "Low-fantasy",
+            "Modern",
+            "Post-Apo"
           ]
         },
         {
@@ -4772,22 +4739,6 @@
           "url": "https://www.larp-platform.nl/evenement/2291-elerion-61/",
           "tags": [
             "High-fantasy"
-          ]
-        },
-        {
-          "id": "larp-2260-postapobob-19-standing-in-v-formation",
-          "title": "PostApoBob #19 – Standing in V-formation",
-          "start": "2027-03-19T00:00:00+01:00",
-          "end": "2027-03-21T23:59:00+01:00",
-          "location": "Kampeerboerderij Fleuren; De Mortel",
-          "country": "Nederland",
-          "description": "Horror, Low-fantasy, Modern, Post-Apo — Binnen- of buiten slapen · Vanaf 16 jaar",
-          "url": "https://www.larp-platform.nl/evenement/2260-postapobob-19-standing-in-v-formation/",
-          "tags": [
-            "Horror",
-            "Low-fantasy",
-            "Modern",
-            "Post-Apo"
           ]
         },
         {
@@ -4899,19 +4850,6 @@
           ]
         },
         {
-          "id": "larp-2305-kederan-xlvi",
-          "title": "Kederan XLVI",
-          "start": "2027-04-30T00:00:00+02:00",
-          "end": "2027-05-02T23:59:00+02:00",
-          "location": "“De Roerdomp” Ontginningsweg 10 5091 KN Westelbeers",
-          "country": "Nederland",
-          "description": "High-fantasy — Binnen slapen · Vanaf 18 jaar",
-          "url": "https://www.larp-platform.nl/evenement/2305-kederan-xlvi/",
-          "tags": [
-            "High-fantasy"
-          ]
-        },
-        {
           "id": "larp-2178-quon-41",
           "title": "Quon 41",
           "start": "2027-04-30T00:00:00+02:00",
@@ -4938,18 +4876,16 @@
           ]
         },
         {
-          "id": "larp-2367-lentebloei-4",
-          "title": "Lentebloei",
-          "start": "2027-05-06T00:00:00+02:00",
-          "end": "2027-05-09T23:59:00+02:00",
-          "location": "Locatie t.b.a.",
+          "id": "larp-2305-kederan-xlvi",
+          "title": "Kederan XLVI",
+          "start": "2027-04-30T00:00:00+02:00",
+          "end": "2027-05-02T23:59:00+02:00",
+          "location": "“De Roerdomp” Ontginningsweg 10 5091 KN Westelbeers",
           "country": "Nederland",
-          "description": "Anders, High-fantasy, Kids larp — Buiten slapen",
-          "url": "https://www.larp-platform.nl/evenement/2367-lentebloei-4/",
+          "description": "High-fantasy — Binnen slapen · Vanaf 18 jaar",
+          "url": "https://www.larp-platform.nl/evenement/2305-kederan-xlvi/",
           "tags": [
-            "Anders",
-            "High-fantasy",
-            "Kids larp"
+            "High-fantasy"
           ]
         },
         {
@@ -4963,6 +4899,21 @@
           "url": "https://www.larp-platform.nl/evenement/2246-solstice-8/",
           "tags": [
             "High-fantasy"
+          ]
+        },
+        {
+          "id": "larp-2367-lentebloei-4",
+          "title": "Lentebloei",
+          "start": "2027-05-06T00:00:00+02:00",
+          "end": "2027-05-09T23:59:00+02:00",
+          "location": "Locatie t.b.a.",
+          "country": "Nederland",
+          "description": "Anders, High-fantasy, Kids larp — Buiten slapen",
+          "url": "https://www.larp-platform.nl/evenement/2367-lentebloei-4/",
+          "tags": [
+            "Anders",
+            "High-fantasy",
+            "Kids larp"
           ]
         },
         {
@@ -5114,6 +5065,19 @@
           ]
         },
         {
+          "id": "larp-2149-rijken-van-aegor-evenement-3",
+          "title": "Rijken van Aegor – Evenement 3",
+          "start": "2027-09-03T00:00:00+02:00",
+          "end": "2027-09-05T23:59:00+02:00",
+          "location": "Het Boshuis, Wieringerwerf",
+          "country": "Nederland",
+          "description": "High-fantasy — Binnen- of buiten slapen · Vanaf 18 jaar",
+          "url": "https://www.larp-platform.nl/evenement/2149-rijken-van-aegor-evenement-3/",
+          "tags": [
+            "High-fantasy"
+          ]
+        },
+        {
           "id": "larp-2176-dwaler-37",
           "title": "Dwaler 37",
           "start": "2027-09-03T00:00:00+02:00",
@@ -5149,19 +5113,6 @@
           "country": "Nederland",
           "description": "High-fantasy — Buiten slapen · Vanaf 16 jaar",
           "url": "https://www.larp-platform.nl/evenement/2284-soltice-9/",
-          "tags": [
-            "High-fantasy"
-          ]
-        },
-        {
-          "id": "larp-2149-rijken-van-aegor-evenement-3",
-          "title": "Rijken van Aegor – Evenement 3",
-          "start": "2027-09-03T00:00:00+02:00",
-          "end": "2027-09-05T23:59:00+02:00",
-          "location": "Het Boshuis, Wieringerwerf",
-          "country": "Nederland",
-          "description": "High-fantasy — Binnen- of buiten slapen · Vanaf 18 jaar",
-          "url": "https://www.larp-platform.nl/evenement/2149-rijken-van-aegor-evenement-3/",
           "tags": [
             "High-fantasy"
           ]
@@ -5223,19 +5174,6 @@
           ]
         },
         {
-          "id": "larp-2364-seven-realms-09",
-          "title": "Seven Realms: 09",
-          "start": "2027-10-01T00:00:00+01:00",
-          "end": "2027-10-03T23:59:00+01:00",
-          "location": "Buitencentrum De Voshaar, Oude Boekelerdijk 40 Enschede",
-          "country": "Nederland",
-          "description": "Low-fantasy — Buiten slapen · Vanaf 18 jaar",
-          "url": "https://www.larp-platform.nl/evenement/2364-seven-realms-09/",
-          "tags": [
-            "Low-fantasy"
-          ]
-        },
-        {
           "id": "larp-2292-elerion-61-2",
           "title": "Elerion 62",
           "start": "2027-10-01T00:00:00+01:00",
@@ -5246,6 +5184,19 @@
           "url": "https://www.larp-platform.nl/evenement/2292-elerion-61-2/",
           "tags": [
             "High-fantasy"
+          ]
+        },
+        {
+          "id": "larp-2364-seven-realms-09",
+          "title": "Seven Realms: 09",
+          "start": "2027-10-01T00:00:00+01:00",
+          "end": "2027-10-03T23:59:00+01:00",
+          "location": "Buitencentrum De Voshaar, Oude Boekelerdijk 40 Enschede",
+          "country": "Nederland",
+          "description": "Low-fantasy — Buiten slapen · Vanaf 18 jaar",
+          "url": "https://www.larp-platform.nl/evenement/2364-seven-realms-09/",
+          "tags": [
+            "Low-fantasy"
           ]
         },
         {
@@ -5382,19 +5333,6 @@
           ]
         },
         {
-          "id": "larp-2325-booyah-present-symora-1",
-          "title": "Booyah! Present Symora 2",
-          "start": "2027-11-19T00:00:00+01:00",
-          "end": "2027-11-21T23:59:00+01:00",
-          "location": "De Kievit, Esbeek",
-          "country": "Nederland",
-          "description": "High-fantasy — Binnen slapen · Vanaf 18 jaar",
-          "url": "https://www.larp-platform.nl/evenement/2325-booyah-present-symora-1/",
-          "tags": [
-            "High-fantasy"
-          ]
-        },
-        {
           "id": "larp-2289-maerquin-weekend-59",
           "title": "Maerquin weekend 59",
           "start": "2027-11-19T00:00:00+01:00",
@@ -5403,6 +5341,19 @@
           "country": "Nederland",
           "description": "High-fantasy — Binnen slapen · Vanaf 18 jaar",
           "url": "https://www.larp-platform.nl/evenement/2289-maerquin-weekend-59/",
+          "tags": [
+            "High-fantasy"
+          ]
+        },
+        {
+          "id": "larp-2325-booyah-present-symora-1",
+          "title": "Booyah! Present Symora 2",
+          "start": "2027-11-19T00:00:00+01:00",
+          "end": "2027-11-21T23:59:00+01:00",
+          "location": "De Kievit, Esbeek",
+          "country": "Nederland",
+          "description": "High-fantasy — Binnen slapen · Vanaf 18 jaar",
+          "url": "https://www.larp-platform.nl/evenement/2325-booyah-present-symora-1/",
           "tags": [
             "High-fantasy"
           ]
@@ -5503,19 +5454,6 @@
           ]
         },
         {
-          "id": "larp-2236-moots-2-2028",
-          "title": "Moots 2 2028",
-          "start": "2028-10-27T00:00:00+01:00",
-          "end": "2028-10-29T23:59:00+01:00",
-          "location": "St. Walrick, Overasselt",
-          "country": "Nederland",
-          "description": "High-fantasy — Buiten slapen",
-          "url": "https://www.larp-platform.nl/evenement/2236-moots-2-2028/",
-          "tags": [
-            "High-fantasy"
-          ]
-        },
-        {
           "id": "larp-2077-irrealis-32",
           "title": "Irrealis 32",
           "start": "2028-10-27T00:00:00+01:00",
@@ -5527,6 +5465,19 @@
           "tags": [
             "High-fantasy",
             "Steampunk"
+          ]
+        },
+        {
+          "id": "larp-2236-moots-2-2028",
+          "title": "Moots 2 2028",
+          "start": "2028-10-27T00:00:00+01:00",
+          "end": "2028-10-29T23:59:00+01:00",
+          "location": "St. Walrick, Overasselt",
+          "country": "Nederland",
+          "description": "High-fantasy — Buiten slapen",
+          "url": "https://www.larp-platform.nl/evenement/2236-moots-2-2028/",
+          "tags": [
+            "High-fantasy"
           ]
         },
         {
@@ -5824,6 +5775,17 @@
           "country": "United Kingdom",
           "description": "Buhurt-toernooi in United Kingdom.",
           "url": "https://www.buhurtinternational.com/tournament/castleton-cup",
+          "tags": []
+        },
+        {
+          "id": "bi-alpine-warrior-2027",
+          "title": "Alpine Warrior 2027",
+          "start": "2027-05-01T00:00:00+02:00",
+          "end": "2027-05-01T23:00:00+02:00",
+          "location": "Austria",
+          "country": "Austria",
+          "description": "Buhurt-toernooi in Austria.",
+          "url": "https://www.buhurtinternational.com/tournament/alpine-warrior-2027",
           "tags": []
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T05:47:33.876Z",
+  "updatedAt": "2026-12-05T14:05:15.089Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -9,21 +9,6 @@
       "scene": "utrecht",
       "feedUrl": "https://dbstudio.nl/events/?ical=1",
       "events": [
-        {
-          "id": "17835",
-          "title": "SPITE HOUSE (CAN) + Prize Horse (US) + Feverchild (BE)",
-          "start": "2026-12-04T19:30:00+01:00",
-          "end": "2026-12-04T23:00:00+01:00",
-          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
-          "description": "//www.youtube.com/watch?v=a7nvVmQpWfE",
-          "url": "https://dbstudio.nl/event/dbs-tivolivredenburg-present-spite-house-can-prize-horse-us-feverchild-be/",
-          "tags": [
-            "Alternative",
-            "Emo",
-            "Hardcore",
-            "Indie Rock"
-          ]
-        },
         {
           "id": "18031",
           "title": "Boppin' the Rock presents LOVESICK DUO (IT) + Speed 78 (Excelsior Recordings) + DJ MISS TWIST",
@@ -414,6 +399,20 @@
             "Indie Rock",
             "Pop Punk"
           ]
+        },
+        {
+          "id": "18290",
+          "title": "LIONSTORM",
+          "start": "2027-02-26T20:00:00+01:00",
+          "end": "2027-02-26T23:00:00+01:00",
+          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
+          "description": "//www.youtube.com/watch?v=cEIFichJl0g",
+          "url": "https://dbstudio.nl/event/18290/",
+          "tags": [
+            "Industrial",
+            "Queer",
+            "Queercore"
+          ]
         }
       ]
     },
@@ -426,6 +425,16 @@
       "feedUrl": "https://ekko.nl/wp-json/wp/v2/event",
       "events": [
         {
+          "id": "32876",
+          "title": "Perfect Ireland Disco",
+          "start": "2027-02-12T23:30:00+01:00",
+          "end": "2027-02-13T03:00:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Ireland rules! Moeten we dat nog uitleggen? Nee. Deze speciale editie van Perfect Indie Disco staat in groene sterren geschreven. De hele avond dansen op Fontaines D.C., Kneecap, Gilla Band, Thin Lizzy, CMAT, Madra Salach, Sinéad O’Connor en The Murder Capital. Maar ook onverwoestbare folk…",
+          "url": "https://ekko.nl/event/perfect-ireland-disco/",
+          "tags": []
+        },
+        {
           "id": "32684",
           "title": "Diep In De Kroeg",
           "start": "2026-12-27T21:00:00+01:00",
@@ -433,16 +442,6 @@
           "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
           "description": "Tussen kerst en oud en nieuw verruilen we de laatste editie van Diep In De Groef met een gepaste hoeveelheid bloed, zweet en tranen voor Diep In De Kroeg. Ter ere van het robijnen jubileum van Partycentrum de EKKO vieren we het deze keer op een bijzondere manier, namelijk rondom het thema FEEST! En…",
           "url": "https://ekko.nl/event/diep-in-de-kroeg-6/",
-          "tags": []
-        },
-        {
-          "id": "28654",
-          "title": "Klezmagic",
-          "start": "2026-12-04T20:00:00+01:00",
-          "end": "2026-12-04T22:15:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Het energieke Amsterdamse Klezmagic verweeft balkan, klezmer en eigen invloeden tot een explosieve mix die zowel dansbaar is als raakt. Sinds hun debuutalbum ‘MAKEDAMSKO’ (2019) ontwikkelde de band een herkenbare eigen sound en bracht meerdere singles, een EP en een livealbum uit. De EP ‘De Grote…",
-          "url": "https://ekko.nl/event/klezmagic/",
           "tags": []
         },
         {
@@ -493,16 +492,6 @@
           "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
           "description": "Diep In De Groef is het muzikale alternatief op vrijdag. Elke week anders en toch vertrouwd. Dans de hele nacht op een grenzeloze mix van de nieuwste vondsten en toekomstige headliners, clubhits en (onterecht) vergeten geluiden, samengesteld door onze lokale selectors. Een dj-team dat je ook vaak…",
           "url": "https://ekko.nl/event/diep-in-de-groef-241/",
-          "tags": []
-        },
-        {
-          "id": "32214",
-          "title": "Diep in de Groef 3voor12 Song van het Jaar",
-          "start": "2026-12-04T23:30:00+01:00",
-          "end": "2026-12-05T03:30:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Deze editie dopen we Diep in de Groef om tot de afterparty van de 3voor12 Song van het Jaar, die ’s avonds wordt gevierd in TivoliVredenburg. Wie er wint weten we nog niet, maar vast staat dat de dj’s de hele nacht de beste tracks van 2026 zullen draaien. Op vertoon van je ticket voor de Song van…",
-          "url": "https://ekko.nl/event/diep-in-de-groef-237/",
           "tags": []
         },
         {
@@ -1026,26 +1015,6 @@
       "feedUrl": "https://dehelling.nl/agenda",
       "events": [
         {
-          "id": "helling-voxtechnik-04-12-2026",
-          "title": "VoxTechnik",
-          "start": "2026-12-04T20:00:00+01:00",
-          "end": "2026-12-04T23:00:00+01:00",
-          "location": "De Helling, Helling 7, Utrecht",
-          "description": "Een volledig live gespeelde elektronische sound, hypnotiserende beats en retrofuturistische visuals.",
-          "url": "https://dehelling.nl/agenda/voxtechnik-04-12-2026/",
-          "tags": []
-        },
-        {
-          "id": "helling-styass-unscripted-04-12-2026",
-          "title": "STYASS UNSCRIPTED",
-          "start": "2026-12-04T23:30:00+01:00",
-          "end": "2026-12-05T05:30:00+01:00",
-          "location": "De Helling, Helling 7, Utrecht",
-          "description": "Raw hardtechno, industrial and schranz in an immersive Boiler Room setting.",
-          "url": "https://dehelling.nl/agenda/styass-unscripted-04-12-2026/",
-          "tags": []
-        },
-        {
           "id": "helling-set-the-bar-w-atlantis-05-12-2026",
           "title": "Set the Bar w/ Atlantis",
           "start": "2026-12-05T22:00:00+01:00",
@@ -1536,6 +1505,16 @@
           "tags": []
         },
         {
+          "id": "helling-strung-out-gob-11-04-2027",
+          "title": "Strung Out + GOB",
+          "start": "2027-04-11T19:30:00+02:00",
+          "end": "2027-04-11T23:00:00+02:00",
+          "location": "De Helling, Helling 7, Utrecht",
+          "description": "Skatepunk-coryfeeën laten de nineties herleven",
+          "url": "https://dehelling.nl/agenda/strung-out-gob-11-04-2027/",
+          "tags": []
+        },
+        {
           "id": "helling-buntspecht-17-04-2027",
           "title": "Buntspecht",
           "start": "2027-04-17T20:00:00+02:00",
@@ -1665,106 +1644,6 @@
       "scene": "utrecht",
       "feedUrl": "https://www.podiuminfo.nl/podium/3071/concerten/TivoliVredenburg/Utrecht/",
       "events": [
-        {
-          "id": "490790",
-          "title": "Spite House",
-          "start": "2026-12-04T08:00:00+01:00",
-          "end": "2026-12-04T10:00:00.000Z",
-          "location": "dB's, Vlampijpstraat 63, Utrecht",
-          "description": "De Canadese band Spite House presenteert een dynamische mix van emo, post-hardcore en indierock, waarin de melodieuze klanken van de alternatieve jaren negentig samensmelten met rauwe energie. Hun titelloze debuutalbum uit 2022 toont de kracht van frontman Max Lajoie, die in ruim 29 minuten een…",
-          "url": "https://www.podiuminfo.nl/concert/490790/Spite-House/dBs/",
-          "tags": []
-        },
-        {
-          "id": "502147",
-          "title": "Lunchconcert Jazz - HOT Colors of Hendrix",
-          "start": "2026-12-04T12:30:00+01:00",
-          "end": "2026-12-04T14:30:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Tijdens dit Lunchconcert Jazz speelt HOT Het Orgel Trio het programma Colors of Hendrix. Het trio geeft daarin een akoestische interpretatie aan de muziek van Jimi Hendrix. Centraal staan het samenspel van orgel en de cello van Pau Sofa Masafrets, zonder versterkte gitaren. Op het programma staan…",
-          "url": "https://www.podiuminfo.nl/concert/502147/Lunchconcert-Jazz-HOT-Colors-of-Hendrix/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "499145",
-          "title": "3voor12 Song van het jaar",
-          "start": "2026-12-04T16:00:00+01:00",
-          "end": "2026-12-04T18:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "De bekendmaking van de Song van het Jaar 2026 vindt dit jaar opnieuw plaats in onze Pandora en wordt omlijst met een live-uitzending op 3FM en vijf optredens van artiesten & bands die het geluid van dit jaar bepalen. Tussendoor kun je wat eten of geniet je van onze dj's. Er is een beperkt aantal…",
-          "url": "https://www.podiuminfo.nl/concert/499145/3voor12-Song-van-het-jaar-/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "456766",
-          "title": "Bertolf - Bluefinger Vol. 2",
-          "start": "2026-12-04T20:00:00+01:00",
-          "end": "2026-12-04T22:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "De Nederlandse singer-songwriter Bertolf keert terug naar zijn muzikale roots met bluegrass, het genre waar zijn hart ligt. Na het succesvolle album 'Bluefinger' uit 2023, opgenomen in Nashville met Amerikaanse muzikanten, brengt Bertolf nu 'Bluefinger Volume 2' uit. Dit nieuwe album bevat…",
-          "url": "https://www.podiuminfo.nl/concert/456766/Bertolf-Bluefinger-Vol-2/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "474172",
-          "title": "Froukje",
-          "start": "2026-12-04T20:00:00+01:00",
-          "end": "2026-12-04T22:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "\"Ik ga weer op clubtour!!!! 🫨😍✨En ik kijk daar ZO naar uit. Muziek maken is al heel leuk, maar bij mijn shows komt alles voor mij pas echt tot leven omdat jullie daar zijn. Ik kan niet wachten om deze ‘Kijk Je Naar Mij?’-era samen met jullie te beleven en de nieuwe muziek (jullie kennende)…",
-          "url": "https://www.podiuminfo.nl/concert/474172/Froukje/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "493403",
-          "title": "Nathan Surquin – Ambre",
-          "start": "2026-12-04T20:00:00+01:00",
-          "end": "2026-12-04T22:00:00.000Z",
-          "location": "Muziekhuis, Loevenhoutsedijk 301, Utrecht",
-          "description": "In de serie Nieuwe Jazz, georganiseerd door UJazz, ZenneZ records en TivoliVredenburg, presenteert trombonist en componist Nathan Surquin zijn debuutalbum 'Ambre'. Dit album is een zeer persoonlijke verzameling van door Nathan gecomponeerde stukken, opgedragen aan zijn dochter. Het verhaal achter…",
-          "url": "https://www.podiuminfo.nl/concert/493403/Nathan-Surquin-Ambre/Muziekhuis/",
-          "tags": []
-        },
-        {
-          "id": "495854",
-          "title": "Juwls",
-          "start": "2026-12-04T20:30:00+01:00",
-          "end": "2026-12-04T22:30:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Achter de artiestennaam Juwls gaat de jonge Nederlandse zangeres Julia Horsten schuil, bekend van catchy popnummers zoals Huisje Boompje Feestje, Small Talk en Glow-Up Era. Haar teksten behandelen thema's als liefde, onzekerheid, vriendschap en zelfvertrouwen. Juwls brengt haar groeiende fanbase…",
-          "url": "https://www.podiuminfo.nl/concert/495854/Juwls/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "503296",
-          "title": "Norah Rhodes",
-          "start": "2026-12-04T22:30:00+01:00",
-          "end": "2026-12-05T00:30:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Norah Rhodes maakt dromerige, soms melancholische muziek met persoonlijke verhalen en een kwetsbare toon. Ze begon als kind met pianospelen en bracht als tiener haar eerste single, ‘Fly Away’, uit. Sindsdien verschenen meerdere singles en een debuut-ep. In haar werk zijn invloeden te horen van…",
-          "url": "https://www.podiuminfo.nl/concert/503296/Norah-Rhodes/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "490282",
-          "title": "Joris Voorn, Nicky Elisabeth",
-          "start": "2026-12-04T23:55:00+01:00",
-          "end": "2026-12-05T01:55:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Joris Voorn behoort al jaren tot de absolute top van de internationale house- en technoscene. Met zijn gevoel voor melodie en brede muzikale smaak verovert hij de harten van muziekliefhebbers. De Nederlandse producer en dj staat bekend om zijn zorgvuldig opgebouwde sets, gekenmerkt door sterke en…",
-          "url": "https://www.podiuminfo.nl/concert/490282/Joris-Voorn-Nicky-Elisabeth/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "498051",
-          "title": "Midnight Melodies",
-          "start": "2026-12-04T23:55:00+01:00",
-          "end": "2026-12-05T01:55:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Midnight Melodies keert terug naar Pandora met een onvergetelijke R&B-ervaring in Utrecht en viert het volledige spectrum van het genre. Bezoekers kunnen vanuit volle borst meezingen met de zoetste R&B-lovesongs en losgaan op hun favoriete anthems. Het evenement omvat een mix van tijdloze…",
-          "url": "https://www.podiuminfo.nl/concert/498051/Midnight-Melodies/TivoliVredenburg/",
-          "tags": []
-        },
         {
           "id": "490586",
           "title": "Rianne",
@@ -1903,6 +1782,86 @@
           "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
           "description": "Polyphia is een Amerikaanse instrumentale rockband uit Texas. Het viertal combineert technische metal en progrock met invloeden uit hiphop, trap en elektronische muziek. Die mix vormt het eigen geluid waarmee de band een groot publiek heeft bereikt. Op het album BE NOT AFRAID verkent Polyphia de…",
           "url": "https://www.podiuminfo.nl/concert/479878/Polyphia/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "472453",
+          "title": "Goodnight, Texas",
+          "start": "2026-12-08T20:30:00+01:00",
+          "end": "2026-12-08T22:30:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "De energieke Amerikaanse folkrockband Goodnight, Texas bezoekt Nederland voor de eerste keer. De band werd in 2020 al eerder bekend toen hun nummer 'The Railroad' te horen was in de Netflix-serie Tiger King. Hun muziek combineert folk, country, bluegrass en rock, met banjo- en mandoline-elementen.…",
+          "url": "https://www.podiuminfo.nl/concert/472453/Goodnight-Texas/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "477973",
+          "title": "Guy Verlinde & The Artisans of Solace",
+          "start": "2026-12-08T20:30:00+01:00",
+          "end": "2026-12-08T22:30:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "De Vlaamse bluesman Guy Verlinde viert zijn vijftigste verjaardag met een speciale Anniversary Tour. Deze rasentertainer trekt al drie decennia lang door binnen- en buitenland met zijn oprechte blues, roots en americana, en heeft in die periode maar liefst zeventien albums uitgebracht. Verlinde's…",
+          "url": "https://www.podiuminfo.nl/concert/477973/Guy-Verlinde-The-Artisans-of-Solace/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "476383",
+          "title": "Voilà",
+          "start": "2026-12-09T20:00:00+01:00",
+          "end": "2026-12-09T22:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Het Amerikaans-Engelse duo VOILÀ combineert melodieuze pop, alternative rock en elektronica tot een intense sound. Hun nummers hebben een sterk refrein waardoor ze anthem-potentie hebben. Na debuutalbum Long Story Short (2020) is VOILÀ inmiddels toe aan nummer vier: The Last Laugh, in twee delen…",
+          "url": "https://www.podiuminfo.nl/concert/476383/Voila/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "476732",
+          "title": "Naft",
+          "start": "2026-12-09T20:00:00+01:00",
+          "end": "2026-12-09T22:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "NAFT is een explosieve zeskoppige band uit België die de kracht van koperblazers combineert met de pulserende beats van techno en house. NAFT ontstond op straat tijdens de Gentse Feesten in 2018, maar transformeerde al snel van 'guerrilla' straatband tot een ontvlambaar livespektakel met vier…",
+          "url": "https://www.podiuminfo.nl/concert/476732/Naft/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "456839",
+          "title": "Kodaline",
+          "start": "2026-12-10T20:00:00+01:00",
+          "end": "2026-12-10T22:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "De Ierse band Kodaline maakte vorig jaar oktober bekend dat ze ermee gaan stoppen, gelukkig niet zonder afscheidstour. De band debuteerde in 2013 met het album In A Perfect World – dankzij hun melodieuze, doordacht opgebouwde poprock en de falsetstem van frontman Steve Garrigan werden ze meteen…",
+          "url": "https://www.podiuminfo.nl/concert/456839/Kodaline/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "461411",
+          "title": "Maite Hontelé & La Novia",
+          "start": "2026-12-10T20:00:00+01:00",
+          "end": "2026-12-10T22:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Trompettist Maite Hontelé bouwde een indrukwekkende carrière op in Colombia, met twee Latin Grammy-nominaties, vijf albums en samenwerkingen met grootheden als Rubén Blades en Oscar D’León. Ze keert nu terug met La Novia, een spectaculair negenkoppig internationaal collectief. Het gelijknamige…",
+          "url": "https://www.podiuminfo.nl/concert/461411/Maite-Hontele-La-Novia/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "461463",
+          "title": "La Novia / Maite Hontelé",
+          "start": "2026-12-10T20:00:00+01:00",
+          "end": "2026-12-10T22:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Trompettist Maite Hontelé groeide op met salsa uit de platenkast van haar vader en bouwde vervolgens een indrukwekkende carrière op in haar voormalige tweede thuisland Colombia. Met twee Latin Grammy-nominaties, vijf albums en samenwerkingen met grootheden als Rubén Blades en Oscar D’León veroverde…",
+          "url": "https://www.podiuminfo.nl/concert/461463/La-Novia-Maite-Hontele/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "504210",
+          "title": "ULTRAJAZZ x TivoliVredenburg",
+          "start": "2026-12-10T21:00:00+01:00",
+          "end": "2026-12-10T23:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "ULTRAJAZZ organiseert op Rabo Open Stage een jazzsessie waarin muziek en ontmoeting centraal staan. De avond begint met een openingsset van een uur. De host nodigt daarvoor verschillende musici uit om een ode te brengen aan de jazztraditie en aan musici uit heden en verleden. Na de openingsset is…",
+          "url": "https://www.podiuminfo.nl/concert/504210/ULTRAJAZZ-x-TivoliVredenburg/TivoliVredenburg/",
           "tags": []
         }
       ]
@@ -2233,19 +2192,6 @@
       "feedUrl": "https://www.vechtclub.nl/beton-t/agenda",
       "events": [
         {
-          "id": "beton-lieve-goede-synthpunk",
-          "title": "Lieve Goede Synthpunk",
-          "start": "2026-12-05T00:00:00+01:00",
-          "end": "2026-12-05T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/lieve-goede-synthpunk/",
-          "tags": [
-            "Muziek",
-            "Kantine"
-          ]
-        },
-        {
           "id": "beton-gentle-yoga-5",
           "title": "Gentle Yoga",
           "start": "2026-12-06T00:00:00+01:00",
@@ -2352,6 +2298,26 @@
       "feedUrl": "https://acu.nl/events/feed/",
       "events": [
         {
+          "id": "acu-20270124-deftera-band-ft-consensual-peggy",
+          "title": "Deftera Band",
+          "start": "2027-01-24T00:00:00+01:00",
+          "end": "2027-01-24T00:00:00+01:00",
+          "location": "ACU, Voorstraat 71, Utrecht",
+          "description": "January 24th. ft. Consensual Peggy. Consensual Peggy Local riot grrrl punkband, who aren’t averse to hysteria. Unpredictable, loud and fantastically ferocious. Born out of anger and disbelief against patriarchal society. From a fearful toddler to a brave adolescent; Consensual Peggy grew up to be…",
+          "url": "https://acu.nl/events/20270124/deftera-band-ft-consensual-peggy",
+          "tags": []
+        },
+        {
+          "id": "acu-20270207-calcine-spear-32elephants-flyssa",
+          "title": "Calcine + SPEAR + 32elephants + Flyssa",
+          "start": "2027-02-07T00:00:00+01:00",
+          "end": "2027-02-07T00:00:00+01:00",
+          "location": "ACU, Voorstraat 71, Utrecht",
+          "description": "February 7th. Silent Call Collective presents: SPEAR EP release show. Silent Call Collective presents: SPEAR ‘A WORLD ALIGHT’ EP release show SPEAR Inspired by bands from the late 90s and early 00s hardcore scene, SPEAR formed in 2023 in Eindhoven, the Netherlands. They aim to revitalize a sound…",
+          "url": "https://acu.nl/events/20270207/calcine-spear-32elephants-flyssa",
+          "tags": []
+        },
+        {
           "id": "acu-20261219-quatsch-2",
           "title": "Quatsch",
           "start": "2026-12-19T00:00:00+01:00",
@@ -2410,36 +2376,6 @@
           "description": "December 20th. Performance, Dance, Popular Spectacle. Where do our bodies stand? What does it mean to inhabit a body in a world full of expectations? How do gender, identity and the roles we are assigned shape the way we move, express ourselves and relate to others? Bodies Out of Service is a new…",
           "url": "https://acu.nl/events/20261220/bodies-out-of-service",
           "tags": []
-        },
-        {
-          "id": "acu-20270103-ratchet-limerent-the-getdowns",
-          "title": "RATCHET, LIMERENT, THE GETDOWNS",
-          "start": "2027-01-03T00:00:00+01:00",
-          "end": "2027-01-03T00:00:00+01:00",
-          "location": "ACU, Voorstraat 71, Utrecht",
-          "description": "January 3rd. band night.",
-          "url": "https://acu.nl/events/20270103/ratchet-limerent-the-getdowns",
-          "tags": []
-        },
-        {
-          "id": "acu-20261231-be-gay-do-nye",
-          "title": "Be Gay Do NYE",
-          "start": "2026-12-31T00:00:00+01:00",
-          "end": "2026-12-31T00:00:00+01:00",
-          "location": "ACU, Voorstraat 71, Utrecht",
-          "description": "December 31st. Queer NYE party. Be Gay Do Crime is BACK at ACU this New Years, for our very own Queer party. “Be Gay Do NYE” NO dress codes, NO judgement, just hot queer vibes, 3 iconic DJ’s and a New Years Party to remember. Shake your ass off to a mix of upbeat techno,...",
-          "url": "https://acu.nl/events/20261231/be-gay-do-nye",
-          "tags": []
-        },
-        {
-          "id": "acu-20270423-marije-bruinsma-album-release-show",
-          "title": "Marije Bruinsma Album Release Show",
-          "start": "2027-04-23T00:00:00+02:00",
-          "end": "2027-04-23T00:00:00+02:00",
-          "location": "ACU, Voorstraat 71, Utrecht",
-          "description": "April 23rd. (cunty techno, roze trap, activist drum-’n-bass, glitterpunk). Marije Bruinsma is een activistische techno-cultleider en zelfbenoemd popicoon. Een kruising tussen Charli xcx en Brigitte Kaandorp met een klein vleugje Famke Louise. Maar dan nog rebelser. Met nummers als ‘Ieuw een…",
-          "url": "https://acu.nl/events/20270423/marije-bruinsma-album-release-show",
-          "tags": []
         }
       ]
     },
@@ -2451,19 +2387,6 @@
       "scene": "utrecht",
       "feedUrl": "https://clubbasis.nl/events/?ical=1",
       "events": [
-        {
-          "id": "basis-utrecht-10001531-1796425200-1796450400",
-          "title": "BASIS/ Luca Agnelli/ Jo3y3t/ BP-EM/ Ultimo",
-          "start": "2026-12-04T23:00:00+01:00",
-          "end": "2026-12-05T06:00:00+01:00",
-          "location": "BASIS, Oudegracht aan de Werf 97, Utrecht, 3511 AL, Netherlands",
-          "description": "//www.youtube.com/@basisclubutrecht",
-          "url": "https://clubbasis.nl/event/basis-luca-agnelli-jo3y3t-bp-em-ultimo/",
-          "tags": [
-            "Hardtechno",
-            "Industrial"
-          ]
-        },
         {
           "id": "basis-utrecht-10001528-1796511600-1796536800",
           "title": "BASIS/ Estella Boersma All Night Long",
@@ -4244,7 +4167,7 @@
           "start": "2026-12-12T11:00:00+01:00",
           "end": "2026-12-13T23:00:00+01:00",
           "location": "Archeon Museumpark, Alphen aan den Rijn",
-          "description": "Waar Fantasy en Historie samenkomen 12 &amp; 13 december 2026 Programma Zaterdag Programma Zondag Informatie &#038; tickets Fantasymarkt Midwinter Fair | 22e editie Heel museumpark Archeon staat in het teken van de 22e Midwinter Fair, hét Winterse Fantasy festival van Nederland! Waan je in een…",
+          "description": "Waar Fantasy en Historie samenkomen 12 &amp; 13 december 2026 Programma Zaterdag Programma Zondag Informatie &#038; tickets Blokkenschema Fantasymarkt Midwinter Fair | 22e editie Heel museumpark Archeon staat in het teken van de 22e Midwinter Fair, hét Winterse Fantasy festival van Nederland! Waan…",
           "url": "https://archeon.eu/midwinterfair/",
           "tags": []
         }

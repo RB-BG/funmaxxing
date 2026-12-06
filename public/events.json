@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T14:05:15.089Z",
+  "updatedAt": "2026-12-06T14:15:24.557Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -545,26 +545,6 @@
           "tags": []
         },
         {
-          "id": "32372",
-          "title": "Social Dance Club Night",
-          "start": "2026-12-05T23:15:00+01:00",
-          "end": "2026-12-06T04:00:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "‘Darling, don’t ever be too shy to dance your heart out’ Een avond waar stilstaan geen optie is en je jezelf verliest in een gevoel van vrijheid. Social Dance Club Night is een clubnacht waarin dans volledig centraal staat. De beste disco/funky/house selecties van Leroy Rey gepaard met de…",
-          "url": "https://ekko.nl/event/social-dance-club-night-7/",
-          "tags": []
-        },
-        {
-          "id": "31473",
-          "title": "Curselifter",
-          "start": "2026-12-05T19:30:00+01:00",
-          "end": "2026-12-05T22:30:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Sinds hun demo uit 2023 timmert de Utrechtse metallic hardcoreband flink aan de weg. Met releases, shows als support van Hatebreed en Malevolence en optredens op Revolution Calling, Roadburn en Jera On Air heeft de band inmiddels een stevige plek in de Nederlandse hardcore scene veroverd. Zware…",
-          "url": "https://ekko.nl/event/curselifter/",
-          "tags": []
-        },
-        {
           "id": "32701",
           "title": "Bleech 9:3",
           "start": "2027-01-13T20:00:00+01:00",
@@ -1014,16 +994,6 @@
       "scene": "utrecht",
       "feedUrl": "https://dehelling.nl/agenda",
       "events": [
-        {
-          "id": "helling-set-the-bar-w-atlantis-05-12-2026",
-          "title": "Set the Bar w/ Atlantis",
-          "start": "2026-12-05T22:00:00+01:00",
-          "end": "2026-12-06T03:00:00+01:00",
-          "location": "De Helling, Helling 7, Utrecht",
-          "description": "Fresh faces and filthy basses",
-          "url": "https://dehelling.nl/agenda/set-the-bar-w-atlantis-05-12-2026/",
-          "tags": []
-        },
         {
           "id": "helling-heleen-play-cah-kiki-annette-06-12-2026",
           "title": "HE:LEEN Play – CAH & Kiki Annette",
@@ -1645,86 +1615,6 @@
       "feedUrl": "https://www.podiuminfo.nl/podium/3071/concerten/TivoliVredenburg/Utrecht/",
       "events": [
         {
-          "id": "490586",
-          "title": "Rianne",
-          "start": "2026-12-05T20:00:00+01:00",
-          "end": "2026-12-05T22:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "De frisse Nederlandse indiepopartiest Rianne, voorheen bekend als The Indien, gaat verder onder haar eigen naam. Het project van frontvrouw Rianne Walther viel op met haar hoge, Stevie Nicks-achtige stem en groeide de afgelopen jaren uit tot een vaste waarde in de Nederlandse indiescene. Na EP’s…",
-          "url": "https://www.podiuminfo.nl/concert/490586/Rianne/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "497865",
-          "title": "Vinylfeestje",
-          "start": "2026-12-05T20:00:00+01:00",
-          "end": "2026-12-05T22:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Het populaire Vinylfeestje keert terug in TivoliVredenburg. Een vriendengroep uit Utrecht brengt een uitgebreide selectie van dansbare platen mee, variërend van 7-inch singles tot favoriete parels. Bezoekers kunnen door de collectie bladeren en hun gewenste nummers aan een van de Vinyl-DJ's geven.…",
-          "url": "https://www.podiuminfo.nl/concert/497865/Vinylfeestje/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "498064",
-          "title": "BLTNM",
-          "start": "2026-12-05T20:00:00+01:00",
-          "end": "2026-12-05T22:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "BLTNM, dat in 2019 begon als een onafhankelijk Palestijns platenlabel, heeft zich snel ontwikkeld tot een leidende vernieuwer binnen de Arabische hiphop. Onder leiding van rapper Shabjdeed en producer Al Nather creëerde het collectief een uniek geluid dat trap, bassmuziek en experimentele…",
-          "url": "https://www.podiuminfo.nl/concert/498064/BLTNM/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "473017",
-          "title": "Luar Na Lubre - LUBRE: 40th Anniversary Tour",
-          "start": "2026-12-05T20:15:00+01:00",
-          "end": "2026-12-05T22:15:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Het veelkoppige gezelschap Luar Na Lubre is een traditionele folkband uit Galicië, een Spaanse regio die bekendstaat om haar Keltische invloeden. De band combineert Galicische volksmuziek met moderne arrangementen. Luar Na Lubre verwierf in 1996 wereldwijde bekendheid toen Mike Oldfield hun nummer…",
-          "url": "https://www.podiuminfo.nl/concert/473017/Luar-Na-Lubre-LUBRE-40th-Anniversary-Tour/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "473654",
-          "title": "Göksel",
-          "start": "2026-12-05T20:30:00+01:00",
-          "end": "2026-12-05T22:30:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Göksel beweegt zich al jaren op het snijvlak van melancholie en elegantie. Haar nummers klinken alsof ze rechtstreeks uit de nacht van Istanbul zijn geplukt: weemoedig, stijlvol en met een subtiele spanning die diep raakt zonder overdreven te zijn. Waar veel Turkse popmuziek neigt naar drama, zoekt…",
-          "url": "https://www.podiuminfo.nl/concert/473654/Goksel/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "499308",
-          "title": "Park 6",
-          "start": "2026-12-05T22:30:00+01:00",
-          "end": "2026-12-06T00:30:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Park 6 is een gratis hangout in Utrecht, ideaal om in de weekendsfeer te komen. Bezoekers kunnen er genieten van goede muziek, vrienden uitdagen aan de tafeltennistafel of andere spellen spelen. Het is een laagdrempelige plek om na een show te blijven hangen, je op te warmen voor een clubnight, of…",
-          "url": "https://www.podiuminfo.nl/concert/499308/Park-6/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "499511",
-          "title": "MOTIV: Moody Mehran, Kara Okay, CVNTS & more",
-          "start": "2026-12-05T23:55:00+01:00",
-          "end": "2026-12-06T01:55:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Het MOTIV-collectief keert terug, al twee jaar een invloedrijke factor in de hardhouse scene met hun focus op pure, energieke dansvloermuziek. Deze avond brengt alles samen waar MOTIV voor staat, met onder meer een twee uur durende back-to-back set van Moody Mehran en Kara Okay. Moody Mehran staat…",
-          "url": "https://www.podiuminfo.nl/concert/499511/MOTIV-Moody-Mehran-Kara-Okay-CVNTS-more/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "499512",
-          "title": "Wasserette december",
-          "start": "2026-12-05T23:55:00+01:00",
-          "end": "2026-12-06T01:55:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "In december wordt de Ronda-zaal opnieuw omgetoverd met tropische klanken, met een levendige mix van Dancehall, Afro, R&B, Latin en meer. Bezoekers kunnen zich opmaken voor een avond vol energieke danspasjes en onvergetelijke ritmes. Het event belooft een bruisende sfeer waarin verschillende…",
-          "url": "https://www.podiuminfo.nl/concert/499512/Wasserette-december/TivoliVredenburg/",
-          "tags": []
-        },
-        {
           "id": "472083",
           "title": "Nu Art Orchestra feat. Anna Webber - Juno",
           "start": "2026-12-06T15:00:00+01:00",
@@ -1863,6 +1753,86 @@
           "description": "ULTRAJAZZ organiseert op Rabo Open Stage een jazzsessie waarin muziek en ontmoeting centraal staan. De avond begint met een openingsset van een uur. De host nodigt daarvoor verschillende musici uit om een ode te brengen aan de jazztraditie en aan musici uit heden en verleden. Na de openingsset is…",
           "url": "https://www.podiuminfo.nl/concert/504210/ULTRAJAZZ-x-TivoliVredenburg/TivoliVredenburg/",
           "tags": []
+        },
+        {
+          "id": "481346",
+          "title": "Kreukelzone: De Zingende Dokters",
+          "start": "2026-12-11T15:00:00+01:00",
+          "end": "2026-12-11T17:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Kreukelzone presenteert twee keer per maand op de Vredenburg Open Stage semi-akoestische popmuziek met levenservaring. Deze editie staat De Zingende Dokters op het podium, een nostalgische Nederpop-coverband. Zij bieden een muzikale behandeling tegen knikkende knieën en plankenkoorts, en nemen het…",
+          "url": "https://www.podiuminfo.nl/concert/481346/Kreukelzone-De-Zingende-Dokters/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "491317",
+          "title": "Sophie Straat",
+          "start": "2026-12-11T20:00:00+01:00",
+          "end": "2026-12-11T22:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Extra én laatste show van albumtour Wie De Fak Is Sophie Straat - Wie de fak is Sophie Straat? Sophie Straat is de frontvrouw van de band (/groep/beweging) Sophie Straat – in hun muziek heeft de boodschap altijd prioriteit. Met slim bedachte liedjes over sociaal-maatschappelijke problemen als…",
+          "url": "https://www.podiuminfo.nl/concert/491317/Sophie-Straat/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "505516",
+          "title": "Rabo Open Stage: Sophie Josephine",
+          "start": "2026-12-11T22:30:00+01:00",
+          "end": "2026-12-12T00:30:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Sophie Josephine is een Nederlandse zangeres en liedjesschrijver die persoonlijke, eerlijke verhalen verwerkt in haar muziek. Haar zuivere stem en herkenbare teksten staan centraal. Ze treedt op met haar band, met wie ze werkt aan een EP.",
+          "url": "https://www.podiuminfo.nl/concert/505516/Rabo-Open-Stage-Sophie-Josephine/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "496227",
+          "title": "Mama Africa - 9 Year Anniversary",
+          "start": "2026-12-11T23:55:00+01:00",
+          "end": "2026-12-12T01:55:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Mama Africa viert zijn negenjarig jubileum met een speciale editie op vrijdag 11 december in TivoliVredenburg. Dit evenement belooft een onvergetelijke avond vol Afro Beats, Azonto, Kuduro, Coupé Décalé en Ndombolo, de karakteristieke geluiden die Mama Africa hebben gevestigd als het grootste…",
+          "url": "https://www.podiuminfo.nl/concert/496227/Mama-Africa-9-Year-Anniversary/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "500591",
+          "title": "HRMNY: Rose Ringed - All Night",
+          "start": "2026-12-11T23:55:00+01:00",
+          "end": "2026-12-12T01:55:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "HRMNY, het geesteskind van de Amsterdamse dj en producer Rose Ringed, presenteert een clubnacht vol melodische techno en euforie. Rose Ringed debuteerde in 2018 met zijn EP 'Spring Memories' en ontving datzelfde jaar al steun van Kölsch voor zijn track 'In Your Arms Again' op BBC Radio 1. Sindsdien…",
+          "url": "https://www.podiuminfo.nl/concert/500591/HRMNY-Rose-Ringed-All-Night/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "501648",
+          "title": "Utrechtse Meezingerij met Dickens Kerstkoor Mizzelto",
+          "start": "2026-12-12T13:00:00+01:00",
+          "end": "2026-12-12T15:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "De Utrechtse Meezingerij brengt mensen samen om bekende en minder bekende Nederlandstalige liederen te zingen. Het initiatief van Charles Chamboné verwelkomt deelnemers van alle leeftijden en zangniveaus. Tijdens deze editie is Dickens Kerstkoor Mizzelto te gast. Bezoekers zingen gezamenlijk mee…",
+          "url": "https://www.podiuminfo.nl/concert/501648/Utrechtse-Meezingerij-met-Dickens-Kerstkoor-Mizzelto/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "495437",
+          "title": "Het Danspaleis!",
+          "start": "2026-12-12T14:00:00+01:00",
+          "end": "2026-12-12T16:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Het Danspaleis biedt een ouderwets gezellig dansfeest voor ouderen en iedereen die graag danst. Als 'tankstation van levensvreugde' is het doel om ouderen in Nederland vitaal en betrokken te houden. Muziek dient als een krachtig middel om mensen samen te brengen en in beweging te krijgen. Een…",
+          "url": "https://www.podiuminfo.nl/concert/495437/Het-Danspaleis!/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "494090",
+          "title": "One Direction Fanparty",
+          "start": "2026-12-12T19:30:00+01:00",
+          "end": "2026-12-12T21:30:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Op zaterdag 12 december host TivoliVredenburg de One Direction Fanparty in de Ronda, een evenement geheel gewijd aan de wereldberoemde boyband. Speciaal voor 'directioners' die geen genoeg kunnen krijgen van de hits, belooft deze avond een energieke duik in het muzikale repertoire van One…",
+          "url": "https://www.podiuminfo.nl/concert/494090/One-Direction-Fanparty/TivoliVredenburg/",
+          "tags": []
         }
       ]
     },
@@ -1883,6 +1853,16 @@
       "scene": "games",
       "feedUrl": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
       "events": [
+        {
+          "id": "615764",
+          "title": "OONGA BOONGA of Cthulhu: The Lost Shepherd (Begginer Friendly)",
+          "start": "2026-12-09T19:00:00+01:00",
+          "end": "2026-12-09T22:00:00+01:00",
+          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
+          "description": "OONGA BOONGA of Cthulhu: The Lost Shepherd (Begginer Friendly) Wed 9/12 7-10pm at Subcultures @Silver Heron Studios English, Call of Cthulhu Written by Sandy Petersen Call of Cthulhu is a horror fiction role-playing game based on H. P. Lovecraft's story of the same name and the associated Cthulhu…",
+          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
+          "tags": []
+        },
         {
           "id": "614911",
           "title": "D&D 5.5e Phandelver: Thralls of Eternality",
@@ -2004,6 +1984,18 @@
       "feedUrl": "https://www.lab-monkey.nl/wp-json/tribe/events/v1/events",
       "events": [
         {
+          "id": "lab-monkey-23988",
+          "title": "Commander Tuesday",
+          "start": "2026-12-08T18:00:00+01:00",
+          "end": "2026-12-08T23:00:00+01:00",
+          "location": "t Lab, Utrecht",
+          "description": "De gebruikelijke Commander Tuesday bij &#8217;t Lab. &nbsp; Maximaal 44 spelers per event, dus weer er snel bij! Een paar kleine mededelingen: • Kom niet voor eventjes en kom op tijd. Zo ontneem je de beperkte plek van de spelers die wel een hele avond kunnen. • Hoard niet alle ticket maar geef…",
+          "url": "https://www.lab-monkey.nl/event_new/commander-tuesday-255/",
+          "tags": [
+            "Commander"
+          ]
+        },
+        {
           "id": "lab-monkey-11402",
           "title": "Ladies Knight",
           "start": "2026-12-08T19:00:00+01:00",
@@ -2013,6 +2005,18 @@
           "url": "https://www.lab-monkey.nl/event_new/ladiesknight-2023/",
           "tags": [
             "Ladies'(K)night"
+          ]
+        },
+        {
+          "id": "lab-monkey-23990",
+          "title": "Weekly Draft",
+          "start": "2026-12-10T19:00:00+01:00",
+          "end": "2026-12-10T23:00:00+01:00",
+          "location": "t Lab, Utrecht",
+          "description": "Elke week kan je bij &#8216;T Lab in Utrecht terecht voor een Booster Draft van de nieuwste Magic the Gathering set. We beginnen stipt om 19:00, dus wees op tijd! Boosterprijzen worden toegekend op basis van je succes op het toernooi. Draft Deelnamekosten: €27,50 We spelen 3 rondes Swiss (je kunt…",
+          "url": "https://www.lab-monkey.nl/event_new/weekly-draft-138/",
+          "tags": [
+            "Draft"
           ]
         }
       ]
@@ -2192,33 +2196,6 @@
       "feedUrl": "https://www.vechtclub.nl/beton-t/agenda",
       "events": [
         {
-          "id": "beton-gentle-yoga-5",
-          "title": "Gentle Yoga",
-          "start": "2026-12-06T00:00:00+01:00",
-          "end": "2026-12-06T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/gentle-yoga-5/",
-          "tags": [
-            "Gratis",
-            "Workshop",
-            "Kantine"
-          ]
-        },
-        {
-          "id": "beton-fieb-x-bakkerij-kadet-wijnproeverij",
-          "title": "Fieb x bakkerij Kadet wijnproeverij",
-          "start": "2026-12-06T00:00:00+01:00",
-          "end": "2026-12-06T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/fieb-x-bakkerij-kadet-wijnproeverij/",
-          "tags": [
-            "Eten / Drinken",
-            "Kantine"
-          ]
-        },
-        {
           "id": "beton-cursus-pottenbakken-meerdere-dagen-en-tijden-28",
           "title": "Cursus pottenbakken – meerdere dagen en tijden",
           "start": "2026-12-07T00:00:00+01:00",
@@ -2286,6 +2263,32 @@
             "Workshop",
             "Vechtclub Keiland"
           ]
+        },
+        {
+          "id": "beton-maak-je-eigen-neonledlamp-in-een-dag-8",
+          "title": "Maak je eigen neonledlamp in één dag",
+          "start": "2026-12-07T00:00:00+01:00",
+          "end": "2026-12-07T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/maak-je-eigen-neonledlamp-in-een-dag-8/",
+          "tags": [
+            "Workshop",
+            "Vechtclub Keiland"
+          ]
+        },
+        {
+          "id": "beton-brazilian-dance-forro",
+          "title": "Brazilian dance forró",
+          "start": "2026-12-07T00:00:00+01:00",
+          "end": "2026-12-07T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/brazilian-dance-forro/",
+          "tags": [
+            "Dans",
+            "Kantine"
+          ]
         }
       ]
     },
@@ -2297,6 +2300,36 @@
       "scene": "utrecht",
       "feedUrl": "https://acu.nl/events/feed/",
       "events": [
+        {
+          "id": "acu-20270817-eectronic-open-stage-27",
+          "title": "EECtronic open stage",
+          "start": "2027-08-17T00:00:00+02:00",
+          "end": "2027-08-17T00:00:00+02:00",
+          "location": "ACU, Voorstraat 71, Utrecht",
+          "description": "August 17th. For all your EECtronic experiments. This event is an 18+ event. All forms of Electronic experiments and all genres are welcome. Buildup starts at 19:00. The bar is open at: 19:00 We start playing around 20:30. Half a circle of tables is set up on the floor. Be there at 19:00 to claim...",
+          "url": "https://acu.nl/events/20270817/eectronic-open-stage-27",
+          "tags": []
+        },
+        {
+          "id": "acu-20270615-eectronic-open-stage-26",
+          "title": "EECtronic open stage",
+          "start": "2027-06-15T00:00:00+02:00",
+          "end": "2027-06-15T00:00:00+02:00",
+          "location": "ACU, Voorstraat 71, Utrecht",
+          "description": "June 15th. For all your EECtronic experiments. This event is an 18+ event. All forms of Electronic experiments and all genres are welcome. Buildup starts at 19:00. The bar is open at: 19:00 We start playing around 20:30. Half a circle of tables is set up on the floor. Be there at 19:00 to claim...",
+          "url": "https://acu.nl/events/20270615/eectronic-open-stage-26",
+          "tags": []
+        },
+        {
+          "id": "acu-20270420-eectronic-open-stage-25",
+          "title": "EECtronic open stage",
+          "start": "2027-04-20T00:00:00+02:00",
+          "end": "2027-04-20T00:00:00+02:00",
+          "location": "ACU, Voorstraat 71, Utrecht",
+          "description": "April 20th. For all your EECtronic experiments. This event is an 18+ event. All forms of Electronic experiments and all genres are welcome. Buildup starts at 19:00. The bar is open at: 19:00 We start playing around 20:30. Half a circle of tables is set up on the floor. Be there at 19:00 to claim...",
+          "url": "https://acu.nl/events/20270420/eectronic-open-stage-25",
+          "tags": []
+        },
         {
           "id": "acu-20270124-deftera-band-ft-consensual-peggy",
           "title": "Deftera Band",
@@ -2356,26 +2389,6 @@
           "description": "December 10th.",
           "url": "https://acu.nl/events/20261210/agripunk-fundraising-party",
           "tags": []
-        },
-        {
-          "id": "acu-20261217-driftig",
-          "title": "DRIFTIG",
-          "start": "2026-12-17T00:00:00+01:00",
-          "end": "2026-12-17T00:00:00+01:00",
-          "location": "ACU, Voorstraat 71, Utrecht",
-          "description": "December 17th. Ziedend. Tierend. Laaiend. DRIFTIG. Het is boos en het is Nederlandstalig… Het is DRIFTIG. Verschillende bands en dichters krijgen vanavond alle ruimte op het podium om hun emoties de vrije loop te laten. Dans, mosh, spring of schreeuw al je frustratie eruit tijdens deze eerste…",
-          "url": "https://acu.nl/events/20261217/driftig",
-          "tags": []
-        },
-        {
-          "id": "acu-20261220-bodies-out-of-service",
-          "title": "Bodies Out Of Service",
-          "start": "2026-12-20T00:00:00+01:00",
-          "end": "2026-12-20T00:00:00+01:00",
-          "location": "ACU, Voorstraat 71, Utrecht",
-          "description": "December 20th. Performance, Dance, Popular Spectacle. Where do our bodies stand? What does it mean to inhabit a body in a world full of expectations? How do gender, identity and the roles we are assigned shape the way we move, express ourselves and relate to others? Bodies Out of Service is a new…",
-          "url": "https://acu.nl/events/20261220/bodies-out-of-service",
-          "tags": []
         }
       ]
     },
@@ -2387,18 +2400,6 @@
       "scene": "utrecht",
       "feedUrl": "https://clubbasis.nl/events/?ical=1",
       "events": [
-        {
-          "id": "basis-utrecht-10001528-1796511600-1796536800",
-          "title": "BASIS/ Estella Boersma All Night Long",
-          "start": "2026-12-05T23:00:00+01:00",
-          "end": "2026-12-06T06:00:00+01:00",
-          "location": "BASIS, Oudegracht aan de Werf 97, Utrecht, 3511 AL, Netherlands",
-          "description": "//www.youtube.com/@basisclubutrecht",
-          "url": "https://clubbasis.nl/event/basis-estella-boersma-all-night-long/",
-          "tags": [
-            "Techno"
-          ]
-        },
         {
           "id": "basis-utrecht-10001521-1797031800-1797055200",
           "title": "BASIS/ BØĘRY/ D|K|OXY/ Jaz Jagers/ SEMPLIFIER",
@@ -2842,16 +2843,6 @@
       "scene": "orkest",
       "feedUrl": "https://www.moviesinconcert.nl/index.php?page=concertlist&sorter=datum",
       "events": [
-        {
-          "id": "80089",
-          "title": "The Music of The Lord of The Rings  A Tribute to Howard Shore",
-          "start": "2026-12-05T20:00:00.000Z",
-          "end": "2026-12-05T23:00:00.000Z",
-          "location": "Eindhoven, Netherlands",
-          "url": "https://www.moviesinconcert.nl/index.php?page=view&id=80089",
-          "description": "Experience the majestic music of the legendary Lord of the Rings films in a breathtaking concert that will transport you into the heart of Tolkien’s universe.<BR><BR>Howard Shore’s iconic soundtrack has captivated millions across the world – and now, RedEvents brings it to life in",
-          "tags": []
-        },
         {
           "id": "77141",
           "title": "Candlelight Concerts: A tribute to Hans Zimmer",
@@ -4167,7 +4158,7 @@
           "start": "2026-12-12T11:00:00+01:00",
           "end": "2026-12-13T23:00:00+01:00",
           "location": "Archeon Museumpark, Alphen aan den Rijn",
-          "description": "Waar Fantasy en Historie samenkomen 12 &amp; 13 december 2026 Programma Zaterdag Programma Zondag Informatie &#038; tickets Blokkenschema Fantasymarkt Midwinter Fair | 22e editie Heel museumpark Archeon staat in het teken van de 22e Midwinter Fair, hét Winterse Fantasy festival van Nederland! Waan…",
+          "description": "Waar Fantasy en Historie samenkomen 12 &amp; 13 december 2026 Programma Zaterdag Programma Zondag Informatie &#038; tickets Blokkenschema Fantasy markt Midwinter Fair | 22e editie Heel museumpark Archeon staat in het teken van de 22e Midwinter Fair, hét Winterse Fantasy festival van Nederland! Waan…",
           "url": "https://archeon.eu/midwinterfair/",
           "tags": []
         }
@@ -5565,6 +5556,17 @@
       "feedUrl": "https://www.buhurtinternational.com/tournaments",
       "events": [
         {
+          "id": "bi-gabreta",
+          "title": "Gabreta",
+          "start": "2027-08-14T00:00:00+02:00",
+          "end": "2027-08-14T23:00:00+02:00",
+          "location": "Czech Republic",
+          "country": "Czech Republic",
+          "description": "Buhurt-toernooi in Czech Republic.",
+          "url": "https://www.buhurtinternational.com/tournament/gabreta",
+          "tags": []
+        },
+        {
           "id": "bi-dame-dacier-2027",
           "title": "Dame d&#39;Acier 2027",
           "start": "2027-01-09T00:00:00+01:00",
@@ -5683,6 +5685,17 @@
           "country": "United Kingdom",
           "description": "Buhurt-toernooi in United Kingdom.",
           "url": "https://www.buhurtinternational.com/tournament/castleton-cup",
+          "tags": []
+        },
+        {
+          "id": "bi-alpine-warrior-2027",
+          "title": "Alpine Warrior 2027",
+          "start": "2027-05-01T00:00:00+02:00",
+          "end": "2027-05-01T23:00:00+02:00",
+          "location": "Austria",
+          "country": "Austria",
+          "description": "Buhurt-toernooi in Austria.",
+          "url": "https://www.buhurtinternational.com/tournament/alpine-warrior-2027",
           "tags": []
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T16:44:36.159Z",
+  "updatedAt": "2026-12-08T16:22:12.339Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -13,9 +13,9 @@
           "id": "17011",
           "title": "*Sold out* WIDOWSPEAK (USA - Captured Tracks) + John Andrews & the Yawns",
           "start": "2026-12-09T20:00:00+01:00",
-          "end": "2026-12-09T23:30:00+01:00",
+          "end": "2026-12-09T23:00:00+01:00",
           "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
-          "description": "Restaurant Punk Dog open vanaf 17 uur! \n20 uur zaal open \n20.30 uur John Andrews & the Yawns \n21.15 uur Widowspeak \n  \nWidowspeak & dB’s hebben een liefdevolle relatie. Op elke EU tour die de band tot nu toe deed (de eerste in november 2011), mochten we Widowspeak in dB’s verwelkomen. En ja, ook…",
+          "description": "//www.youtube.com/watch?v=6cdrrfhJfdI",
           "url": "https://dbstudio.nl/event/widowpeak-usa-captured-tracks/",
           "tags": [
             "Indie Rock"
@@ -24,7 +24,7 @@
         {
           "id": "18013",
           "title": "BOOGIEFEST w/ THE PHANTOM FOUR + POWERSOLO (DK) + LES ROBOTS + DJ's Dab & Coldsweat",
-          "start": "2026-12-11T19:00:00+01:00",
+          "start": "2026-12-11T19:30:00+01:00",
           "end": "2026-12-11T23:30:00+01:00",
           "location": "dB's, Vlampijpstraat 63, Utrecht",
           "description": "//www.youtube.com/watch?v=JvGJoNkOiI0&list=RDEMirtnqvDDDeZyE7OQE8A0zg&start_radio=1&rv=nTlc5hilKH4",
@@ -68,7 +68,7 @@
           "start": "2026-12-18T20:00:00+01:00",
           "end": "2026-12-18T23:00:00+01:00",
           "location": "dB's, Vlampijpstraat 63, Utrecht",
-          "description": "Als je straks onder de kerstboom zit, ben je blij dat je hier nog wat energie hebt kunnen tanken. YES! Drie bands met hun roots in postpunk en hardcore en ijzersterke liverreputaties.\nMARCH is de band rondom frontvrouw FLEUR. Punk infused rock & hardcore van een band die onophoudelijk tourt en alle…",
+          "description": "//www.youtube.com/watch?v=6AvY1qHHiO8&list=RD6AvY1qHHiO8&start_radio=1",
           "url": "https://dbstudio.nl/event/march-mikki-wood-third-ego/",
           "tags": [
             "Concert",
@@ -82,7 +82,7 @@
           "start": "2026-12-19T20:00:00+01:00",
           "end": "2026-12-19T23:00:00+01:00",
           "location": "dB's, Vlampijpstraat 63, Utrecht",
-          "description": "//www.youtube.com/watch?v=pJpzWgDOzNw&list=RDpJpzWgDOzNw&start_radio=1",
+          "description": "//www.youtube.com/watch?v=VhUgpByLTU0",
           "url": "https://dbstudio.nl/event/desinteresse-album-release-tour/",
           "tags": [
             "80's",
@@ -432,6 +432,36 @@
           "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
           "description": "Perfect Indie Disco XL is terug met de traditionele eindejaarseditie; een glorieuze indie-manifestatie in EKKO om het jaar mee af te sluiten. Met de muzikale oudejaarsconference door Arie van Vliet, een indiepopquiz, een drag performance van Jessica Delusion Chromatics en twee veelbelovende…",
           "url": "https://ekko.nl/event/perfect-indie-disco-xl-2026/",
+          "tags": []
+        },
+        {
+          "id": "32923",
+          "title": "Bus 12",
+          "start": "2027-01-21T23:00:00+01:00",
+          "end": "2027-01-22T03:00:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Vanaf september werken we met gratis tickets voor BUS 12. Reserveer een gratis ticket (op=op, geldig tot 00:12). Aan de deur altijd €4,50. Tentamenstress of toe aan een nieuwe bestemming? Geen zorgen, BUS 12 haalt je op. Met een ervaren buschauffeur aan het stuur en barpersoneel dat vooralsnog niet…",
+          "url": "https://ekko.nl/event/bus-12-224/",
+          "tags": []
+        },
+        {
+          "id": "32909",
+          "title": "HolyBrune",
+          "start": "2027-04-14T20:00:00+02:00",
+          "end": "2027-04-14T22:15:00+02:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "De Franse zangeres HolyBrune mixt soul en funk uit de jaren 80 met eigentijdse pop en R&#038;B. Haar sound wordt gekenmerkt door warme synthesizers, funky grooves en haar herkenbare stem. Ze werkte meermaals samen met producer Dabeull, onder andere op de gouden single ‘You &#038; I’, en stond…",
+          "url": "https://ekko.nl/event/holybrune/",
+          "tags": []
+        },
+        {
+          "id": "32916",
+          "title": "Bus 12",
+          "start": "2027-01-14T23:00:00+01:00",
+          "end": "2027-01-15T03:00:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Vanaf september werken we met gratis tickets voor BUS 12. Reserveer een gratis ticket (op=op, geldig tot 00:12). Aan de deur altijd €4,50. Tentamenstress of toe aan een nieuwe bestemming? Geen zorgen, BUS 12 haalt je op. Met een ervaren buschauffeur aan het stuur en barpersoneel dat vooralsnog niet…",
+          "url": "https://ekko.nl/event/bus-12-222/",
           "tags": []
         },
         {
@@ -974,16 +1004,6 @@
       "scene": "utrecht",
       "feedUrl": "https://dehelling.nl/agenda",
       "events": [
-        {
-          "id": "helling-the-scratch-support-dug-07-12-2026",
-          "title": "The Scratch + support DUG",
-          "start": "2026-12-07T20:00:00+01:00",
-          "end": "2026-12-07T23:00:00+01:00",
-          "location": "De Helling, Helling 7, Utrecht",
-          "description": "Oer-Ierse folkmetalheads met het hart op de juiste plek",
-          "url": "https://dehelling.nl/agenda/the-scratch-support-dug-07-12-2026/",
-          "tags": []
-        },
         {
           "id": "helling-warbuhl-support-wabr-10-12-2026",
           "title": "Warbuhl + support WABR",
@@ -1595,16 +1615,6 @@
       "feedUrl": "https://www.podiuminfo.nl/podium/3071/concerten/TivoliVredenburg/Utrecht/",
       "events": [
         {
-          "id": "474718",
-          "title": "Kingfishr",
-          "start": "2026-12-07T20:00:00+01:00",
-          "end": "2026-12-07T22:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Kingfishr ontstond aan de University of Limerick en maakt melodieuze folkrock met invloeden uit traditionele Ierse muziek. De band combineert intieme songs met grootse arrangementen en groeide de afgelopen jaren snel, met uitverkochte shows en miljoenen streams als gevolg. Ook live valt de sterke…",
-          "url": "https://www.podiuminfo.nl/concert/474718/Kingfishr/TivoliVredenburg/",
-          "tags": []
-        },
-        {
           "id": "479878",
           "title": "Polyphia",
           "start": "2026-12-08T19:00:00+01:00",
@@ -1823,6 +1833,16 @@
           "description": "Park 6 is een gratis hangout in Utrecht, ideaal om in de weekendsfeer te komen. Bezoekers kunnen er genieten van goede muziek, vrienden uitdagen aan de tafeltennistafel of andere spellen spelen. Het is een laagdrempelige plek om na een show te blijven hangen, je op te warmen voor een clubnight, of…",
           "url": "https://www.podiuminfo.nl/concert/499312/Park-6/TivoliVredenburg/",
           "tags": []
+        },
+        {
+          "id": "499311",
+          "title": "4AM",
+          "start": "2026-12-12T23:55:00+01:00",
+          "end": "2026-12-13T01:55:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Na meerdere uitverkochte edities keert 4AM. op 12 december terug in Utrecht met een speciale editie in de Ronda. Deze keer wordt de zaal omgebouwd tot een 360° boiler room setting, waarbij het podium onderdeel wordt van de dansvloer. Dit biedt een unieke opstelling waarbij het publiek volledig…",
+          "url": "https://www.podiuminfo.nl/concert/499311/4AM/TivoliVredenburg/",
+          "tags": []
         }
       ]
     },
@@ -1920,6 +1940,16 @@
           "end": "2026-12-16T22:00:00+01:00",
           "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
           "description": "The Sunken Lair, A 4th Level D&amp;D 5th (2014) edition one shot Wed 16/12 7-10pm at Subcultures @De Bierkantine English, Dungeons &amp; Dragons 5th Edition Note: This will be the first time this player has ever DM'ed. So expect this one shot to be average at best. Captain Shipbeard unfortunately…",
+          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
+          "tags": []
+        },
+        {
+          "id": "615960",
+          "title": "Hallmark Christmas Movie TTRPG (beginner friendly!)",
+          "start": "2026-12-16T19:00:00+01:00",
+          "end": "2026-12-16T22:00:00+01:00",
+          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
+          "description": "Hallmark Christmas Movie TTRPG (beginner friendly!) Wed 16/12 7-10pm at Subcultures @Silver Heron Studios English, Indie RPG Written by Nick Tourville Ever wanted to star in your own cheesy holiday romcom? It’s the holiday season once again in your quaint small town. There are carols to be sung,…",
           "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
           "tags": []
         },
@@ -2196,34 +2226,6 @@
       "feedUrl": "https://www.vechtclub.nl/beton-t/agenda",
       "events": [
         {
-          "id": "beton-workshop-radicaal-problemen-oplossen-met-faam",
-          "title": "WORKSHOP – radicaal problemen oplossen met FAAM",
-          "start": "2026-12-08T00:00:00+01:00",
-          "end": "2026-12-08T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/workshop-radicaal-problemen-oplossen-met-faam/",
-          "tags": [
-            "Workshop",
-            "Kantine"
-          ]
-        },
-        {
-          "id": "beton-vechtsport-stop-motion-animatie-met-pim-ter-braak",
-          "title": "Vechtsport stop-motion animatie met Pim ter Braak",
-          "start": "2026-12-08T00:00:00+01:00",
-          "end": "2026-12-08T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/vechtsport-stop-motion-animatie-met-pim-ter-braak/",
-          "tags": [
-            "Film",
-            "Gratis",
-            "Kunst",
-            "Kantine"
-          ]
-        },
-        {
           "id": "beton-charlie-reads-the-work-of-3",
           "title": "Charlie reads the work of…",
           "start": "2026-12-09T00:00:00+01:00",
@@ -2234,6 +2236,90 @@
           "tags": [
             "Kunst",
             "Kantine"
+          ]
+        },
+        {
+          "id": "beton-hunch-film-festival",
+          "title": "Hunch. Film Festival",
+          "start": "2026-12-12T00:00:00+01:00",
+          "end": "2026-12-12T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/hunch-film-festival/",
+          "tags": [
+            "Festival",
+            "Film",
+            "Kunst",
+            "Kantine"
+          ]
+        },
+        {
+          "id": "beton-bikes-under-dykes-presents-winter-movie-nights-2",
+          "title": "Bikes under Dykes x Filmhuis Pluis",
+          "start": "2026-12-13T00:00:00+01:00",
+          "end": "2026-12-13T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/bikes-under-dykes-presents-winter-movie-nights-2/",
+          "tags": [
+            "Film",
+            "Gratis",
+            "Kantine"
+          ]
+        },
+        {
+          "id": "beton-copy-kiem-zine-workshop-4",
+          "title": "Copy & Kiem (zine workshop)",
+          "start": "2026-12-13T00:00:00+01:00",
+          "end": "2026-12-13T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/copy-kiem-zine-workshop-4/",
+          "tags": [
+            "Gratis",
+            "Workshop",
+            "Kantine"
+          ]
+        },
+        {
+          "id": "beton-cursus-pottenbakken-meerdere-dagen-en-tijden-29",
+          "title": "Cursus pottenbakken – meerdere dagen en tijden",
+          "start": "2026-12-14T00:00:00+01:00",
+          "end": "2026-12-14T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/cursus-pottenbakken-meerdere-dagen-en-tijden-29/",
+          "tags": [
+            "Workshop",
+            "Vechtclub XL"
+          ]
+        },
+        {
+          "id": "beton-schilderles-diverse-dagen-49",
+          "title": "Schilderles – diverse dagen",
+          "start": "2026-12-14T00:00:00+01:00",
+          "end": "2026-12-14T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/schilderles-diverse-dagen-49/",
+          "tags": [
+            "Kunst",
+            "Workshop",
+            "Vechtclub XL"
+          ]
+        },
+        {
+          "id": "beton-robotics-lessen-voor-kinderen-diverse-dagen-34",
+          "title": "Robotics lessen voor kinderen – diverse dagen",
+          "start": "2026-12-14T00:00:00+01:00",
+          "end": "2026-12-14T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/robotics-lessen-voor-kinderen-diverse-dagen-34/",
+          "tags": [
+            "Kinderen",
+            "Workshop",
+            "Vechtclub XL"
           ]
         }
       ]
@@ -2651,6 +2737,18 @@
             "Hard house",
             "Trance"
           ]
+        },
+        {
+          "id": "basis-utrecht-10001558-1807311600-1807336800",
+          "title": "BASIS/ 2HOT2PLAY/ AMMARA/ iMarly/ THISO",
+          "start": "2027-04-09T23:00:00+02:00",
+          "end": "2027-04-10T06:00:00+02:00",
+          "location": "BASIS, Oudegracht aan de Werf 97, Utrecht, 3511 AL, Netherlands",
+          "description": "//www.youtube.com/@basisclubutrecht",
+          "url": "https://clubbasis.nl/event/basis-2hot2play-ammara-imarly-thiso/",
+          "tags": [
+            "Bounce"
+          ]
         }
       ]
     },
@@ -2812,16 +2910,6 @@
       "scene": "orkest",
       "feedUrl": "https://www.moviesinconcert.nl/index.php?page=concertlist&sorter=datum",
       "events": [
-        {
-          "id": "77221",
-          "title": "Home Alone in Concert",
-          "start": "2026-12-07T20:00:00.000Z",
-          "end": "2026-12-07T23:00:00.000Z",
-          "location": "Nijmegen, Netherlands",
-          "url": "https://www.moviesinconcert.nl/index.php?page=view&id=77221",
-          "description": "John Williams - Home Alone<BR><BR>Home Alone in Concert brings the ultimate Christmas classic back to the big screen with live orchestra and choir<BR><BR>This Christmas, Cinema in Concert brings one of the most beloved Christmas films of all time back to the stage: Home Alone in Concert. During this",
-          "tags": []
-        },
         {
           "id": "80312",
           "title": "Candlelight: A tribute to Hans Zimmer",
@@ -4158,6 +4246,16 @@
           "location": "Muiderslot, Muiden",
           "description": "",
           "url": "https://muiderslot.nl/activiteit/kasteelclubs/",
+          "tags": []
+        },
+        {
+          "id": "muiderslot-kasteel-kookclub-muiderslot-2027",
+          "title": "Kasteel Kookclub Muiderslot Thema Herfst",
+          "start": "2027-10-09T10:00:00+01:00",
+          "end": "2027-12-11T18:00:00+01:00",
+          "location": "Muiderslot, Muiden",
+          "description": "",
+          "url": "https://muiderslot.nl/activiteit/kasteel-kookclub-muiderslot/",
           "tags": []
         },
         {
@@ -5516,7 +5614,7 @@
       "events": [
         {
           "id": "bi-gabreta",
-          "title": "Gabreta",
+          "title": "Gabreta 2027",
           "start": "2027-08-14T00:00:00+02:00",
           "end": "2027-08-14T23:00:00+02:00",
           "location": "Czech Republic",

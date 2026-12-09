@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:22:12.339Z",
+  "updatedAt": "2026-12-09T18:45:05.209Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -424,6 +424,16 @@
       "scene": "utrecht",
       "feedUrl": "https://ekko.nl/wp-json/wp/v2/event",
       "events": [
+        {
+          "id": "32927",
+          "title": "Bus 12",
+          "start": "2027-01-28T23:00:00+01:00",
+          "end": "2027-01-29T03:00:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Vanaf september werken we met gratis tickets voor BUS 12. Reserveer een gratis ticket (op=op, geldig tot 00:12). Aan de deur altijd €4,50. Tentamenstress of toe aan een nieuwe bestemming? Geen zorgen, BUS 12 haalt je op. Met een ervaren buschauffeur aan het stuur en barpersoneel dat vooralsnog niet…",
+          "url": "https://ekko.nl/event/bus-12-226/",
+          "tags": []
+        },
         {
           "id": "32542",
           "title": "Perfect Indie Disco XL",
@@ -1376,7 +1386,7 @@
         },
         {
           "id": "helling-boa-08-03-2027",
-          "title": "Bôa",
+          "title": "bôa",
           "start": "2027-03-08T20:15:00+01:00",
           "end": "2027-03-08T23:00:00+01:00",
           "location": "De Helling, Helling 7, Utrecht",
@@ -1615,36 +1625,6 @@
       "feedUrl": "https://www.podiuminfo.nl/podium/3071/concerten/TivoliVredenburg/Utrecht/",
       "events": [
         {
-          "id": "479878",
-          "title": "Polyphia",
-          "start": "2026-12-08T19:00:00+01:00",
-          "end": "2026-12-08T21:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Polyphia is een Amerikaanse instrumentale rockband uit Texas. Het viertal combineert technische metal en progrock met invloeden uit hiphop, trap en elektronische muziek. Die mix vormt het eigen geluid waarmee de band een groot publiek heeft bereikt. Op het album BE NOT AFRAID verkent Polyphia de…",
-          "url": "https://www.podiuminfo.nl/concert/479878/Polyphia/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "472453",
-          "title": "Goodnight, Texas",
-          "start": "2026-12-08T20:30:00+01:00",
-          "end": "2026-12-08T22:30:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "De energieke Amerikaanse folkrockband Goodnight, Texas bezoekt Nederland voor de eerste keer. De band werd in 2020 al eerder bekend toen hun nummer 'The Railroad' te horen was in de Netflix-serie Tiger King. Hun muziek combineert folk, country, bluegrass en rock, met banjo- en mandoline-elementen.…",
-          "url": "https://www.podiuminfo.nl/concert/472453/Goodnight-Texas/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "477973",
-          "title": "Guy Verlinde & The Artisans of Solace",
-          "start": "2026-12-08T20:30:00+01:00",
-          "end": "2026-12-08T22:30:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "De Vlaamse bluesman Guy Verlinde viert zijn vijftigste verjaardag met een speciale Anniversary Tour. Deze rasentertainer trekt al drie decennia lang door binnen- en buitenland met zijn oprechte blues, roots en americana, en heeft in die periode maar liefst zeventien albums uitgebracht. Verlinde's…",
-          "url": "https://www.podiuminfo.nl/concert/477973/Guy-Verlinde-The-Artisans-of-Solace/TivoliVredenburg/",
-          "tags": []
-        },
-        {
           "id": "476383",
           "title": "Voilà",
           "start": "2026-12-09T20:00:00+01:00",
@@ -1843,6 +1823,36 @@
           "description": "Na meerdere uitverkochte edities keert 4AM. op 12 december terug in Utrecht met een speciale editie in de Ronda. Deze keer wordt de zaal omgebouwd tot een 360° boiler room setting, waarbij het podium onderdeel wordt van de dansvloer. Dit biedt een unieke opstelling waarbij het publiek volledig…",
           "url": "https://www.podiuminfo.nl/concert/499311/4AM/TivoliVredenburg/",
           "tags": []
+        },
+        {
+          "id": "498525",
+          "title": "Elias Mazian b2b Tsepo",
+          "start": "2026-12-12T23:59:00+01:00",
+          "end": "2026-12-13T01:59:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Elias Mazian en Tsepo bundelen hun krachten voor een 'All Night Long' back-to-back DJ-set in Utrecht. Beide dj's zijn jarenlang verbonden geweest aan De School en behoren tot de meest geliefde namen in de Nederlandse clubscene. Ze brengen hun muzikale werelden samen in de intieme setting van…",
+          "url": "https://www.podiuminfo.nl/concert/498525/Elias-Mazian-b2b-Tsepo/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "456935",
+          "title": "Filmconcert Hitchcock: The Lodger",
+          "start": "2026-12-13T13:30:00+01:00",
+          "end": "2026-12-13T15:30:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Een uniek filmconcert viert de honderdste verjaardag van Hitchcocks stomme film 'The Lodger' uit 1927. Organist Berry van Berkum en trompettist Ruben Drenth improviseren live een spannende soundtrack bij deze klassieke thriller. De musici halen alles uit de kast om de suspense op te voeren terwijl…",
+          "url": "https://www.podiuminfo.nl/concert/456935/Filmconcert-Hitchcock-The-Lodger/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "454795",
+          "title": "Tineke Postma Group - Theo Bleckmann",
+          "start": "2026-12-13T15:00:00+01:00",
+          "end": "2026-12-13T17:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "De Nederlandse saxofoniste en componiste Tineke Postma opent een nieuw hoofdstuk met haar negende album VOYA, waarbij ze voor het eerst de Grammy-genomineerde New Yorkse vocalist Theo Bleckmann uitnodigde. Postma's melodieuze en avontuurlijke stijl smelt samen met Bleckmanns expressieve stem tot…",
+          "url": "https://www.podiuminfo.nl/concert/454795/Tineke-Postma-Group-Theo-Bleckmann/TivoliVredenburg/",
+          "tags": []
         }
       ]
     },
@@ -1863,16 +1873,6 @@
       "scene": "games",
       "feedUrl": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
       "events": [
-        {
-          "id": "615764",
-          "title": "OONGA BOONGA of Cthulhu: The Lost Shepherd (Begginer Friendly)",
-          "start": "2026-12-09T19:00:00+01:00",
-          "end": "2026-12-09T22:00:00+01:00",
-          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
-          "description": "OONGA BOONGA of Cthulhu: The Lost Shepherd (Begginer Friendly) Wed 9/12 7-10pm at Subcultures @Silver Heron Studios English, Call of Cthulhu Written by Sandy Petersen Call of Cthulhu is a horror fiction role-playing game based on H. P. Lovecraft's story of the same name and the associated Cthulhu…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
         {
           "id": "614911",
           "title": "D&D 5.5e Phandelver: Thralls of Eternality",
@@ -1984,6 +1984,16 @@
           "tags": []
         },
         {
+          "id": "616019",
+          "title": "Murder of Crows [playtest - beginner friendly] - Murder at redtail Manor",
+          "start": "2026-12-23T19:00:00+01:00",
+          "end": "2026-12-23T22:00:00+01:00",
+          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
+          "description": "Murder of Crows [playtest - beginner friendly] - Murder at redtail Manor Wed 23/12 7-10pm at Subcultures @Silver Heron Studios English, Indie RPG Written by Maya Saveliev &amp;amp;amp; Michael E. Weil A murder investigation TTRPG Play as agents of the Crow Anticrime Wing (C.A.W) as they try to…",
+          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
+          "tags": []
+        },
+        {
           "id": "614434",
           "title": "Campagne: De Mist van Aelendyn",
           "start": "2026-12-23T19:00:00+01:00",
@@ -2013,30 +2023,6 @@
       "scene": "games",
       "feedUrl": "https://www.lab-monkey.nl/wp-json/tribe/events/v1/events",
       "events": [
-        {
-          "id": "lab-monkey-23988",
-          "title": "Commander Tuesday",
-          "start": "2026-12-08T18:00:00+01:00",
-          "end": "2026-12-08T23:00:00+01:00",
-          "location": "t Lab, Utrecht",
-          "description": "De gebruikelijke Commander Tuesday bij &#8217;t Lab. &nbsp; Maximaal 44 spelers per event, dus weer er snel bij! Een paar kleine mededelingen: • Kom niet voor eventjes en kom op tijd. Zo ontneem je de beperkte plek van de spelers die wel een hele avond kunnen. • Hoard niet alle ticket maar geef…",
-          "url": "https://www.lab-monkey.nl/event_new/commander-tuesday-255/",
-          "tags": [
-            "Commander"
-          ]
-        },
-        {
-          "id": "lab-monkey-11402",
-          "title": "Ladies Knight",
-          "start": "2026-12-08T19:00:00+01:00",
-          "end": "2026-12-08T23:00:00+01:00",
-          "location": "t Lab, Utrecht",
-          "description": "Zin om Magic te spelen met andere vrouwen+? Voelt het weleens intimiderend of wat ongemakkelijk om de enige niet-man aan tafel te zijn? Kom dan naar Ladies Knight! We spelen allerlei formaten, zoals limited (Draft/Sealed), Commander en Jumpstart. Geen idee hoe het moet? Maakt niks uit, we leren het…",
-          "url": "https://www.lab-monkey.nl/event_new/ladiesknight-2023/",
-          "tags": [
-            "Ladies'(K)night"
-          ]
-        },
         {
           "id": "lab-monkey-23990",
           "title": "Weekly Draft",
@@ -2226,19 +2212,6 @@
       "feedUrl": "https://www.vechtclub.nl/beton-t/agenda",
       "events": [
         {
-          "id": "beton-charlie-reads-the-work-of-3",
-          "title": "Charlie reads the work of…",
-          "start": "2026-12-09T00:00:00+01:00",
-          "end": "2026-12-09T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/charlie-reads-the-work-of-3/",
-          "tags": [
-            "Kunst",
-            "Kantine"
-          ]
-        },
-        {
           "id": "beton-hunch-film-festival",
           "title": "Hunch. Film Festival",
           "start": "2026-12-12T00:00:00+01:00",
@@ -2321,6 +2294,34 @@
             "Workshop",
             "Vechtclub XL"
           ]
+        },
+        {
+          "id": "beton-beton-gieten-diverse-dagen-51",
+          "title": "Beton gieten – diverse dagen",
+          "start": "2026-12-14T00:00:00+01:00",
+          "end": "2026-12-14T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/beton-gieten-diverse-dagen-51/",
+          "tags": [
+            "Kunst",
+            "Workshop",
+            "Vechtclub XL"
+          ]
+        },
+        {
+          "id": "beton-naailes-bij-neeltje-diverse-dagen-29",
+          "title": "Naailes bij Neeltje – diverse dagen",
+          "start": "2026-12-14T00:00:00+01:00",
+          "end": "2026-12-14T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/naailes-bij-neeltje-diverse-dagen-29/",
+          "tags": [
+            "Fashion",
+            "Workshop",
+            "Vechtclub Keiland"
+          ]
         }
       ]
     },
@@ -2332,16 +2333,6 @@
       "scene": "utrecht",
       "feedUrl": "https://acu.nl/events/feed/",
       "events": [
-        {
-          "id": "acu-20261209-ekko-in-acu-ebbb-day-mosh",
-          "title": "EKKO IN ACU: EBBB + Day Mosh",
-          "start": "2026-12-09T00:00:00+01:00",
-          "end": "2026-12-09T00:00:00+01:00",
-          "location": "ACU, Voorstraat 71, Utrecht",
-          "description": "December 9th. Ebbb beweegt zich tussen gabber, techno, ambient pop en folk, en zet daarmee een ongrijpbare, constant veranderende sound neer. Pulserende beats, gelaagde vocals en onverwachte wendingen botsen en versmelten tot een intens en melodiegedreven geheel. Met hun debuut-EP ‘All At Once’…",
-          "url": "https://acu.nl/events/20261209/ekko-in-acu-ebbb-day-mosh",
-          "tags": []
-        },
         {
           "id": "acu-20261220-tranny-jackass-afterparty",
           "title": "Tranny jackass afterparty",
@@ -2578,6 +2569,19 @@
           "tags": [
             "Hard house",
             "Trance"
+          ]
+        },
+        {
+          "id": "basis-utrecht-10001557-1800658800-1800684000",
+          "title": "BASIS/ JAEDI/ Jengi/ Jim Jonathan/ Miguel de Bois",
+          "start": "2027-01-22T23:00:00+01:00",
+          "end": "2027-01-23T06:00:00+01:00",
+          "location": "BASIS, Oudegracht aan de Werf 97, Utrecht, 3511 AL, Netherlands",
+          "description": "//www.youtube.com/@basisclubutrecht",
+          "url": "https://clubbasis.nl/event/basis-jaedi-jengi-jim-jonathan-miguel-de-bois/",
+          "tags": [
+            "Hard house",
+            "House"
           ]
         },
         {
@@ -2886,7 +2890,7 @@
           "start": "2027-07-24T14:00:00+00:00",
           "end": "2027-07-24T14:00:00+00:00",
           "location": "De Middengaarde, Utrecht",
-          "description": "Geheime Liefde organiseer in juli nóg een event: Tuinen van Geluk. Lees hier alles over dit speciale festival op zaterdag 24 juli.",
+          "description": "Geheime Liefde organiseer in juli n&#243;g een event: Tuinen van Geluk. Lees hier alles over dit speciale festival op zaterdag 24 juli.",
           "url": "https://festivalfans.nl/event/geheime-liefde-tuinen-van-geluk/",
           "tags": []
         },
@@ -5612,6 +5616,17 @@
       "scene": "buhurt",
       "feedUrl": "https://www.buhurtinternational.com/tournaments",
       "events": [
+        {
+          "id": "bi-isenburg-cup",
+          "title": "Isenburg Cup",
+          "start": "2027-09-04T00:00:00+02:00",
+          "end": "2027-09-04T23:00:00+02:00",
+          "location": "Germany",
+          "country": "Germany",
+          "description": "Buhurt-toernooi in Germany.",
+          "url": "https://www.buhurtinternational.com/tournament/isenburg-cup",
+          "tags": []
+        },
         {
           "id": "bi-gabreta",
           "title": "Gabreta 2027",

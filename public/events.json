@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T18:45:05.209Z",
+  "updatedAt": "2026-12-10T20:40:25.395Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -9,18 +9,6 @@
       "scene": "utrecht",
       "feedUrl": "https://dbstudio.nl/events/?ical=1",
       "events": [
-        {
-          "id": "17011",
-          "title": "*Sold out* WIDOWSPEAK (USA - Captured Tracks) + John Andrews & the Yawns",
-          "start": "2026-12-09T20:00:00+01:00",
-          "end": "2026-12-09T23:00:00+01:00",
-          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
-          "description": "//www.youtube.com/watch?v=6cdrrfhJfdI",
-          "url": "https://dbstudio.nl/event/widowpeak-usa-captured-tracks/",
-          "tags": [
-            "Indie Rock"
-          ]
-        },
         {
           "id": "18013",
           "title": "BOOGIEFEST w/ THE PHANTOM FOUR + POWERSOLO (DK) + LES ROBOTS + DJ's Dab & Coldsweat",
@@ -304,6 +292,26 @@
           ]
         },
         {
+          "id": "19086",
+          "title": "REVUE BIZARRE feat. REVEREND BEAT-MAN & MILAN SLICK + OH NON + LALLA MORTE",
+          "start": "2027-01-31T19:00:00+01:00",
+          "end": "2027-01-31T22:30:00+01:00",
+          "location": "dB's, Vlampijpstraat 63, Utrecht",
+          "description": "It’s a wild wild, non-stop, abstract party where Blues Trash meets Avant-garde Rococo Pop, Nina Hagen, Burlesque, and the art of the fakir, a true celebration of the body and its music and its Art.\nVoila > Revue Nouveau Bizarre feat. Reverend Beat-Man, Milan Slick, OH NON! , & Lalla Morte \nEn bien…",
+          "url": "https://dbstudio.nl/event/revue-bizarre-feat-reverend-beat-man-milan-slick-oh-non-lalla-morte/",
+          "tags": [
+            "Blues",
+            "burlesque",
+            "Concert",
+            "Entertainment",
+            "Exotica",
+            "Garage",
+            "Performance Art",
+            "Punk",
+            "Rock 'n Roll"
+          ]
+        },
+        {
           "id": "18821",
           "title": "VAN TASTIK",
           "start": "2027-02-05T20:00:00+01:00",
@@ -391,7 +399,7 @@
           "start": "2027-02-26T20:00:00+01:00",
           "end": "2027-02-26T23:00:00+01:00",
           "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
-          "description": "//www.youtube.com/watch?v=cEIFichJl0g",
+          "description": "//vimeo.com/1222630789?share=copy&fl=sv&fe=ci",
           "url": "https://dbstudio.nl/event/18290/",
           "tags": [
             "Industrial",
@@ -425,13 +433,13 @@
       "feedUrl": "https://ekko.nl/wp-json/wp/v2/event",
       "events": [
         {
-          "id": "32927",
-          "title": "Bus 12",
-          "start": "2027-01-28T23:00:00+01:00",
-          "end": "2027-01-29T03:00:00+01:00",
+          "id": "31891",
+          "title": "Altın Gün",
+          "start": "2026-12-10T20:30:00+01:00",
+          "end": "2026-12-10T22:00:00+01:00",
           "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Vanaf september werken we met gratis tickets voor BUS 12. Reserveer een gratis ticket (op=op, geldig tot 00:12). Aan de deur altijd €4,50. Tentamenstress of toe aan een nieuwe bestemming? Geen zorgen, BUS 12 haalt je op. Met een ervaren buschauffeur aan het stuur en barpersoneel dat vooralsnog niet…",
-          "url": "https://ekko.nl/event/bus-12-226/",
+          "description": "Turks-Nederlandse psychformatie die de afgelopen jaren uitgroeide tot een van de grootste alternatieve bands van het land. Het Nederlandse psychedelische vijftal Altın Gün keert terug met hun vijfde album, een liefdevol eerbetoon aan de legendarische Turkse volkszanger Neşet Ertaş. Sinds hun…",
+          "url": "https://ekko.nl/event/altin-gun/",
           "tags": []
         },
         {
@@ -440,8 +448,28 @@
           "start": "2026-12-11T19:30:00+01:00",
           "end": "2026-12-12T03:00:00+01:00",
           "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Perfect Indie Disco XL is terug met de traditionele eindejaarseditie; een glorieuze indie-manifestatie in EKKO om het jaar mee af te sluiten. Met de muzikale oudejaarsconference door Arie van Vliet, een indiepopquiz, een drag performance van Jessica Delusion Chromatics en twee veelbelovende…",
+          "description": "Wil je alleen naar de clubnacht? Deze tickets zijn verkrijgbaar voor € 7,50 (toegang vanaf 23:00). Reguliere tickets voor het hele programma kosten € 15,50. Perfect Indie Disco XL is terug met de traditionele eindejaarseditie; een glorieuze indie-manifestatie in EKKO om het jaar mee af te sluiten.…",
           "url": "https://ekko.nl/event/perfect-indie-disco-xl-2026/",
+          "tags": []
+        },
+        {
+          "id": "30316",
+          "title": "Library Card",
+          "start": "2026-12-16T20:00:00+01:00",
+          "end": "2026-12-16T23:30:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Wegens grote vraag naar tickets is deze show verplaatst van ACU naar EKKO. Library Card maakt compromisloze gitaarmuziek waarin hoekige postpunk, explosieve garage en meeslepende post-rock voortdurend in elkaar overvloeien. Gedragen door de scherpe spoken word van Lot van Teylingen en instrumentals…",
+          "url": "https://ekko.nl/event/library-card/",
+          "tags": []
+        },
+        {
+          "id": "32927",
+          "title": "Bus 12",
+          "start": "2027-01-28T23:00:00+01:00",
+          "end": "2027-01-29T03:00:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Vanaf september werken we met gratis tickets voor BUS 12. Reserveer een gratis ticket (op=op, geldig tot 00:12). Aan de deur altijd €4,50. Tentamenstress of toe aan een nieuwe bestemming? Geen zorgen, BUS 12 haalt je op. Met een ervaren buschauffeur aan het stuur en barpersoneel dat vooralsnog niet…",
+          "url": "https://ekko.nl/event/bus-12-226/",
           "tags": []
         },
         {
@@ -492,26 +520,6 @@
           "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
           "description": "Het Antwerpse trio High Hi beweegt moeiteloos tussen dromerige shoegaze en scherpe synthpop. Wat begon als een zweverige sound groeide uit tot een eigen geluid waarin experiment en catchy hooks hand in hand gaan, met ruimte voor zowel introspectie als energie. Hun herkenbare maar eigenzinnige stijl…",
           "url": "https://ekko.nl/event/high-hi/",
-          "tags": []
-        },
-        {
-          "id": "31891",
-          "title": "Altın Gün",
-          "start": "2026-12-10T20:30:00+01:00",
-          "end": "2026-12-10T22:00:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Turks-Nederlandse psychformatie die de afgelopen jaren uitgroeide tot een van de grootste alternatieve bands van het land. Het Nederlandse psychedelische vijftal Altın Gün keert terug met hun vijfde album, een liefdevol eerbetoon aan de legendarische Turkse volkszanger Neşet Ertaş. Sinds hun…",
-          "url": "https://ekko.nl/event/altin-gun/",
-          "tags": []
-        },
-        {
-          "id": "29436",
-          "title": "Ebbb",
-          "start": "2026-12-09T20:30:00+01:00",
-          "end": "2026-12-09T23:30:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Ebbb beweegt zich tussen gabber, techno, ambient pop en folk, en zet daarmee een ongrijpbare, constant veranderende sound neer. Pulserende beats, gelaagde vocals en onverwachte wendingen botsen en versmelten tot een intens en melodiegedreven geheel. Met hun debuut-EP ‘All At Once’ laten ze horen…",
-          "url": "https://ekko.nl/event/ebbb/",
           "tags": []
         },
         {
@@ -775,16 +783,6 @@
           "tags": []
         },
         {
-          "id": "30316",
-          "title": "Library Card",
-          "start": "2026-12-16T20:00:00+01:00",
-          "end": "2026-12-16T23:30:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Wegens grote vraag naar tickets is deze show verplaatst van ACU naar EKKO. Library Card maakt compromisloze gitaarmuziek waarin hoekige postpunk, explosieve garage en meeslepende post-rock voortdurend in elkaar overvloeien. Gedragen door de scherpe spoken word van Lot van Teylingen en instrumentals…",
-          "url": "https://ekko.nl/event/library-card/",
-          "tags": []
-        },
-        {
           "id": "32451",
           "title": "Frans Kalf",
           "start": "2027-04-03T20:00:00+02:00",
@@ -957,7 +955,7 @@
         {
           "id": "26637",
           "title": "Class of 2026",
-          "start": "2026-12-18T19:30:00+01:00",
+          "start": "2026-12-18T20:00:00+01:00",
           "end": "2026-12-18T22:30:00+01:00",
           "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
           "description": "Aan het begin van het jaar drie Nederlandse talenten onder onze hoede nemen en hen een heel jaar volgen? Class of 2026 doet het. We hebben in één keer twee shows geboekt met drie opkomende Nederlandse acts, eentje in januari en eentje in december, zodat we aan het eind van het jaar kunnen laten…",
@@ -1585,13 +1583,13 @@
           "tags": []
         },
         {
-          "id": "helling-extince-30-jaar-spraakwater-25-09-2027",
-          "title": "Extince – 30 Jaar Spraakwater",
+          "id": "helling-extince-spraakwater-forever-25-09-2027",
+          "title": "Extince – SPRAAKWATER FOREVER",
           "start": "2027-09-25T20:00:00+02:00",
           "end": "2027-09-25T23:00:00+02:00",
           "location": "De Helling, Helling 7, Utrecht",
           "description": "De godfather van de nederhop is nog steeds nummer één",
-          "url": "https://dehelling.nl/agenda/extince-30-jaar-spraakwater-25-09-2027/",
+          "url": "https://dehelling.nl/agenda/extince-spraakwater-forever-25-09-2027/",
           "tags": []
         },
         {
@@ -1624,26 +1622,6 @@
       "scene": "utrecht",
       "feedUrl": "https://www.podiuminfo.nl/podium/3071/concerten/TivoliVredenburg/Utrecht/",
       "events": [
-        {
-          "id": "476383",
-          "title": "Voilà",
-          "start": "2026-12-09T20:00:00+01:00",
-          "end": "2026-12-09T22:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Het Amerikaans-Engelse duo VOILÀ combineert melodieuze pop, alternative rock en elektronica tot een intense sound. Hun nummers hebben een sterk refrein waardoor ze anthem-potentie hebben. Na debuutalbum Long Story Short (2020) is VOILÀ inmiddels toe aan nummer vier: The Last Laugh, in twee delen…",
-          "url": "https://www.podiuminfo.nl/concert/476383/Voila/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "476732",
-          "title": "Naft",
-          "start": "2026-12-09T20:00:00+01:00",
-          "end": "2026-12-09T22:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "NAFT is een explosieve zeskoppige band uit België die de kracht van koperblazers combineert met de pulserende beats van techno en house. NAFT ontstond op straat tijdens de Gentse Feesten in 2018, maar transformeerde al snel van 'guerrilla' straatband tot een ontvlambaar livespektakel met vier…",
-          "url": "https://www.podiuminfo.nl/concert/476732/Naft/TivoliVredenburg/",
-          "tags": []
-        },
         {
           "id": "456839",
           "title": "Kodaline",
@@ -1702,6 +1680,16 @@
           "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
           "description": "Extra én laatste show van albumtour Wie De Fak Is Sophie Straat - Wie de fak is Sophie Straat? Sophie Straat is de frontvrouw van de band (/groep/beweging) Sophie Straat – in hun muziek heeft de boodschap altijd prioriteit. Met slim bedachte liedjes over sociaal-maatschappelijke problemen als…",
           "url": "https://www.podiuminfo.nl/concert/491317/Sophie-Straat/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "506957",
+          "title": "Studio Pandora - IRMA invites",
+          "start": "2026-12-11T22:00:00+01:00",
+          "end": "2026-12-12T00:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Studio Pandora staat in het teken van Utrechtse dj’s. IRMA nodigt Ada en Zonnevlam uit om ieder een eigen set te draaien. IRMA’s sets mengen genres met diepe baslijnen, energieke percussie, trompetsolo’s en dansbare pianoriffs. Ada draait soulvolle house met invloeden uit Detroit en boogie, waarbij…",
+          "url": "https://www.podiuminfo.nl/concert/506957/Studio-Pandora-IRMA-invites/TivoliVredenburg/",
           "tags": []
         },
         {
@@ -1825,6 +1813,16 @@
           "tags": []
         },
         {
+          "id": "507117",
+          "title": "Studio Pandora - Error030 records",
+          "start": "2026-12-12T23:55:00+01:00",
+          "end": "2026-12-13T01:55:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "ERROR030 Records is een platenlabel voor underground elektronische muziek. De avond draait om dreunende speakers, dansbare breaks en exclusieve dubs.",
+          "url": "https://www.podiuminfo.nl/concert/507117/Studio-Pandora-Error030-records/TivoliVredenburg/",
+          "tags": []
+        },
+        {
           "id": "498525",
           "title": "Elias Mazian b2b Tsepo",
           "start": "2026-12-12T23:59:00+01:00",
@@ -1873,56 +1871,6 @@
       "scene": "games",
       "feedUrl": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
       "events": [
-        {
-          "id": "614911",
-          "title": "D&D 5.5e Phandelver: Thralls of Eternality",
-          "start": "2026-12-09T19:00:00+01:00",
-          "end": "2026-12-09T22:00:00+01:00",
-          "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
-          "description": "D&amp;D 5.5e Phandelver: Thralls of Eternality Wed 9/12 7-10pm at Subcultures @De Bierkantine English, Dungeons &amp; Dragons 5th Edition, D&amp;D Adventurers League, Forgotten Realms Campaign Character levels 1-16 Written by Wizards of the Coast A quintessential dungeoneering adventure for parties…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
-        {
-          "id": "614675",
-          "title": "Fatherfog",
-          "start": "2026-12-09T19:00:00+01:00",
-          "end": "2026-12-09T22:00:00+01:00",
-          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
-          "description": "Fatherfog Wed 9/12 7-10pm at Subcultures @Silver Heron Studios English, Indie RPG Written by Alan Gerding \"Once upon a time, the land was full of hope and the people told tales of happily ever after. Then the Fog spilled forth, wrapping its nebulous tendrils over all we hold dear. With it came…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
-        {
-          "id": "615849",
-          "title": "MÖRK BORG - Beginner friendly apocalyptic fantasy RPG",
-          "start": "2026-12-09T19:00:00+01:00",
-          "end": "2026-12-09T22:00:00+01:00",
-          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
-          "description": "MÖRK BORG - Beginner friendly apocalyptic fantasy RPG Wed 9/12 7-10pm at Subcultures @Silver Heron Studios English, Mörk Borg Written by Pelle Nilsson, Johan Nohr MÖRK BORG is a pitch-black apocalyptic fantasy RPG about lost souls and fools seeking redemption, forgiveness or the last remaining…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
-        {
-          "id": "614433",
-          "title": "Campagne: De Mist van Aelendyn",
-          "start": "2026-12-09T19:00:00+01:00",
-          "end": "2026-12-09T22:00:00+01:00",
-          "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
-          "description": "Campagne: De Mist van Aelendyn Wed 9/12 7-10pm at Subcultures @De Bierkantine Dutch; Flemish, Indie RPG Written by Reinier van Eck We spelen in de wereld van Ysailon en met rollenspelsysteem Tactique. Wereld en systeem zijn in de jaren '90 ontworpen door een groep gedreven spelers en door de tijd…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
-        {
-          "id": "615024",
-          "title": "Wanderhome - this one's not gonna be that cozy",
-          "start": "2026-12-09T19:00:00+01:00",
-          "end": "2026-12-09T22:00:00+01:00",
-          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
-          "description": "Wanderhome - this one's not gonna be that cozy Wed 9/12 7-10pm at Subcultures @Silver Heron Studios English, Wanderhome Written by Jay Dragon Wanderhome is a pastoral fantasy role-playing game about traveling animal-folk, the world they inhabit, and the way the seasons change. It is a game filled…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
         {
           "id": "614485",
           "title": "Jingle Bell Shock - A Brindlewood Bay Holiday Mystery! (Beginner friendly one-shot)",
@@ -2322,6 +2270,19 @@
             "Workshop",
             "Vechtclub Keiland"
           ]
+        },
+        {
+          "id": "beton-maak-je-eigen-neonledlamp-in-een-dag-9",
+          "title": "Maak je eigen neonledlamp in één dag",
+          "start": "2026-12-14T00:00:00+01:00",
+          "end": "2026-12-14T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/maak-je-eigen-neonledlamp-in-een-dag-9/",
+          "tags": [
+            "Workshop",
+            "Vechtclub Keiland"
+          ]
         }
       ]
     },
@@ -2401,16 +2362,6 @@
           "location": "ACU, Voorstraat 71, Utrecht",
           "description": "January 24th. ft. Consensual Peggy. Consensual Peggy Local riot grrrl punkband, who aren’t averse to hysteria. Unpredictable, loud and fantastically ferocious. Born out of anger and disbelief against patriarchal society. From a fearful toddler to a brave adolescent; Consensual Peggy grew up to be…",
           "url": "https://acu.nl/events/20270124/deftera-band-ft-consensual-peggy",
-          "tags": []
-        },
-        {
-          "id": "acu-20270207-calcine-spear-32elephants-flyssa",
-          "title": "Calcine + SPEAR + 32elephants + Flyssa",
-          "start": "2027-02-07T00:00:00+01:00",
-          "end": "2027-02-07T00:00:00+01:00",
-          "location": "ACU, Voorstraat 71, Utrecht",
-          "description": "February 7th. Silent Call Collective presents: SPEAR EP release show. Silent Call Collective presents: SPEAR ‘A WORLD ALIGHT’ EP release show SPEAR Inspired by bands from the late 90s and early 00s hardcore scene, SPEAR formed in 2023 in Eindhoven, the Netherlands. They aim to revitalize a sound…",
-          "url": "https://acu.nl/events/20270207/calcine-spear-32elephants-flyssa",
           "tags": []
         }
       ]
@@ -2753,6 +2704,19 @@
           "tags": [
             "Bounce"
           ]
+        },
+        {
+          "id": "basis-utrecht-10001559-1807916400-1807941600",
+          "title": "BASIS/ Club Calimari/ Miamor/ OLLIE LISHMAN/ Stef de Haan",
+          "start": "2027-04-16T23:00:00+02:00",
+          "end": "2027-04-17T06:00:00+02:00",
+          "location": "BASIS, Oudegracht aan de Werf 97, Utrecht, 3511 AL, Netherlands",
+          "description": "//www.youtube.com/@basisclubutrecht",
+          "url": "https://clubbasis.nl/event/basis-club-calimari-miamor-ollie-lishman-stef-de-haan/",
+          "tags": [
+            "Hard house",
+            "Trance"
+          ]
         }
       ]
     },
@@ -2892,6 +2856,16 @@
           "location": "De Middengaarde, Utrecht",
           "description": "Geheime Liefde organiseer in juli n&#243;g een event: Tuinen van Geluk. Lees hier alles over dit speciale festival op zaterdag 24 juli.",
           "url": "https://festivalfans.nl/event/geheime-liefde-tuinen-van-geluk/",
+          "tags": []
+        },
+        {
+          "id": "into-the-woods",
+          "title": "Into the Woods",
+          "start": "2027-09-17T12:00:00+00:00",
+          "end": "2027-09-18T00:00:00+00:00",
+          "location": "Openluchttheater, Amersfoort",
+          "description": "Into the Woods is een van de beste manieren om het festivalseizoen af te sluiten. Lees hier alles over tickets, line-up van ITW 2027.",
+          "url": "https://festivalfans.nl/event/into-the-woods/",
           "tags": []
         },
         {
@@ -4453,6 +4427,16 @@
           "tags": []
         },
         {
+          "id": "muiderslot-prikkelarme-openstelling-27-maart-2027",
+          "title": "Prikkelarme openstelling 27 maart",
+          "start": "2027-03-27T10:00:00+01:00",
+          "end": "2027-03-27T18:00:00+01:00",
+          "location": "Muiderslot, Muiden",
+          "description": "",
+          "url": "https://muiderslot.nl/activiteit/prikkelarme-openstelling-27-maart/",
+          "tags": []
+        },
+        {
           "id": "muiderslot-kasteel-kookclub-muiderslot-thema-zomer-2027",
           "title": "Kasteel Kookclub Muiderslot Thema Zomer",
           "start": "2027-05-14T10:00:00+02:00",
@@ -4460,6 +4444,26 @@
           "location": "Muiderslot, Muiden",
           "description": "",
           "url": "https://muiderslot.nl/activiteit/kasteel-kookclub-muiderslot-thema-zomer/",
+          "tags": []
+        },
+        {
+          "id": "muiderslot-prikkelarme-openstelling-12-juni-2027",
+          "title": "Prikkelarme openstelling 12 juni",
+          "start": "2027-06-12T10:00:00+02:00",
+          "end": "2027-06-12T18:00:00+02:00",
+          "location": "Muiderslot, Muiden",
+          "description": "",
+          "url": "https://muiderslot.nl/activiteit/prikkelarme-openstelling-12-juni/",
+          "tags": []
+        },
+        {
+          "id": "muiderslot-prikkelarme-openstelling-28-augustus-2027",
+          "title": "Prikkelarme openstelling 28 augustus",
+          "start": "2027-08-28T10:00:00+02:00",
+          "end": "2027-08-28T18:00:00+02:00",
+          "location": "Muiderslot, Muiden",
+          "description": "",
+          "url": "https://muiderslot.nl/activiteit/prikkelarme-openstelling-28-augustus/",
           "tags": []
         }
       ]
@@ -5683,17 +5687,6 @@
           "tags": []
         },
         {
-          "id": "bi-handlhof-fight-i",
-          "title": "Handlhof Fight - Duel 2027",
-          "start": "2027-02-27T00:00:00+01:00",
-          "end": "2027-02-27T23:00:00+01:00",
-          "location": "Austria",
-          "country": "Austria",
-          "description": "Buhurt-toernooi in Austria.",
-          "url": "https://www.buhurtinternational.com/tournament/handlhof-fight-i",
-          "tags": []
-        },
-        {
           "id": "bi-sudovo-cup",
           "title": "Sudovo Cup 2027",
           "start": "2027-08-28T00:00:00+02:00",
@@ -5746,17 +5739,6 @@
           "country": "Germany",
           "description": "Buhurt-toernooi in Germany.",
           "url": "https://www.buhurtinternational.com/tournament/drei-königs-triathlon",
-          "tags": []
-        },
-        {
-          "id": "bi-castleton-cup",
-          "title": "Castleton Cup 2027",
-          "start": "2027-04-17T00:00:00+02:00",
-          "end": "2027-04-17T23:00:00+02:00",
-          "location": "United Kingdom",
-          "country": "United Kingdom",
-          "description": "Buhurt-toernooi in United Kingdom.",
-          "url": "https://www.buhurtinternational.com/tournament/castleton-cup",
           "tags": []
         }
       ]

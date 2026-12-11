@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T20:40:25.395Z",
+  "updatedAt": "2026-12-11T21:46:29.098Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -56,7 +56,7 @@
           "start": "2026-12-18T20:00:00+01:00",
           "end": "2026-12-18T23:00:00+01:00",
           "location": "dB's, Vlampijpstraat 63, Utrecht",
-          "description": "//www.youtube.com/watch?v=6AvY1qHHiO8&list=RD6AvY1qHHiO8&start_radio=1",
+          "description": "Als je straks onder de kerstboom zit, ben je blij dat je hier nog wat energie hebt kunnen tanken. YES! Drie bands met hun roots in postpunk en hardcore en ijzersterke liverreputaties.\nMARCH is de band rondom frontvrouw FLEUR. Punk infused rock & hardcore van een band die onophoudelijk tourt en alle…",
           "url": "https://dbstudio.nl/event/march-mikki-wood-third-ego/",
           "tags": [
             "Concert",
@@ -70,7 +70,7 @@
           "start": "2026-12-19T20:00:00+01:00",
           "end": "2026-12-19T23:00:00+01:00",
           "location": "dB's, Vlampijpstraat 63, Utrecht",
-          "description": "//www.youtube.com/watch?v=VhUgpByLTU0",
+          "description": "//www.youtube.com/watch?v=pJpzWgDOzNw&list=RDpJpzWgDOzNw&start_radio=1",
           "url": "https://dbstudio.nl/event/desinteresse-album-release-tour/",
           "tags": [
             "80's",
@@ -297,7 +297,7 @@
           "start": "2027-01-31T19:00:00+01:00",
           "end": "2027-01-31T22:30:00+01:00",
           "location": "dB's, Vlampijpstraat 63, Utrecht",
-          "description": "It’s a wild wild, non-stop, abstract party where Blues Trash meets Avant-garde Rococo Pop, Nina Hagen, Burlesque, and the art of the fakir, a true celebration of the body and its music and its Art.\nVoila > Revue Nouveau Bizarre feat. Reverend Beat-Man, Milan Slick, OH NON! , & Lalla Morte \nEn bien…",
+          "description": "//www.youtube.com/watch?v=1I6xxHqt3ls",
           "url": "https://dbstudio.nl/event/revue-bizarre-feat-reverend-beat-man-milan-slick-oh-non-lalla-morte/",
           "tags": [
             "Blues",
@@ -432,16 +432,6 @@
       "scene": "utrecht",
       "feedUrl": "https://ekko.nl/wp-json/wp/v2/event",
       "events": [
-        {
-          "id": "31891",
-          "title": "Altın Gün",
-          "start": "2026-12-10T20:30:00+01:00",
-          "end": "2026-12-10T22:00:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Turks-Nederlandse psychformatie die de afgelopen jaren uitgroeide tot een van de grootste alternatieve bands van het land. Het Nederlandse psychedelische vijftal Altın Gün keert terug met hun vijfde album, een liefdevol eerbetoon aan de legendarische Turkse volkszanger Neşet Ertaş. Sinds hun…",
-          "url": "https://ekko.nl/event/altin-gun/",
-          "tags": []
-        },
         {
           "id": "32542",
           "title": "Perfect Indie Disco XL",
@@ -823,16 +813,6 @@
           "tags": []
         },
         {
-          "id": "32364",
-          "title": "Bus 12",
-          "start": "2026-12-10T23:00:00+01:00",
-          "end": "2026-12-11T03:00:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Vanaf september werken we met gratis tickets voor BUS 12. Reserveer een gratis ticket (op=op, geldig tot 00:12). Aan de deur altijd €4,50. Tentamenstress of toe aan een nieuwe bestemming? Geen zorgen, BUS 12 haalt je op. Met een ervaren buschauffeur aan het stuur en barpersoneel dat vooralsnog niet…",
-          "url": "https://ekko.nl/event/bus-12-218/",
-          "tags": []
-        },
-        {
           "id": "32246",
           "title": "Is This It? de Popquiz",
           "start": "2027-01-31T19:30:00+01:00",
@@ -1012,16 +992,6 @@
       "scene": "utrecht",
       "feedUrl": "https://dehelling.nl/agenda",
       "events": [
-        {
-          "id": "helling-warbuhl-support-wabr-10-12-2026",
-          "title": "Warbuhl + support WABR",
-          "start": "2026-12-10T20:15:00+01:00",
-          "end": "2026-12-10T23:00:00+01:00",
-          "location": "De Helling, Helling 7, Utrecht",
-          "description": "Nederpop-chaos waar je vrolijk van wordt",
-          "url": "https://dehelling.nl/agenda/warbuhl-support-wabr-10-12-2026/",
-          "tags": []
-        },
         {
           "id": "helling-the-sun-11-12-2026",
           "title": "The Sun",
@@ -1623,46 +1593,6 @@
       "feedUrl": "https://www.podiuminfo.nl/podium/3071/concerten/TivoliVredenburg/Utrecht/",
       "events": [
         {
-          "id": "456839",
-          "title": "Kodaline",
-          "start": "2026-12-10T20:00:00+01:00",
-          "end": "2026-12-10T22:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "De Ierse band Kodaline maakte vorig jaar oktober bekend dat ze ermee gaan stoppen, gelukkig niet zonder afscheidstour. De band debuteerde in 2013 met het album In A Perfect World – dankzij hun melodieuze, doordacht opgebouwde poprock en de falsetstem van frontman Steve Garrigan werden ze meteen…",
-          "url": "https://www.podiuminfo.nl/concert/456839/Kodaline/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "461411",
-          "title": "Maite Hontelé & La Novia",
-          "start": "2026-12-10T20:00:00+01:00",
-          "end": "2026-12-10T22:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Trompettist Maite Hontelé bouwde een indrukwekkende carrière op in Colombia, met twee Latin Grammy-nominaties, vijf albums en samenwerkingen met grootheden als Rubén Blades en Oscar D’León. Ze keert nu terug met La Novia, een spectaculair negenkoppig internationaal collectief. Het gelijknamige…",
-          "url": "https://www.podiuminfo.nl/concert/461411/Maite-Hontele-La-Novia/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "461463",
-          "title": "La Novia / Maite Hontelé",
-          "start": "2026-12-10T20:00:00+01:00",
-          "end": "2026-12-10T22:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Trompettist Maite Hontelé groeide op met salsa uit de platenkast van haar vader en bouwde vervolgens een indrukwekkende carrière op in haar voormalige tweede thuisland Colombia. Met twee Latin Grammy-nominaties, vijf albums en samenwerkingen met grootheden als Rubén Blades en Oscar D’León veroverde…",
-          "url": "https://www.podiuminfo.nl/concert/461463/La-Novia-Maite-Hontele/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "504210",
-          "title": "ULTRAJAZZ x TivoliVredenburg",
-          "start": "2026-12-10T21:00:00+01:00",
-          "end": "2026-12-10T23:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "ULTRAJAZZ organiseert op Rabo Open Stage een jazzsessie waarin muziek en ontmoeting centraal staan. De avond begint met een openingsset van een uur. De host nodigt daarvoor verschillende musici uit om een ode te brengen aan de jazztraditie en aan musici uit heden en verleden. Na de openingsset is…",
-          "url": "https://www.podiuminfo.nl/concert/504210/ULTRAJAZZ-x-TivoliVredenburg/TivoliVredenburg/",
-          "tags": []
-        },
-        {
           "id": "481346",
           "title": "Kreukelzone: De Zingende Dokters",
           "start": "2026-12-11T15:00:00+01:00",
@@ -1851,6 +1781,66 @@
           "description": "De Nederlandse saxofoniste en componiste Tineke Postma opent een nieuw hoofdstuk met haar negende album VOYA, waarbij ze voor het eerst de Grammy-genomineerde New Yorkse vocalist Theo Bleckmann uitnodigde. Postma's melodieuze en avontuurlijke stijl smelt samen met Bleckmanns expressieve stem tot…",
           "url": "https://www.podiuminfo.nl/concert/454795/Tineke-Postma-Group-Theo-Bleckmann/TivoliVredenburg/",
           "tags": []
+        },
+        {
+          "id": "453329",
+          "title": "Dominum",
+          "start": "2026-12-13T19:00:00+01:00",
+          "end": "2026-12-13T21:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "De Duitse powermetalband Dominum, geleid door frontman Dr. Dead, combineert (zombie)horror met bombastische en stadionwaardige songs. Hun debuutalbum 'Hey Living People' (2023) zorgde direct voor een doorbraak, en de band staat bekend om hun catchy riffs en indrukwekkende covers. Met het album 'The…",
+          "url": "https://www.podiuminfo.nl/concert/453329/Dominum/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "459609",
+          "title": "Hiqpy",
+          "start": "2026-12-13T20:00:00+01:00",
+          "end": "2026-12-13T22:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "De Nederlandse indieband Hiqpy, onder leiding van frontvrouw Abira Hamam, heeft al een indrukwekkende festivalhistorie opgebouwd met optredens op Rock Werchter en Best Kept Secret, nog voordat hun debuutalbum uitkwam. Op 10 april verschijnt eindelijk hun langverwachte debuutplaat 'Slow Death Of A…",
+          "url": "https://www.podiuminfo.nl/concert/459609/Hiqpy/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "452109",
+          "title": "Ladysmith Black Mambazo",
+          "start": "2026-12-13T20:30:00+01:00",
+          "end": "2026-12-13T22:30:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Al meer dan vijftig jaar raakt Ladysmith Black Mambazo het publiek wereldwijd met hun warme, gelaagde zang en ingetogen choreografie. Het Zuid-Afrikaanse ensemble groeide uit tot een muzikaal baken dat traditie en vernieuwing moeiteloos met elkaar verbindt. Met een indrukwekkende staat van dienst,…",
+          "url": "https://www.podiuminfo.nl/concert/452109/Ladysmith-Black-Mambazo/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "494179",
+          "title": "Rabo Open Stage: JEN",
+          "start": "2026-12-13T22:30:00+01:00",
+          "end": "2026-12-14T00:30:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "JEN, het poprockproject van Jente Neels, timmert snel aan de weg binnen de Belgische popscene. Met een energieke sound, stevige gitaren en pakkende melodieën heeft JEN sinds de debuutsingle in oktober 2024 diverse eigen shows gespeeld en stond de act als voorprogramma van artiesten als Pommelien…",
+          "url": "https://www.podiuminfo.nl/concert/494179/Rabo-Open-Stage-JEN/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "502018",
+          "title": "Dinsdagochtend Concert: Daniel Juberias",
+          "start": "2026-12-15T11:00:00+01:00",
+          "end": "2026-12-15T13:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Gratis intiem pianoconcert van Daniel Juberias op de K.F. Heinstage van TivoliVredenburg.",
+          "url": "https://www.podiuminfo.nl/concert/502018/Dinsdagochtend-Concert-Daniel-Juberias/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "505470",
+          "title": "Grote Prijs van Leidsche Rijn",
+          "start": "2026-12-15T20:00:00+01:00",
+          "end": "2026-12-15T22:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "De Grote Prijs van Leidsche Rijn is een bandwedstrijd voor jonge bands, rappers en andere muzikale talenten. In de finale nemen achttien acts van 12 tot en met 19 jaar het tegen elkaar op, na drie voorrondes. Het evenement is een initiatief van KLUB19, het jongerenprogramma van Cultuur19.…",
+          "url": "https://www.podiuminfo.nl/concert/505470/Grote-Prijs-van-Leidsche-Rijn/TivoliVredenburg/",
+          "tags": []
         }
       ]
     },
@@ -1898,6 +1888,16 @@
           "end": "2026-12-16T22:00:00+01:00",
           "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
           "description": "Hallmark Christmas Movie TTRPG (beginner friendly!) Wed 16/12 7-10pm at Subcultures @Silver Heron Studios English, Indie RPG Written by Nick Tourville Ever wanted to star in your own cheesy holiday romcom? It’s the holiday season once again in your quaint small town. There are carols to be sung,…",
+          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
+          "tags": []
+        },
+        {
+          "id": "616220",
+          "title": "Ivory Tower: A game of Quarreling Archmages - Rook to Floating Castle 4",
+          "start": "2026-12-16T19:00:00+01:00",
+          "end": "2026-12-16T22:00:00+01:00",
+          "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
+          "description": "Ivory Tower: A game of Quarreling Archmages - Rook to Floating Castle 4 Wed 16/12 7-10pm at Subcultures @De Bierkantine English, Indie RPG You and your fellow archmages must deal with a non-comitee-approved warlock. And at the worst possible time: The world is ending, and you are SO so close to…",
           "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
           "tags": []
         },
@@ -1970,20 +1970,7 @@
       "icon": "🃏",
       "scene": "games",
       "feedUrl": "https://www.lab-monkey.nl/wp-json/tribe/events/v1/events",
-      "events": [
-        {
-          "id": "lab-monkey-23990",
-          "title": "Weekly Draft",
-          "start": "2026-12-10T19:00:00+01:00",
-          "end": "2026-12-10T23:00:00+01:00",
-          "location": "t Lab, Utrecht",
-          "description": "Elke week kan je bij &#8216;T Lab in Utrecht terecht voor een Booster Draft van de nieuwste Magic the Gathering set. We beginnen stipt om 19:00, dus wees op tijd! Boosterprijzen worden toegekend op basis van je succes op het toernooi. Draft Deelnamekosten: €27,50 We spelen 3 rondes Swiss (je kunt…",
-          "url": "https://www.lab-monkey.nl/event_new/weekly-draft-138/",
-          "tags": [
-            "Draft"
-          ]
-        }
-      ]
+      "events": []
     },
     {
       "id": "casual-carnage",
@@ -4183,7 +4170,7 @@
           "start": "2026-12-12T11:00:00+01:00",
           "end": "2026-12-13T23:00:00+01:00",
           "location": "Archeon Museumpark, Alphen aan den Rijn",
-          "description": "Waar Fantasy en Historie samenkomen 12 &amp; 13 december 2026 Programma Zaterdag Programma Zondag Informatie &#038; tickets Blokkenschema Fantasy markt Midwinter Fair | 22e editie Heel Museumpark Archeon staat in het teken van de 22e Midwinter Fair, hét Winterse Fantasy festival van Nederland! Waan…",
+          "description": "Waar Fantasy en Historie samenkomen 12 &amp; 13 december 2026 Programma Zaterdag Programma Zondag Informatie &#038; tickets Blokkenschema Programmaboekje Plattegrond Fantasy markt Midwinter Fair | 22e editie Heel Museumpark Archeon staat in het teken van de 22e Midwinter Fair, hét Winterse Fantasy…",
           "url": "https://archeon.eu/midwinterfair/",
           "tags": []
         }
@@ -4543,34 +4530,6 @@
       "scene": "middeleeuwen",
       "feedUrl": "https://www.larp-platform.nl/evenementenoverzicht/",
       "events": [
-        {
-          "id": "larp-1628-frontier-23",
-          "title": "Frontier 23",
-          "start": "2026-12-11T00:00:00+01:00",
-          "end": "2026-12-13T23:59:00+01:00",
-          "location": "Hopper jeugdverblijf De Brink, Herentals, Belgie",
-          "country": "België",
-          "description": "Sci-fi — Binnen slapen · Vanaf 18 jaar",
-          "url": "https://www.larp-platform.nl/evenement/1628-frontier-23/",
-          "tags": [
-            "Sci-fi"
-          ]
-        },
-        {
-          "id": "larp-2136-dumpster-pyre-the-masquerade",
-          "title": "Dumpster Pyre: the Masquerade",
-          "start": "2026-12-11T00:00:00+01:00",
-          "end": "2026-12-13T23:59:00+01:00",
-          "location": "'t Uilenest, Geldrop",
-          "country": "Nederland",
-          "description": "Anders, Modern, World of Darkness — Binnen slapen · Vanaf 18 jaar",
-          "url": "https://www.larp-platform.nl/evenement/2136-dumpster-pyre-the-masquerade/",
-          "tags": [
-            "Anders",
-            "Modern",
-            "World of Darkness"
-          ]
-        },
         {
           "id": "larp-2221-emphebion-winterlive-2026",
           "title": "Emphebion Winterlive 2026",
@@ -5600,8 +5559,7 @@
       "icon": "⚔️",
       "scene": "buhurt",
       "feedUrl": "https://www.worldofbuhurt.com/tournaments",
-      "events": [],
-      "broken": true
+      "events": []
     },
     {
       "id": "buhurt-clubnights",
@@ -5620,6 +5578,17 @@
       "scene": "buhurt",
       "feedUrl": "https://www.buhurtinternational.com/tournaments",
       "events": [
+        {
+          "id": "bi-lices-de-fer-2027",
+          "title": "Lices de Fer 2027",
+          "start": "2027-03-13T00:00:00+01:00",
+          "end": "2027-03-13T23:00:00+01:00",
+          "location": "France",
+          "country": "France",
+          "description": "Buhurt-toernooi in France.",
+          "url": "https://www.buhurtinternational.com/tournament/lices-de-fer-2027",
+          "tags": []
+        },
         {
           "id": "bi-isenburg-cup",
           "title": "Isenburg Cup",
@@ -5687,6 +5656,17 @@
           "tags": []
         },
         {
+          "id": "bi-handlhof-fight-i",
+          "title": "Handlhof Fight - Duel 2027",
+          "start": "2027-02-27T00:00:00+01:00",
+          "end": "2027-02-27T23:00:00+01:00",
+          "location": "Austria",
+          "country": "Austria",
+          "description": "Buhurt-toernooi in Austria.",
+          "url": "https://www.buhurtinternational.com/tournament/handlhof-fight-i",
+          "tags": []
+        },
+        {
           "id": "bi-sudovo-cup",
           "title": "Sudovo Cup 2027",
           "start": "2027-08-28T00:00:00+02:00",
@@ -5739,6 +5719,17 @@
           "country": "Germany",
           "description": "Buhurt-toernooi in Germany.",
           "url": "https://www.buhurtinternational.com/tournament/drei-königs-triathlon",
+          "tags": []
+        },
+        {
+          "id": "bi-castleton-cup",
+          "title": "Castleton Cup 2027",
+          "start": "2027-04-17T00:00:00+02:00",
+          "end": "2027-04-17T23:00:00+02:00",
+          "location": "United Kingdom",
+          "country": "United Kingdom",
+          "description": "Buhurt-toernooi in United Kingdom.",
+          "url": "https://www.buhurtinternational.com/tournament/castleton-cup",
           "tags": []
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T21:46:29.098Z",
+  "updatedAt": "2026-12-12T20:29:53.889Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -9,22 +9,6 @@
       "scene": "utrecht",
       "feedUrl": "https://dbstudio.nl/events/?ical=1",
       "events": [
-        {
-          "id": "18013",
-          "title": "BOOGIEFEST w/ THE PHANTOM FOUR + POWERSOLO (DK) + LES ROBOTS + DJ's Dab & Coldsweat",
-          "start": "2026-12-11T19:30:00+01:00",
-          "end": "2026-12-11T23:30:00+01:00",
-          "location": "dB's, Vlampijpstraat 63, Utrecht",
-          "description": "//www.youtube.com/watch?v=JvGJoNkOiI0&list=RDEMirtnqvDDDeZyE7OQE8A0zg&start_radio=1&rv=nTlc5hilKH4",
-          "url": "https://dbstudio.nl/event/boogiefest-w-the-phantom-four-powersolo-dk-les-robots-bacon-fat-louis/",
-          "tags": [
-            "Blues",
-            "Concert",
-            "Garage",
-            "Rock 'n Roll",
-            "Surf"
-          ]
-        },
         {
           "id": "18384",
           "title": "NeoN Noir",
@@ -421,6 +405,23 @@
             "Folk",
             "Slowcore"
           ]
+        },
+        {
+          "id": "18395",
+          "title": "Brighter Death Now | Trepaneringsritualen | Arcana",
+          "start": "2027-02-28T19:30:00+01:00",
+          "end": "2027-02-28T22:30:00+01:00",
+          "location": "dB's, Vlampijpstraat 63, Utrecht",
+          "description": "//www.youtube.com/watch?v=_TpblhSD4z0",
+          "url": "https://dbstudio.nl/event/brighter-death-now-trepaneringsritualen-arcana/",
+          "tags": [
+            "Angry",
+            "Black Metal",
+            "Cold Wave",
+            "Concert",
+            "Industrial",
+            "Metal"
+          ]
         }
       ]
     },
@@ -432,16 +433,6 @@
       "scene": "utrecht",
       "feedUrl": "https://ekko.nl/wp-json/wp/v2/event",
       "events": [
-        {
-          "id": "32542",
-          "title": "Perfect Indie Disco XL",
-          "start": "2026-12-11T19:30:00+01:00",
-          "end": "2026-12-12T03:00:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Wil je alleen naar de clubnacht? Deze tickets zijn verkrijgbaar voor € 7,50 (toegang vanaf 23:00). Reguliere tickets voor het hele programma kosten € 15,50. Perfect Indie Disco XL is terug met de traditionele eindejaarseditie; een glorieuze indie-manifestatie in EKKO om het jaar mee af te sluiten.…",
-          "url": "https://ekko.nl/event/perfect-indie-disco-xl-2026/",
-          "tags": []
-        },
         {
           "id": "30316",
           "title": "Library Card",
@@ -992,16 +983,6 @@
       "scene": "utrecht",
       "feedUrl": "https://dehelling.nl/agenda",
       "events": [
-        {
-          "id": "helling-the-sun-11-12-2026",
-          "title": "The Sun",
-          "start": "2026-12-11T23:59:00+01:00",
-          "end": "2026-12-12T05:00:00+01:00",
-          "location": "De Helling, Helling 7, Utrecht",
-          "description": "More than a reggaeton event, a fusion of music, energy, and culture.",
-          "url": "https://dehelling.nl/agenda/the-sun-11-12-2026/",
-          "tags": []
-        },
         {
           "id": "helling-the-smiths-presumably-alternative-80s-12-12-2026",
           "title": "The Smiths Presumably + Alternative 80’s",
@@ -1593,66 +1574,6 @@
       "feedUrl": "https://www.podiuminfo.nl/podium/3071/concerten/TivoliVredenburg/Utrecht/",
       "events": [
         {
-          "id": "481346",
-          "title": "Kreukelzone: De Zingende Dokters",
-          "start": "2026-12-11T15:00:00+01:00",
-          "end": "2026-12-11T17:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Kreukelzone presenteert twee keer per maand op de Vredenburg Open Stage semi-akoestische popmuziek met levenservaring. Deze editie staat De Zingende Dokters op het podium, een nostalgische Nederpop-coverband. Zij bieden een muzikale behandeling tegen knikkende knieën en plankenkoorts, en nemen het…",
-          "url": "https://www.podiuminfo.nl/concert/481346/Kreukelzone-De-Zingende-Dokters/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "491317",
-          "title": "Sophie Straat",
-          "start": "2026-12-11T20:00:00+01:00",
-          "end": "2026-12-11T22:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Extra én laatste show van albumtour Wie De Fak Is Sophie Straat - Wie de fak is Sophie Straat? Sophie Straat is de frontvrouw van de band (/groep/beweging) Sophie Straat – in hun muziek heeft de boodschap altijd prioriteit. Met slim bedachte liedjes over sociaal-maatschappelijke problemen als…",
-          "url": "https://www.podiuminfo.nl/concert/491317/Sophie-Straat/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "506957",
-          "title": "Studio Pandora - IRMA invites",
-          "start": "2026-12-11T22:00:00+01:00",
-          "end": "2026-12-12T00:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Studio Pandora staat in het teken van Utrechtse dj’s. IRMA nodigt Ada en Zonnevlam uit om ieder een eigen set te draaien. IRMA’s sets mengen genres met diepe baslijnen, energieke percussie, trompetsolo’s en dansbare pianoriffs. Ada draait soulvolle house met invloeden uit Detroit en boogie, waarbij…",
-          "url": "https://www.podiuminfo.nl/concert/506957/Studio-Pandora-IRMA-invites/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "505516",
-          "title": "Rabo Open Stage: Sophie Josephine",
-          "start": "2026-12-11T22:30:00+01:00",
-          "end": "2026-12-12T00:30:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Sophie Josephine is een Nederlandse zangeres en liedjesschrijver die persoonlijke, eerlijke verhalen verwerkt in haar muziek. Haar zuivere stem en herkenbare teksten staan centraal. Ze treedt op met haar band, met wie ze werkt aan een EP.",
-          "url": "https://www.podiuminfo.nl/concert/505516/Rabo-Open-Stage-Sophie-Josephine/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "496227",
-          "title": "Mama Africa - 9 Year Anniversary",
-          "start": "2026-12-11T23:55:00+01:00",
-          "end": "2026-12-12T01:55:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Mama Africa viert zijn negenjarig jubileum met een speciale editie op vrijdag 11 december in TivoliVredenburg. Dit evenement belooft een onvergetelijke avond vol Afro Beats, Azonto, Kuduro, Coupé Décalé en Ndombolo, de karakteristieke geluiden die Mama Africa hebben gevestigd als het grootste…",
-          "url": "https://www.podiuminfo.nl/concert/496227/Mama-Africa-9-Year-Anniversary/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "500591",
-          "title": "HRMNY: Rose Ringed - All Night",
-          "start": "2026-12-11T23:55:00+01:00",
-          "end": "2026-12-12T01:55:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "HRMNY, het geesteskind van de Amsterdamse dj en producer Rose Ringed, presenteert een clubnacht vol melodische techno en euforie. Rose Ringed debuteerde in 2018 met zijn EP 'Spring Memories' en ontving datzelfde jaar al steun van Kölsch voor zijn track 'In Your Arms Again' op BBC Radio 1. Sindsdien…",
-          "url": "https://www.podiuminfo.nl/concert/500591/HRMNY-Rose-Ringed-All-Night/TivoliVredenburg/",
-          "tags": []
-        },
-        {
           "id": "501648",
           "title": "Utrechtse Meezingerij met Dickens Kerstkoor Mizzelto",
           "start": "2026-12-12T13:00:00+01:00",
@@ -1840,6 +1761,66 @@
           "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
           "description": "De Grote Prijs van Leidsche Rijn is een bandwedstrijd voor jonge bands, rappers en andere muzikale talenten. In de finale nemen achttien acts van 12 tot en met 19 jaar het tegen elkaar op, na drie voorrondes. Het evenement is een initiatief van KLUB19, het jongerenprogramma van Cultuur19.…",
           "url": "https://www.podiuminfo.nl/concert/505470/Grote-Prijs-van-Leidsche-Rijn/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "503304",
+          "title": "Salsa on Tuesday",
+          "start": "2026-12-15T20:15:00+01:00",
+          "end": "2026-12-15T22:15:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Tijdens Salsa on Tuesday draaien dj’s salsamuziek, van klassiekers tot nieuwe favorieten. De avond is bedoeld voor zowel beginners als gevorderde dansers en biedt ruimte om te dansen, nieuwe mensen te ontmoeten en de salsacommunity te leren kennen. Het programma begint met een workshop voor…",
+          "url": "https://www.podiuminfo.nl/concert/503304/Salsa-on-Tuesday/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "505517",
+          "title": "Rabo Open Stage: The Intimate Sessions",
+          "start": "2026-12-16T20:00:00+01:00",
+          "end": "2026-12-16T22:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "The Intimate Sessions is een tweemaandelijkse singer-songwriteravond op het kleine podium bij Café Het Gegeven Paard. Deze editie brengt het popkoor van Het Popstation een speciale kerstsetlist, onder leiding van Marcel Petit. Daarnaast treedt YENNA op met poëtische, eigenzinnige liedjes over rauwe…",
+          "url": "https://www.podiuminfo.nl/concert/505517/Rabo-Open-Stage-The-Intimate-Sessions/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "451715",
+          "title": "Árstíðir",
+          "start": "2026-12-16T20:15:00+01:00",
+          "end": "2026-12-16T22:15:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "De IJslandse band Árstíðir neemt een unieke plaats in binnen de muziekwereld: niet de instrumenten, maar de vocale harmonieën vormen de basis van hun geluid. De naam van de band betekent ‘seizoenen’ in het IJslands, tijd is dan ook een centraal thema in hun werk. Inmiddels draait Árstíðir al…",
+          "url": "https://www.podiuminfo.nl/concert/451715/Arstidir/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "492426",
+          "title": "Jan Van Duikeren & Marcel Veenendaal",
+          "start": "2026-12-16T20:15:00+01:00",
+          "end": "2026-12-16T22:15:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Marcel Veenendaal en Jan van Duikeren brengen twee muzikale werelden samen. Hun gedeelde passie voor jazz vormt de basis voor een samenwerking waarin zij elkaar muzikaal inspireren en versterken. Marcel Veenendaal is vooral bekend als frontman van de rockband DIRECT. Met zijn expressieve stem en…",
+          "url": "https://www.podiuminfo.nl/concert/492426/Jan-Van-Duikeren-Marcel-Veenendaal/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "459801",
+          "title": "Jaimi Faulkner",
+          "start": "2026-12-16T20:30:00+01:00",
+          "end": "2026-12-16T22:30:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Jaimi Faulkner is een Australische singer-songwriter, bekend om zijn krachtige stem en zijn liefde voor blues, folk en soul. Na zijn verhuizing naar Berlijn in 2010 heeft hij een sterke reputatie opgebouwd in Europa. Zijn nummers zijn doordacht, zijn slide-gitaarspel virtuoos, en zijn…",
+          "url": "https://www.podiuminfo.nl/concert/459801/Jaimi-Faulkner/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "471116",
+          "title": "Dylan LeBlanc",
+          "start": "2026-12-16T20:30:00+01:00",
+          "end": "2026-12-16T22:30:00.000Z",
+          "location": "Stadsklooster Utrecht, Kanaalstraat 198, Utrecht",
+          "description": "De Amerikaanse singer-songwriter Dylan LeBlanc maakt dromerige folkrock en americana. Zijn werk heeft dankzij een ietwat etherische zangstem en uitstekende songschrijfkwaliteiten een volstrekt eigen sound. Hij viert dit jaar de tiende verjaardag van zijn derde album Cautionary Tale, waarvan een…",
+          "url": "https://www.podiuminfo.nl/concert/471116/Dylan-LeBlanc/Stadsklooster-Utrecht/",
           "tags": []
         }
       ]
@@ -2147,21 +2128,6 @@
       "feedUrl": "https://www.vechtclub.nl/beton-t/agenda",
       "events": [
         {
-          "id": "beton-hunch-film-festival",
-          "title": "Hunch. Film Festival",
-          "start": "2026-12-12T00:00:00+01:00",
-          "end": "2026-12-12T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/hunch-film-festival/",
-          "tags": [
-            "Festival",
-            "Film",
-            "Kunst",
-            "Kantine"
-          ]
-        },
-        {
           "id": "beton-bikes-under-dykes-presents-winter-movie-nights-2",
           "title": "Bikes under Dykes x Filmhuis Pluis",
           "start": "2026-12-13T00:00:00+01:00",
@@ -2282,6 +2248,16 @@
       "feedUrl": "https://acu.nl/events/feed/",
       "events": [
         {
+          "id": "acu-20270115-feral-snackbar-haackula",
+          "title": "FERAL / Snackbar / Haackula",
+          "start": "2027-01-15T00:00:00+01:00",
+          "end": "2027-01-15T00:00:00+01:00",
+          "location": "ACU, Voorstraat 71, Utrecht",
+          "description": "January 15th. FERAL Rowdy Spanish/American electronic punk duo is in the business of doing Cool Shit™. Their live gigs are fast, loud and chaotic. Accompanied by their drumcomputer Susan, the rogue karaoke singer and a rowdy bass player guarantee a show you can’t help but to move to. @feral.band…",
+          "url": "https://acu.nl/events/20270115/feral-snackbar-haackula",
+          "tags": []
+        },
+        {
           "id": "acu-20261220-tranny-jackass-afterparty",
           "title": "Tranny jackass afterparty",
           "start": "2026-12-20T00:00:00+01:00",
@@ -2361,19 +2337,6 @@
       "scene": "utrecht",
       "feedUrl": "https://clubbasis.nl/events/?ical=1",
       "events": [
-        {
-          "id": "basis-utrecht-10001521-1797031800-1797055200",
-          "title": "BASIS/ BØĘRY/ D|K|OXY/ Jaz Jagers/ SEMPLIFIER",
-          "start": "2026-12-11T23:30:00+01:00",
-          "end": "2026-12-12T06:00:00+01:00",
-          "location": "BASIS, Oudegracht aan de Werf 97, Utrecht, 3511 AL, Netherlands",
-          "description": "//www.youtube.com/@basisclubutrecht",
-          "url": "https://clubbasis.nl/event/basis-boery-dkoxy-jaz-jagers-semplifier/",
-          "tags": [
-            "Hardtechno",
-            "Industrial"
-          ]
-        },
         {
           "id": "basis-utrecht-10001530-1797119940-1797141600",
           "title": "BASIS/ Changi/ Kim April/ Lasse Top/ Robbie Doherty",
@@ -2875,16 +2838,6 @@
       "scene": "orkest",
       "feedUrl": "https://www.moviesinconcert.nl/index.php?page=concertlist&sorter=datum",
       "events": [
-        {
-          "id": "80312",
-          "title": "Candlelight: A tribute to Hans Zimmer",
-          "start": "2026-12-11T20:00:00.000Z",
-          "end": "2026-12-11T23:00:00.000Z",
-          "location": "Amsterdam, Netherlands",
-          "url": "https://www.moviesinconcert.nl/index.php?page=view&id=80312",
-          "description": "Hans Zimmer - Time from Inception<BR>Hans Zimmer / Elton John - This Land from The Lion King<BR>Hans Zimmer - Zooster’s Breakout from Madagascar<BR>Hans Zimmer - Supermarine from Dunkirk<BR>Hans Zimmer - Honor from The Pacific<BR>Hans Zimmer / James Newton Howard - A Dark Knight from The Dark",
-          "tags": []
-        },
         {
           "id": "74526",
           "title": "Feliz Navidad",
@@ -4211,16 +4164,6 @@
           "location": "Muiderslot, Muiden",
           "description": "",
           "url": "https://muiderslot.nl/activiteit/kasteelclubs/",
-          "tags": []
-        },
-        {
-          "id": "muiderslot-kasteel-kookclub-muiderslot-2027",
-          "title": "Kasteel Kookclub Muiderslot Thema Herfst",
-          "start": "2027-10-09T10:00:00+01:00",
-          "end": "2027-12-11T18:00:00+01:00",
-          "location": "Muiderslot, Muiden",
-          "description": "",
-          "url": "https://muiderslot.nl/activiteit/kasteel-kookclub-muiderslot/",
           "tags": []
         },
         {

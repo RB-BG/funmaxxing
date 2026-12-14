@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T19:47:03.008Z",
+  "updatedAt": "2026-12-14T22:05:37.292Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -9,19 +9,6 @@
       "scene": "utrecht",
       "feedUrl": "https://dbstudio.nl/events/?ical=1",
       "events": [
-        {
-          "id": "18235",
-          "title": "SURF PUNK MASSACRE IV w/ Mullet Monster Mafia (BRA) + Disturbance + Röt Stewart (BE) + Mouser",
-          "start": "2026-12-13T16:00:00+01:00",
-          "end": "2026-12-13T21:00:00+01:00",
-          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
-          "description": "//www.youtube.com/watch?v=ydlQfahjMFQ",
-          "url": "https://dbstudio.nl/event/surf-punk-massacre-iv-w-monster-mullet-mafia-bra-disturbance-rot-stewart-be-mouser/",
-          "tags": [
-            "Metal",
-            "Punk"
-          ]
-        },
         {
           "id": "18124",
           "title": "MARCH + MIKKI WOOD + THIRD EGO",
@@ -429,6 +416,20 @@
             "Post Punk",
             "Ritualistic Dance Music"
           ]
+        },
+        {
+          "id": "18200",
+          "title": "THE JACKETS (CH) + WEIRD OMEN (FR)",
+          "start": "2027-03-09T20:00:00+01:00",
+          "end": "2027-03-09T23:00:00+01:00",
+          "location": "dB's, Vlampijpstraat 63, Utrecht",
+          "description": "//www.youtube.com/watch?v=YSdaTebb0BQ&list=RDYSdaTebb0BQ&start_radio=1",
+          "url": "https://dbstudio.nl/event/the-jackets-ch-weird-omen-fr/",
+          "tags": [
+            "Concert",
+            "Garage",
+            "Rock 'n Roll"
+          ]
         }
       ]
     },
@@ -440,6 +441,76 @@
       "scene": "utrecht",
       "feedUrl": "https://ekko.nl/wp-json/wp/v2/event",
       "events": [
+        {
+          "id": "32255",
+          "title": "Musical Rave",
+          "start": "2026-12-19T23:00:00+01:00",
+          "end": "2026-12-20T03:00:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Some people are worth melting for, en de beste nachten ook. Tijdens Musical Rave verandert EKKO in een nacht vol musical anthems, Disney classics, Broadway bangers en iconische soundtrack-hits. Van Wicked tot Frozen, van Hamilton tot Glee met een Studio 100 omweg: alles kan voorbij komen. Musical…",
+          "url": "https://ekko.nl/event/musicalrave-2/",
+          "tags": []
+        },
+        {
+          "id": "32795",
+          "title": "Grote Komeet",
+          "start": "2027-03-11T20:00:00+01:00",
+          "end": "2027-03-11T22:15:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Grote Komeet is het nieuwe project van Gotu Jim en Jacob Dubbel, die samen ook deel uitmaken van dj-collectief Not A Fan. Hun debuutalbum staat vol Nederlandstalige indie met invloeden van LCD Soundsystem en The 1975 en werd genomineerd voor de 3voor12 Award voor beste Nederlandse album van het…",
+          "url": "https://ekko.nl/event/grote-komeet/",
+          "tags": []
+        },
+        {
+          "id": "32818",
+          "title": "Omroep EKKO: YOSHI",
+          "start": "2026-12-17T17:00:00+01:00",
+          "end": "2026-12-17T18:00:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Onder de noemer Omroep EKKO nemen wij eens per maand de digitale radiogolven van Stranded FM over voor een uur gevuld met door ons geselecteerd talent. Zo komen in dit plezante uurtje radio opkomende dj’s uit onze dj-course voorbij, of hoor je een uur gewijd aan een van onze clubavonden of…",
+          "url": "https://ekko.nl/event/omroep-ekko-yoshi/",
+          "tags": []
+        },
+        {
+          "id": "32596",
+          "title": "World News",
+          "start": "2027-04-21T20:00:00+02:00",
+          "end": "2027-04-21T22:15:00+02:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Het Londense World News brengt indie waarin janglepop, shoegaze en postpunk samenkomen. Met hun melodieuze gitaren en nostalgische geluid bouwde de band de afgelopen tijd aan een stevige livereputatie. In de online wandelgangen werden ze al “London’s hottest new band” genoemd: niet gek dat de band…",
+          "url": "https://ekko.nl/event/world-news/",
+          "tags": []
+        },
+        {
+          "id": "31787",
+          "title": "Amber Arcades, I am Oak & The T.S. Eliot Appreciation Society",
+          "start": "2026-12-20T15:00:00+01:00",
+          "end": "2026-12-20T18:30:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Een verjaardag vier je nooit alleen. Tenminste, dat wensen we niemand toe. Daarom nodigen we als slotstuk van ons 40-jarig jubileum drie Utrechtse indie-iconen uit om hun 10-jarige albums integraal te spelen in EKKO. Een heuse tijdmachine naar 2016 dus, toen het leven nog simpel was en Utrecht gold…",
+          "url": "https://ekko.nl/event/amber-arcades-i-am-oak-the-t-s-eliot-appreciation-society/",
+          "tags": []
+        },
+        {
+          "id": "32385",
+          "title": "The Cat Eye Cabaret: Boots with the fur",
+          "start": "2026-12-19T19:30:00+01:00",
+          "end": "2026-12-19T22:00:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "The Cat Eye Cabaret is terug met een burlesque-show om je op te warmen tijdens de koudste dagen van het jaar! Na meerdere uitverkochte shows bij EKKO is de groep klaar om de winter in te luiden met faux fur, feestdagenmagie en een flinke dosis glitter. Met &#8220;Boots with the Fur&#8221;…",
+          "url": "https://ekko.nl/event/the-cat-eye-cabaret-boots-with-the-fur/",
+          "tags": []
+        },
+        {
+          "id": "28325",
+          "title": "SONS",
+          "start": "2026-12-17T20:00:00+01:00",
+          "end": "2026-12-17T22:15:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "SONS brengt compromisloze garagerock. De Belgen staan bekend om hun expressieve geluid, messcherpe riffs en explosieve liveshows. Met hun album ‘Hallo’, dat in september 2025 uitkwam, begon SONS aan een volgend hoofdstuk. De prettige chaos van hun eerdere werk maakte deels plaats voor meer…",
+          "url": "https://ekko.nl/event/sons/",
+          "tags": []
+        },
         {
           "id": "30316",
           "title": "Library Card",
@@ -571,16 +642,6 @@
           "tags": []
         },
         {
-          "id": "32818",
-          "title": "Omroep EKKO: YOSHI",
-          "start": "2026-12-17T17:00:00+01:00",
-          "end": "2026-12-17T18:00:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Onder de noemer Omroep EKKO nemen wij eens per maand de digitale radiogolven van Stranded FM over voor een uur gevuld met door ons geselecteerd talent. Zo komen in dit plezante uurtje radio opkomende dj’s uit onze dj-course voorbij, of hoor je een uur gewijd aan een van onze clubavonden of…",
-          "url": "https://ekko.nl/event/omroep-ekko-yoshi/",
-          "tags": []
-        },
-        {
           "id": "32770",
           "title": "Woody Grooves",
           "start": "2027-04-24T20:00:00+02:00",
@@ -621,16 +682,6 @@
           "tags": []
         },
         {
-          "id": "28325",
-          "title": "SONS",
-          "start": "2026-12-17T20:00:00+01:00",
-          "end": "2026-12-17T22:15:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "SONS brengt compromisloze garagerock. De Belgen staan bekend om hun expressieve geluid, messcherpe riffs en explosieve liveshows. Met hun album ‘Hallo’, dat in september 2025 uitkwam, begon SONS aan een volgend hoofdstuk. De prettige chaos van hun eerdere werk maakte deels plaats voor meer…",
-          "url": "https://ekko.nl/event/sons/",
-          "tags": []
-        },
-        {
           "id": "32555",
           "title": "The Kairos",
           "start": "2027-04-28T20:00:00+02:00",
@@ -648,16 +699,6 @@
           "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
           "description": "De Canadese folkartiesten Haley Blais en Sam Lynch slaan de handen ineen als True Mountain Laurel. Verwacht warme samenzang, akoestische folk en country-invloeden, met een flinke dosis indie en melancholie. Dit is ook te horen op hun debuutalbum &#8216;Angel So Bad&#8217;, dat in september 2026…",
           "url": "https://ekko.nl/event/true-mountain-laurel/",
-          "tags": []
-        },
-        {
-          "id": "32596",
-          "title": "World News",
-          "start": "2027-04-21T20:00:00+02:00",
-          "end": "2027-04-21T22:15:00+02:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Het Londense World News brengt indie waarin janglepop, shoegaze en postpunk samenkomen. Met hun melodieuze gitaren en nostalgische geluid bouwde de band de afgelopen tijd aan een stevige livereputatie. In de online wandelgangen werden ze al “London’s hottest new band” genoemd: niet gek dat de band…",
-          "url": "https://ekko.nl/event/world-news/",
           "tags": []
         },
         {
@@ -721,16 +762,6 @@
           "tags": []
         },
         {
-          "id": "32255",
-          "title": "Musical Rave",
-          "start": "2026-12-19T23:00:00+01:00",
-          "end": "2026-12-20T03:00:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Some people are worth melting for, en de beste nachten ook. Tijdens Musical Rave verandert EKKO in een nacht vol musical anthems, Disney classics, Broadway bangers en iconische soundtrack-hits. Van Wicked tot Frozen, van Hamilton tot Glee met een Studio 100 omweg: alles kan voorbij komen. Musical…",
-          "url": "https://ekko.nl/event/musicalrave-2/",
-          "tags": []
-        },
-        {
           "id": "32512",
           "title": "LOE.",
           "start": "2027-04-17T20:00:00+02:00",
@@ -768,16 +799,6 @@
           "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
           "description": "Jong Luiks/Gents viertal op het snijvlak van postpunk, indierock, emo en neo psych vol overgave, gejaagde gitaren en drums, tempowisselingen en dromerige zanglijnen afgewisseld met rauwe emotie en overgoten met verslavende postpunk, emo en een vleugje glam drama. Bij alle concerten die EKKO en…",
           "url": "https://ekko.nl/event/eosine/",
-          "tags": []
-        },
-        {
-          "id": "32385",
-          "title": "The Cat Eye Cabaret: Boots with the fur",
-          "start": "2026-12-19T19:30:00+01:00",
-          "end": "2026-12-19T22:00:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "The Cat Eye Cabaret is terug met een burlesque-show om je op te warmen tijdens de koudste dagen van het jaar! Na meerdere uitverkochte shows bij EKKO is de groep klaar om de winter in te luiden met faux fur, feestdagenmagie en een flinke dosis glitter. Met &#8220;Boots with the Fur&#8221;…",
-          "url": "https://ekko.nl/event/the-cat-eye-cabaret-boots-with-the-fur/",
           "tags": []
         },
         {
@@ -891,16 +912,6 @@
           "tags": []
         },
         {
-          "id": "31787",
-          "title": "Amber Arcades, I am Oak & The T.S. Eliot Appreciation Society",
-          "start": "2026-12-20T15:00:00+01:00",
-          "end": "2026-12-20T18:30:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Een verjaardag vier je nooit alleen. Tenminste, dat wensen we niemand toe. Daarom nodigen we als slotstuk van ons 40-jarig jubileum drie Utrechtse indie-iconen uit om hun 10-jarige albums integraal te spelen in EKKO. Een heuse tijdmachine naar 2016 dus, toen het leven nog simpel was en Utrecht gold…",
-          "url": "https://ekko.nl/event/amber-arcades-i-am-oak-the-t-s-eliot-appreciation-society/",
-          "tags": []
-        },
-        {
           "id": "30934",
           "title": "Charlie Cunningham",
           "start": "2027-02-13T20:00:00+01:00",
@@ -984,7 +995,7 @@
           "id": "helling-isabel-usher-19-12-2026",
           "title": "Isabèl Usher",
           "start": "2026-12-19T20:00:00+01:00",
-          "end": "2026-12-19T22:30:00+01:00",
+          "end": "2026-12-19T22:00:00+01:00",
           "location": "De Helling, Helling 7, Utrecht",
           "description": "Popster-in-wording met platinahit op zak",
           "url": "https://dehelling.nl/agenda/isabel-usher-19-12-2026/",
@@ -1081,13 +1092,13 @@
           "tags": []
         },
         {
-          "id": "helling-dave-hause-sincere-engineer-21-01-2027",
-          "title": "Dave Hause + Sincere Engineer",
+          "id": "helling-dave-hause-and-the-mermaid-sincere-engineer-21-01-2027",
+          "title": "Dave Hause and The Mermaid + Sincere Engineer",
           "start": "2027-01-21T20:15:00+01:00",
           "end": "2027-01-21T23:00:00+01:00",
           "location": "De Helling, Helling 7, Utrecht",
           "description": "Punk-troubadour blijft zichzelf opnieuw uitvinden",
-          "url": "https://dehelling.nl/agenda/dave-hause-sincere-engineer-21-01-2027/",
+          "url": "https://dehelling.nl/agenda/dave-hause-and-the-mermaid-sincere-engineer-21-01-2027/",
           "tags": []
         },
         {
@@ -1188,6 +1199,16 @@
           "location": "De Helling, Helling 7, Utrecht",
           "description": "Legendarisch UDS-album in een nieuw, pluizig jasje",
           "url": "https://dehelling.nl/agenda/rudeboy-x-boskat-persona-non-grata-support-leblanc-06-02-2027/",
+          "tags": []
+        },
+        {
+          "id": "helling-roodkopje-06-02-2027",
+          "title": "Roodkopje",
+          "start": "2027-02-06T23:30:00+01:00",
+          "end": "2027-02-07T04:30:00+01:00",
+          "location": "De Helling, Helling 7, Utrecht",
+          "description": "Your favourite club night, all about dancing & good music! Hip-Hop - R&B - Afro - Edits",
+          "url": "https://dehelling.nl/agenda/roodkopje-06-02-2027/",
           "tags": []
         },
         {
@@ -1293,7 +1314,7 @@
         {
           "id": "helling-bloodred-hourglass-05-03-2027",
           "title": "Bloodred Hourglass",
-          "start": "2027-03-05T20:00:00+01:00",
+          "start": "2027-03-05T19:00:00+01:00",
           "end": "2027-03-05T23:00:00+01:00",
           "location": "De Helling, Helling 7, Utrecht",
           "description": "Drie ijskoude metalbands uit het Hoge Noorden",
@@ -1471,6 +1492,16 @@
           "tags": []
         },
         {
+          "id": "helling-psycho-frame-no-cure-gates-to-hell-boltcutter-29-05-2027",
+          "title": "Psycho-Frame + No Cure + Gates To Hell + Boltcutter",
+          "start": "2027-05-29T19:00:00+02:00",
+          "end": "2027-05-29T23:00:00+02:00",
+          "location": "De Helling, Helling 7, Utrecht",
+          "description": "Het beste van de Amerikaanse metal/hardcore-underground",
+          "url": "https://dehelling.nl/agenda/psycho-frame-no-cure-gates-to-hell-boltcutter-29-05-2027/",
+          "tags": []
+        },
+        {
           "id": "helling-quentyn-05-06-2027",
           "title": "Quentyn",
           "start": "2027-06-05T20:15:00+02:00",
@@ -1540,66 +1571,6 @@
       "scene": "utrecht",
       "feedUrl": "https://www.podiuminfo.nl/podium/3071/concerten/TivoliVredenburg/Utrecht/",
       "events": [
-        {
-          "id": "456935",
-          "title": "Filmconcert Hitchcock: The Lodger",
-          "start": "2026-12-13T13:30:00+01:00",
-          "end": "2026-12-13T15:30:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Een uniek filmconcert viert de honderdste verjaardag van Hitchcocks stomme film 'The Lodger' uit 1927. Organist Berry van Berkum en trompettist Ruben Drenth improviseren live een spannende soundtrack bij deze klassieke thriller. De musici halen alles uit de kast om de suspense op te voeren terwijl…",
-          "url": "https://www.podiuminfo.nl/concert/456935/Filmconcert-Hitchcock-The-Lodger/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "454795",
-          "title": "Tineke Postma Group - Theo Bleckmann",
-          "start": "2026-12-13T15:00:00+01:00",
-          "end": "2026-12-13T17:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "De Nederlandse saxofoniste en componiste Tineke Postma opent een nieuw hoofdstuk met haar negende album VOYA, waarbij ze voor het eerst de Grammy-genomineerde New Yorkse vocalist Theo Bleckmann uitnodigde. Postma's melodieuze en avontuurlijke stijl smelt samen met Bleckmanns expressieve stem tot…",
-          "url": "https://www.podiuminfo.nl/concert/454795/Tineke-Postma-Group-Theo-Bleckmann/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "453329",
-          "title": "Dominum",
-          "start": "2026-12-13T19:00:00+01:00",
-          "end": "2026-12-13T21:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "De Duitse powermetalband Dominum, geleid door frontman Dr. Dead, combineert (zombie)horror met bombastische en stadionwaardige songs. Hun debuutalbum 'Hey Living People' (2023) zorgde direct voor een doorbraak, en de band staat bekend om hun catchy riffs en indrukwekkende covers. Met het album 'The…",
-          "url": "https://www.podiuminfo.nl/concert/453329/Dominum/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "459609",
-          "title": "Hiqpy",
-          "start": "2026-12-13T20:00:00+01:00",
-          "end": "2026-12-13T22:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "De Nederlandse indieband Hiqpy, onder leiding van frontvrouw Abira Hamam, heeft al een indrukwekkende festivalhistorie opgebouwd met optredens op Rock Werchter en Best Kept Secret, nog voordat hun debuutalbum uitkwam. Op 10 april verschijnt eindelijk hun langverwachte debuutplaat 'Slow Death Of A…",
-          "url": "https://www.podiuminfo.nl/concert/459609/Hiqpy/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "452109",
-          "title": "Ladysmith Black Mambazo",
-          "start": "2026-12-13T20:30:00+01:00",
-          "end": "2026-12-13T22:30:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Al meer dan vijftig jaar raakt Ladysmith Black Mambazo het publiek wereldwijd met hun warme, gelaagde zang en ingetogen choreografie. Het Zuid-Afrikaanse ensemble groeide uit tot een muzikaal baken dat traditie en vernieuwing moeiteloos met elkaar verbindt. Met een indrukwekkende staat van dienst,…",
-          "url": "https://www.podiuminfo.nl/concert/452109/Ladysmith-Black-Mambazo/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "494179",
-          "title": "Rabo Open Stage: JEN",
-          "start": "2026-12-13T22:30:00+01:00",
-          "end": "2026-12-14T00:30:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "JEN, het poprockproject van Jente Neels, timmert snel aan de weg binnen de Belgische popscene. Met een energieke sound, stevige gitaren en pakkende melodieën heeft JEN sinds de debuutsingle in oktober 2024 diverse eigen shows gespeeld en stond de act als voorprogramma van artiesten als Pommelien…",
-          "url": "https://www.podiuminfo.nl/concert/494179/Rabo-Open-Stage-JEN/TivoliVredenburg/",
-          "tags": []
-        },
         {
           "id": "502018",
           "title": "Dinsdagochtend Concert: Daniel Juberias",
@@ -1770,7 +1741,8 @@
           "url": "https://www.podiuminfo.nl/concert/456895/Thomas-Oliemans/TivoliVredenburg/",
           "tags": []
         }
-      ]
+      ],
+      "broken": true
     },
     {
       "id": "gietijzer",
@@ -1825,7 +1797,7 @@
           "start": "2026-12-16T19:00:00+01:00",
           "end": "2026-12-16T22:00:00+01:00",
           "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
-          "description": "Ivory Tower: A game of Quarreling Archmages - Rook to Floating Castle 4 Wed 16/12 7-10pm at Subcultures @De Bierkantine English, Indie RPG You and your fellow archmages must deal with a non-comitee-approved warlock. And at the worst possible time: The world is ending, and you are SO so close to…",
+          "description": "Ivory Tower: A game of Quarreling Archmages - Rook to Floating Castle 4 Wed 16/12 7-10pm at Subcultures @De Bierkantine English, Ivory Tower Written by RiftKid Games Ivory Tower is a Sparked by the Resistance roleplaying game about unbelievably powerful people in an ending, amazing world. You and…",
           "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
           "tags": []
         },
@@ -2100,102 +2072,6 @@
       "feedUrl": "https://www.vechtclub.nl/beton-t/agenda",
       "events": [
         {
-          "id": "beton-cursus-pottenbakken-meerdere-dagen-en-tijden-29",
-          "title": "Cursus pottenbakken – meerdere dagen en tijden",
-          "start": "2026-12-14T00:00:00+01:00",
-          "end": "2026-12-14T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/cursus-pottenbakken-meerdere-dagen-en-tijden-29/",
-          "tags": [
-            "Workshop",
-            "Vechtclub XL"
-          ]
-        },
-        {
-          "id": "beton-schilderles-diverse-dagen-49",
-          "title": "Schilderles – diverse dagen",
-          "start": "2026-12-14T00:00:00+01:00",
-          "end": "2026-12-14T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/schilderles-diverse-dagen-49/",
-          "tags": [
-            "Kunst",
-            "Workshop",
-            "Vechtclub XL"
-          ]
-        },
-        {
-          "id": "beton-robotics-lessen-voor-kinderen-diverse-dagen-34",
-          "title": "Robotics lessen voor kinderen – diverse dagen",
-          "start": "2026-12-14T00:00:00+01:00",
-          "end": "2026-12-14T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/robotics-lessen-voor-kinderen-diverse-dagen-34/",
-          "tags": [
-            "Kinderen",
-            "Workshop",
-            "Vechtclub XL"
-          ]
-        },
-        {
-          "id": "beton-beton-gieten-diverse-dagen-51",
-          "title": "Beton gieten – diverse dagen",
-          "start": "2026-12-14T00:00:00+01:00",
-          "end": "2026-12-14T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/beton-gieten-diverse-dagen-51/",
-          "tags": [
-            "Kunst",
-            "Workshop",
-            "Vechtclub XL"
-          ]
-        },
-        {
-          "id": "beton-naailes-bij-neeltje-diverse-dagen-29",
-          "title": "Naailes bij Neeltje – diverse dagen",
-          "start": "2026-12-14T00:00:00+01:00",
-          "end": "2026-12-14T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/naailes-bij-neeltje-diverse-dagen-29/",
-          "tags": [
-            "Fashion",
-            "Workshop",
-            "Vechtclub Keiland"
-          ]
-        },
-        {
-          "id": "beton-maak-je-eigen-neonledlamp-in-een-dag-9",
-          "title": "Maak je eigen neonledlamp in één dag",
-          "start": "2026-12-14T00:00:00+01:00",
-          "end": "2026-12-14T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/maak-je-eigen-neonledlamp-in-een-dag-9/",
-          "tags": [
-            "Workshop",
-            "Vechtclub Keiland"
-          ]
-        },
-        {
-          "id": "beton-workshop-sieraden-of-porselein-diverse-dagen-3",
-          "title": "Workshop sieraden of porselein – diverse dagen",
-          "start": "2026-12-14T00:00:00+01:00",
-          "end": "2026-12-14T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/workshop-sieraden-of-porselein-diverse-dagen-3/",
-          "tags": [
-            "Kunst",
-            "Workshop",
-            "Vechtclub XL"
-          ]
-        },
-        {
           "id": "beton-kantine-x-moes-kerstkaarten-linosnijden-2",
           "title": "Kantine X Moes: Kerstkaarten Linosnijden",
           "start": "2026-12-15T00:00:00+01:00",
@@ -2205,6 +2081,45 @@
           "url": "https://www.vechtclub.nl/agenda/kantine-x-moes-kerstkaarten-linosnijden-2/",
           "tags": [
             "Workshop",
+            "Kantine"
+          ]
+        },
+        {
+          "id": "beton-de-nablijf-klup-2",
+          "title": "De Nablijf Klup",
+          "start": "2026-12-16T00:00:00+01:00",
+          "end": "2026-12-16T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/de-nablijf-klup-2/",
+          "tags": [
+            "Workshop",
+            "Kantine"
+          ]
+        },
+        {
+          "id": "beton-canal-do-samba-5",
+          "title": "Canal Do Samba",
+          "start": "2026-12-17T00:00:00+01:00",
+          "end": "2026-12-17T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/canal-do-samba-5/",
+          "tags": [
+            "Dans",
+            "Muziek",
+            "Kantine"
+          ]
+        },
+        {
+          "id": "beton-lan-tine-minecraft-marathon",
+          "title": "LAN-tine: Minecraft Road to Ender Dragon",
+          "start": "2026-12-18T00:00:00+01:00",
+          "end": "2026-12-18T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/lan-tine-minecraft-marathon/",
+          "tags": [
             "Kantine"
           ]
         }
@@ -2797,26 +2712,6 @@
       "scene": "orkest",
       "feedUrl": "https://www.moviesinconcert.nl/index.php?page=concertlist&sorter=datum",
       "events": [
-        {
-          "id": "74219",
-          "title": "Film concert Hitchcock ‘The Lodger’",
-          "start": "2026-12-13T20:00:00.000Z",
-          "end": "2026-12-13T23:00:00.000Z",
-          "location": "Utrecht, Netherlands",
-          "url": "https://www.moviesinconcert.nl/index.php?page=view&id=74219",
-          "description": "A special film concert on the occasion of the hundredth anniversary of Hitchcock's silent film The Lodger from 1927. Organist Berry van Berkum and trumpeter Ruben Drenth improvise a soundtrack to the thriller on the spot. Is the mysterious tenant the serial killer plaguing London in the fog",
-          "tags": []
-        },
-        {
-          "id": "76281",
-          "title": "On Tour door Drenthe 2026",
-          "start": "2026-12-13T20:00:00.000Z",
-          "end": "2026-12-13T23:00:00.000Z",
-          "location": "Zandberg, Netherlands",
-          "url": "https://www.moviesinconcert.nl/index.php?page=view&id=76281",
-          "description": "'On Tour through Drenthe 2026', a two-day concert tour - where the most beautiful music and cultural heritage traditionally meet each other every year. Come and enjoy this last and grand concert from this concert tour with us.<BR><BR>Traditionally a concert weekend in a Christmas a",
-          "tags": []
-        },
         {
           "id": "76117",
           "title": "Wibi Soerjadi: Jubileum Concert",
@@ -5430,6 +5325,17 @@
       "feedUrl": "https://www.buhurtinternational.com/tournaments",
       "events": [
         {
+          "id": "bi-king-kazimierz-cup-vi",
+          "title": "King Kazimierz Cup VI 2027",
+          "start": "2027-08-14T00:00:00+02:00",
+          "end": "2027-08-14T23:00:00+02:00",
+          "location": "Poland",
+          "country": "Poland",
+          "description": "Buhurt-toernooi in Poland.",
+          "url": "https://www.buhurtinternational.com/tournament/king-kazimierz-cup-vi",
+          "tags": []
+        },
+        {
           "id": "bi-lices-de-fer-2027",
           "title": "Lices de Fer 2027",
           "start": "2027-03-13T00:00:00+01:00",
@@ -5442,7 +5348,7 @@
         },
         {
           "id": "bi-isenburg-cup",
-          "title": "Isenburg Cup",
+          "title": "EMAILED FOR PHOTO 14/12 Isenburg Cup 2027",
           "start": "2027-09-04T00:00:00+02:00",
           "end": "2027-09-04T23:00:00+02:00",
           "location": "Germany",

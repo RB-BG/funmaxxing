@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:59:58.521Z",
+  "updatedAt": "2026-12-16T15:51:53.969Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -442,6 +442,46 @@
       "feedUrl": "https://ekko.nl/wp-json/wp/v2/event",
       "events": [
         {
+          "id": "32267",
+          "title": "Happy New Queer",
+          "start": "2026-12-31T23:59:00+01:00",
+          "end": "2027-01-01T05:00:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Let op: deze clubnacht begint om 00:30 (in de nacht van 31 december op 1 januari). De deuren openen ook om 00:30. Happy New Queer! We trappen het nieuwe jaar af met een gezonde dosis knaldrang: een nieuwjaarsnacht voor en door queers. Samen met de Utrechtse collectieven Queer in Wonderland en…",
+          "url": "https://ekko.nl/event/happy-new-queer-2027/",
+          "tags": []
+        },
+        {
+          "id": "32684",
+          "title": "Diep In De Kroeg",
+          "start": "2026-12-27T21:00:00+01:00",
+          "end": "2026-12-28T02:00:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Op derde kerstdag is het traditiegetrouw weer tijd voor Diep In De Kroeg. Met een gepaste hoeveelheid bloed, zweet en tranen presenteren DJ Cor 2 en zijn makkers een oer-Hollands extravaganza. Ter ere van het robijnen jubileum van Partycentrum de EKKO vieren we het deze keer op een bijzondere…",
+          "url": "https://ekko.nl/event/diep-in-de-kroeg-6/",
+          "tags": []
+        },
+        {
+          "id": "32992",
+          "title": "Clutch",
+          "start": "2027-02-13T23:30:00+01:00",
+          "end": "2027-02-14T04:00:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "CLUTCH keert terug naar EKKO! Deze derde editie staat in het teken van Galentine’s: Valentijnsdag, maar dan met je besties. Geen cupido en geen appjes naar je ex, wél een nacht dansen met je favo gals, speelse house met candy-sweet pop edits, friendship bracelets en chocola voor jezelf. Because…",
+          "url": "https://ekko.nl/event/clutch-13-feb-2027/",
+          "tags": []
+        },
+        {
+          "id": "32244",
+          "title": "Is This It? de Popquiz",
+          "start": "2027-01-31T15:30:00+01:00",
+          "end": "2027-01-31T18:00:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Er vindt ook een editie in de avond plaats, kijk hier voor meer informatie. Deze editie is uitverkocht! Er zijn nog wel tickets voor de avond editie . Terug in EKKO: ‘Is This It?’ de popquiz, gehost door DJ’s Mr &amp; Mevr Koot. Verwacht verrassende rondes in beeld én geluid. Altijd met een goede…",
+          "url": "https://ekko.nl/event/is-this-it-de-popquiz-5-middag/",
+          "tags": []
+        },
+        {
           "id": "32255",
           "title": "Musical Rave",
           "start": "2026-12-19T23:00:00+01:00",
@@ -572,16 +612,6 @@
           "tags": []
         },
         {
-          "id": "32684",
-          "title": "Diep In De Kroeg",
-          "start": "2026-12-27T21:00:00+01:00",
-          "end": "2026-12-28T02:00:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Tussen kerst en oud en nieuw verruilen we de laatste editie van Diep In De Groef met een gepaste hoeveelheid bloed, zweet en tranen voor Diep In De Kroeg. Ter ere van het robijnen jubileum van Partycentrum de EKKO vieren we het deze keer op een bijzondere manier, namelijk rondom het thema FEEST! En…",
-          "url": "https://ekko.nl/event/diep-in-de-kroeg-6/",
-          "tags": []
-        },
-        {
           "id": "32859",
           "title": "Diep In De Groef",
           "start": "2027-02-05T23:30:00+01:00",
@@ -599,16 +629,6 @@
           "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
           "description": "Diep In De Groef is het muzikale alternatief op vrijdag. Elke week anders en toch vertrouwd. Dans de hele nacht op een grenzeloze mix van de nieuwste vondsten en toekomstige headliners, clubhits en (onterecht) vergeten geluiden, samengesteld door onze lokale selectors. Een dj-team dat je ook vaak…",
           "url": "https://ekko.nl/event/diep-in-de-groef-245/",
-          "tags": []
-        },
-        {
-          "id": "32267",
-          "title": "Happy New Queer",
-          "start": "2026-12-31T23:59:00+01:00",
-          "end": "2027-01-01T05:00:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Let op: deze clubnacht begint om 00:30 (in de nacht van 31 december op 1 januari). De deuren openen ook om 00:30. Happy New Queer! We trappen het nieuwe jaar af met een gezonde dosis knaldrang: een nieuwjaarsnacht voor en door queers. Samen met de Utrechtse collectieven Queer in Wonderland en…",
-          "url": "https://ekko.nl/event/happy-new-queer-2027/",
           "tags": []
         },
         {
@@ -822,16 +842,6 @@
           "tags": []
         },
         {
-          "id": "32244",
-          "title": "Is This It? de Popquiz",
-          "start": "2027-01-31T15:30:00+01:00",
-          "end": "2027-01-31T18:00:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Er vindt ook een editie in de avond plaats, kijk hier voor meer informatie. Terug in EKKO: ‘Is This It?’ de popquiz, gehost door DJ’s Mr &amp; Mevr Koot. Verwacht verrassende rondes in beeld én geluid. Altijd met een goede dosis humor en op z’n tijd een live-element. Geschikt voor zowel nieuwe…",
-          "url": "https://ekko.nl/event/is-this-it-de-popquiz-5-middag/",
-          "tags": []
-        },
-        {
           "id": "32288",
           "title": "Tomode",
           "start": "2027-03-17T20:00:00+01:00",
@@ -1013,7 +1023,7 @@
         },
         {
           "id": "helling-modulation-roel-weerdenburg-alberta-balsam-ctrl-freq-20-12-2026",
-          "title": "Modulation: Roel Weerdenburg + Alberta Balsam, + Ctrl Freq",
+          "title": "Modulation: Roel Weerdenburg + Alberta Balsam + Ctrl Freq",
           "start": "2026-12-20T20:15:00+01:00",
           "end": "2026-12-20T23:00:00+01:00",
           "location": "De Helling, Helling 7, Utrecht",
@@ -1710,9 +1720,98 @@
           "description": "Bariton Thomas Oliemans verenigt de poëzie van de chanson met de swing van de Amerikaanse song in TivoliVredenburg. Gesteund door pianisten Cor Bakker en Bert van den Brink, bekend als kampioenen van het kleinkunstlied, belooft hij Hertz te transformeren in een 'zacht deinende meeneurie-arena'.…",
           "url": "https://www.podiuminfo.nl/concert/456895/Thomas-Oliemans/TivoliVredenburg/",
           "tags": []
+        },
+        {
+          "id": "465109",
+          "title": "Nationaal Jeugd Jazz Orkest – Opus Kaleidoskopus",
+          "start": "2026-12-18T20:00:00+01:00",
+          "end": "2026-12-18T22:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Het Nationaal Jeugd Jazz Orkest (NJJO) treedt op onder leiding van gitarist en componist Reinier Baas. Dit is de laatste keer dat Baas, winnaar van de Boy Edgar Prijs en meervoudig Edison-winnaar, artistiek leider is van het orkest. Zestien toptalenten hebben een tweejarig coachingstraject onder…",
+          "url": "https://www.podiuminfo.nl/concert/465109/Nationaal-Jeugd-Jazz-Orkest-Opus-Kaleidoskopus/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "505999",
+          "title": "ZENFEZT'26 | Dag 2",
+          "start": "2026-12-18T20:00:00+01:00",
+          "end": "2026-12-18T22:00:00.000Z",
+          "location": "Muziekhuis, Loevenhoutsedijk 301, Utrecht",
+          "description": "Tijdens de tweede dag van Zenfezt’26 staat de piano centraal. Sjoerd van Eijck speelt met cellist Jörg Brinkmann en drummer Jarle Vespestad muziek van zijn album ‘Pegasus’, waarin jazz, kamermuziek en hedendaagse improvisatie samenkomen. Het duo biggerPicture, bestaande uit pianist Laurie Rich en…",
+          "url": "https://www.podiuminfo.nl/concert/505999/ZENFEZT26-Dag-2/Muziekhuis/",
+          "tags": []
+        },
+        {
+          "id": "467626",
+          "title": "Zoë Livay",
+          "start": "2026-12-18T20:15:00+01:00",
+          "end": "2026-12-18T22:15:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "De jonge Rotterdamse popzangeres Zoë Livay is een ware muziekliefhebber. Haar eerste singles leidden direct tot bekendheid, met erkenning van zowel 3FM als Radio 538 als 'Talent van 2024'. Haar grote doorbraak kwam in 2025 met 'Ik Zing', een platina-duet met Snelle, dat inmiddels meer dan 33…",
+          "url": "https://www.podiuminfo.nl/concert/467626/Zoe-Livay/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "476754",
+          "title": "Hidden Xmas Deluxe 2026",
+          "start": "2026-12-18T20:30:00+01:00",
+          "end": "2026-12-18T22:30:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Hidden Xmas Deluxe is een (h)eerlijke traditie die inmiddels voor het negende jaar plaatsvindt. Het concept: een Nederlandse top-americanaband bestaande uit BJ Baartmans (snaren/zang), Gerald van Beuningen (bas) en Sjoerd van Bommel (drums/zang) brengt met een gastzangeres een fijn winters…",
+          "url": "https://www.podiuminfo.nl/concert/476754/Hidden-Xmas-Deluxe-2026/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "499313",
+          "title": "Park 6",
+          "start": "2026-12-18T22:00:00+01:00",
+          "end": "2026-12-19T00:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Park 6 is een gratis hangout in Utrecht, ideaal om in de weekendsfeer te komen. Bezoekers kunnen er genieten van goede muziek, vrienden uitdagen aan de tafeltennistafel of andere spellen spelen. Het is een laagdrempelige plek om na een show te blijven hangen, je op te warmen voor een clubnight, of…",
+          "url": "https://www.podiuminfo.nl/concert/499313/Park-6/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "501833",
+          "title": "Hitjesgolf",
+          "start": "2026-12-18T23:30:00+01:00",
+          "end": "2026-12-19T01:30:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Hitjesgolf is een dansavond met populaire hits uit 2026, vaste favorieten van het concept en bekende meezingers. De editie op 18 december staat in het teken van het einde van het jaar en vindt plaats in Pandora. De avond is bedoeld als dansfeest en als afsluiting van een kerstborrel. De…",
+          "url": "https://www.podiuminfo.nl/concert/501833/Hitjesgolf/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "498362",
+          "title": "Hush: Traumer, Joss Dean, Dolore",
+          "start": "2026-12-18T23:55:00+01:00",
+          "end": "2026-12-19T01:55:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Hush is de clubavond waar housemuziek centraal staat, gericht op liefhebbers en nieuwe generaties die de house vibes willen ontdekken. Deze editie brengt Traumer vanuit Frankrijk naar Utrecht, bekend om zijn unreleased tracks en geheime edits. De line-up wordt verder aangevuld met Joss Dean, die…",
+          "url": "https://www.podiuminfo.nl/concert/498362/Hush-Traumer-Joss-Dean-Dolore/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "505285",
+          "title": "Rabo Open Winter Stage",
+          "start": "2026-12-19T14:00:00+01:00",
+          "end": "2026-12-19T16:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Rabo Open Winter Stage presenteert een dagprogramma met acht liveacts op Rabo Open Stage. Louise Wage maakt elektronische muziek, terwijl ANISA eigen Engelstalige songs brengt. Sweet April speelt covers en eigen werk; Guilty Pleasures brengt bekende meezingers als koor. Duo LUMA combineert zang en…",
+          "url": "https://www.podiuminfo.nl/concert/505285/Rabo-Open-Winter-Stage/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "506613",
+          "title": "Afrolounge",
+          "start": "2026-12-19T19:15:00+01:00",
+          "end": "2026-12-19T21:15:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Afrolounge is een avond rond Afrobeats, Amapiano en Afro House. De bijeenkomst brengt muziek, dans en cocktails samen en richt zich op ontmoeting en verbinding binnen Afro Utrecht.",
+          "url": "https://www.podiuminfo.nl/concert/506613/Afrolounge/TivoliVredenburg/",
+          "tags": []
         }
-      ],
-      "broken": true
+      ]
     },
     {
       "id": "gietijzer",
@@ -1721,8 +1820,7 @@
       "icon": "🏭",
       "scene": "utrecht",
       "feedUrl": "https://www.podiuminfo.nl/podium/6061/concerten/m-1/Gietijzer/Utrecht/",
-      "events": [],
-      "broken": true
+      "events": []
     },
     {
       "id": "rpg-night-utrecht",
@@ -2533,6 +2631,19 @@
           "url": "https://clubbasis.nl/event/basis-amara-jeno-prada2000-storm/",
           "tags": [
             "Bounce"
+          ]
+        },
+        {
+          "id": "basis-utrecht-10001561-1805497200-1805522400",
+          "title": "BASIS x BCCO/ 5killz/ JKS/ KUSS",
+          "start": "2027-03-19T23:00:00+01:00",
+          "end": "2027-03-20T06:00:00+01:00",
+          "location": "BASIS, Oudegracht aan de Werf 97, Utrecht, 3511 AL, Netherlands",
+          "description": "//www.youtube.com/@basisclubutrecht",
+          "url": "https://clubbasis.nl/event/basis-x-bcco-5killz-jks-kuss-2/",
+          "tags": [
+            "Groovy techno",
+            "Hardgroove"
           ]
         },
         {
@@ -4293,6 +4404,16 @@
           "location": "Slot Loevestein, Poederooijen",
           "description": "",
           "url": "https://www.slotloevestein.nl/agenda/rondleiding/",
+          "tags": []
+        },
+        {
+          "id": "loevestein-boekenweekactie-2027-03",
+          "title": "Boekenweekactie",
+          "start": "2027-03-21T10:00:00+01:00",
+          "end": "2027-03-21T18:00:00+01:00",
+          "location": "Slot Loevestein, Poederooijen",
+          "description": "",
+          "url": "https://www.slotloevestein.nl/agenda/boekenweekactie/",
           "tags": []
         },
         {

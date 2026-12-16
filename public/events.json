@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:05:37.292Z",
+  "updatedAt": "2026-12-16T00:59:58.521Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -15,7 +15,7 @@
           "start": "2026-12-18T20:00:00+01:00",
           "end": "2026-12-18T23:00:00+01:00",
           "location": "dB's, Vlampijpstraat 63, Utrecht",
-          "description": "Als je straks onder de kerstboom zit, ben je blij dat je hier nog wat energie hebt kunnen tanken. YES! Drie bands met hun roots in postpunk en hardcore en ijzersterke liverreputaties.\nMARCH is de band rondom frontvrouw FLEUR. Punk infused rock & hardcore van een band die onophoudelijk tourt en alle…",
+          "description": "//www.youtube.com/watch?v=6AvY1qHHiO8&list=RD6AvY1qHHiO8&start_radio=1",
           "url": "https://dbstudio.nl/event/march-mikki-wood-third-ego/",
           "tags": [
             "Concert",
@@ -29,7 +29,7 @@
           "start": "2026-12-19T20:00:00+01:00",
           "end": "2026-12-19T23:00:00+01:00",
           "location": "dB's, Vlampijpstraat 63, Utrecht",
-          "description": "//www.youtube.com/watch?v=pJpzWgDOzNw&list=RDpJpzWgDOzNw&start_radio=1",
+          "description": "//www.youtube.com/watch?v=VhUgpByLTU0",
           "url": "https://dbstudio.nl/event/desinteresse-album-release-tour/",
           "tags": [
             "80's",
@@ -298,6 +298,20 @@
           ]
         },
         {
+          "id": "19110",
+          "title": "Greek & Turkish Panigiri feat. Arda & the Giannena + Yvonne Melissa & Giannis Vakaloudis",
+          "start": "2027-02-12T20:00:00+01:00",
+          "end": "2027-02-12T23:30:00+01:00",
+          "location": "dB's, Vlampijpstraat 63, Utrecht",
+          "description": "//www.youtube.com/watch?v=LK3kTxLuIdQ",
+          "url": "https://dbstudio.nl/event/greek-turkish-panigiri-feat-arda-the-giannena-yvonne-melissa-giannis-vakaloudis/",
+          "tags": [
+            "Balkan",
+            "Concert",
+            "Greek & Turkish Panigiri"
+          ]
+        },
+        {
           "id": "18882",
           "title": "CERVUS Release Party + Killer Wives + Desert Colossus",
           "start": "2027-02-13T19:00:00+01:00",
@@ -415,20 +429,6 @@
             "Jazz",
             "Post Punk",
             "Ritualistic Dance Music"
-          ]
-        },
-        {
-          "id": "18200",
-          "title": "THE JACKETS (CH) + WEIRD OMEN (FR)",
-          "start": "2027-03-09T20:00:00+01:00",
-          "end": "2027-03-09T23:00:00+01:00",
-          "location": "dB's, Vlampijpstraat 63, Utrecht",
-          "description": "//www.youtube.com/watch?v=YSdaTebb0BQ&list=RDYSdaTebb0BQ&start_radio=1",
-          "url": "https://dbstudio.nl/event/the-jackets-ch-weird-omen-fr/",
-          "tags": [
-            "Concert",
-            "Garage",
-            "Rock 'n Roll"
           ]
         }
       ]
@@ -1012,13 +1012,13 @@
           "tags": []
         },
         {
-          "id": "helling-modulation-20-12-2026",
-          "title": "Modulation",
+          "id": "helling-modulation-roel-weerdenburg-alberta-balsam-ctrl-freq-20-12-2026",
+          "title": "Modulation: Roel Weerdenburg + Alberta Balsam, + Ctrl Freq",
           "start": "2026-12-20T20:15:00+01:00",
           "end": "2026-12-20T23:00:00+01:00",
           "location": "De Helling, Helling 7, Utrecht",
           "description": "Live modulaire synthesizers in intieme setting. ",
-          "url": "https://dehelling.nl/agenda/modulation-20-12-2026/",
+          "url": "https://dehelling.nl/agenda/modulation-roel-weerdenburg-alberta-balsam-ctrl-freq-20-12-2026/",
           "tags": []
         },
         {
@@ -1572,36 +1572,6 @@
       "feedUrl": "https://www.podiuminfo.nl/podium/3071/concerten/TivoliVredenburg/Utrecht/",
       "events": [
         {
-          "id": "502018",
-          "title": "Dinsdagochtend Concert: Daniel Juberias",
-          "start": "2026-12-15T11:00:00+01:00",
-          "end": "2026-12-15T13:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Gratis intiem pianoconcert van Daniel Juberias op de K.F. Heinstage van TivoliVredenburg.",
-          "url": "https://www.podiuminfo.nl/concert/502018/Dinsdagochtend-Concert-Daniel-Juberias/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "505470",
-          "title": "Grote Prijs van Leidsche Rijn",
-          "start": "2026-12-15T20:00:00+01:00",
-          "end": "2026-12-15T22:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "De Grote Prijs van Leidsche Rijn is een bandwedstrijd voor jonge bands, rappers en andere muzikale talenten. In de finale nemen achttien acts van 12 tot en met 19 jaar het tegen elkaar op, na drie voorrondes. Het evenement is een initiatief van KLUB19, het jongerenprogramma van Cultuur19.…",
-          "url": "https://www.podiuminfo.nl/concert/505470/Grote-Prijs-van-Leidsche-Rijn/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "503304",
-          "title": "Salsa on Tuesday",
-          "start": "2026-12-15T20:15:00+01:00",
-          "end": "2026-12-15T22:15:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Tijdens Salsa on Tuesday draaien dj’s salsamuziek, van klassiekers tot nieuwe favorieten. De avond is bedoeld voor zowel beginners als gevorderde dansers en biedt ruimte om te dansen, nieuwe mensen te ontmoeten en de salsacommunity te leren kennen. Het programma begint met een workshop voor…",
-          "url": "https://www.podiuminfo.nl/concert/503304/Salsa-on-Tuesday/TivoliVredenburg/",
-          "tags": []
-        },
-        {
           "id": "505517",
           "title": "Rabo Open Stage: The Intimate Sessions",
           "start": "2026-12-16T20:00:00+01:00",
@@ -1751,7 +1721,8 @@
       "icon": "🏭",
       "scene": "utrecht",
       "feedUrl": "https://www.podiuminfo.nl/podium/6061/concerten/m-1/Gietijzer/Utrecht/",
-      "events": []
+      "events": [],
+      "broken": true
     },
     {
       "id": "rpg-night-utrecht",
@@ -1768,16 +1739,6 @@
           "end": "2026-12-16T22:00:00+01:00",
           "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
           "description": "Jingle Bell Shock - A Brindlewood Bay Holiday Mystery! (Beginner friendly one-shot) Wed 16/12 7-10pm at Subcultures @Silver Heron Studios English, Brindlewood Bay Written by Jason Cordova What is Brindlewood Bay? Brindlewood Bay is a roleplaying game about a group of elderly women—members of the…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
-        {
-          "id": "615187",
-          "title": "The Sunken Lair, A 4th Level D&D 5th (2014) edition one shot",
-          "start": "2026-12-16T19:00:00+01:00",
-          "end": "2026-12-16T22:00:00+01:00",
-          "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
-          "description": "The Sunken Lair, A 4th Level D&amp;D 5th (2014) edition one shot Wed 16/12 7-10pm at Subcultures @De Bierkantine English, Dungeons &amp; Dragons 5th Edition Note: This will be the first time this player has ever DM'ed. So expect this one shot to be average at best. Captain Shipbeard unfortunately…",
           "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
           "tags": []
         },
@@ -1872,18 +1833,6 @@
       "feedUrl": "https://www.lab-monkey.nl/wp-json/tribe/events/v1/events",
       "events": [
         {
-          "id": "lab-monkey-24037",
-          "title": "Commander Tuesday",
-          "start": "2026-12-15T18:00:00+01:00",
-          "end": "2026-12-15T23:00:00+01:00",
-          "location": "t Lab, Utrecht",
-          "description": "De gebruikelijke Commander Tuesday bij &#8217;t Lab. &nbsp; Maximaal 44 spelers per event, dus weer er snel bij! Een paar kleine mededelingen: • Kom niet voor eventjes en kom op tijd. Zo ontneem je de beperkte plek van de spelers die wel een hele avond kunnen. • Hoard niet alle ticket maar geef…",
-          "url": "https://www.lab-monkey.nl/event_new/commander-tuesday-256/",
-          "tags": [
-            "Commander"
-          ]
-        },
-        {
           "id": "lab-monkey-24035",
           "title": "Weekly Draft",
           "start": "2026-12-17T19:00:00+01:00",
@@ -1893,6 +1842,18 @@
           "url": "https://www.lab-monkey.nl/event_new/weekly-draft-139/",
           "tags": [
             "Draft"
+          ]
+        },
+        {
+          "id": "lab-monkey-11402",
+          "title": "Ladies Knight",
+          "start": "2026-12-22T19:00:00+01:00",
+          "end": "2026-12-22T23:00:00+01:00",
+          "location": "t Lab, Utrecht",
+          "description": "Zin om Magic te spelen met andere vrouwen+? Voelt het weleens intimiderend of wat ongemakkelijk om de enige niet-man aan tafel te zijn? Kom dan naar Ladies Knight! We spelen allerlei formaten, zoals limited (Draft/Sealed), Commander en Jumpstart. Geen idee hoe het moet? Maakt niks uit, we leren het…",
+          "url": "https://www.lab-monkey.nl/event_new/ladiesknight-2023/",
+          "tags": [
+            "Ladies'(K)night"
           ]
         }
       ]
@@ -2072,32 +2033,6 @@
       "feedUrl": "https://www.vechtclub.nl/beton-t/agenda",
       "events": [
         {
-          "id": "beton-kantine-x-moes-kerstkaarten-linosnijden-2",
-          "title": "Kantine X Moes: Kerstkaarten Linosnijden",
-          "start": "2026-12-15T00:00:00+01:00",
-          "end": "2026-12-15T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/kantine-x-moes-kerstkaarten-linosnijden-2/",
-          "tags": [
-            "Workshop",
-            "Kantine"
-          ]
-        },
-        {
-          "id": "beton-de-nablijf-klup-2",
-          "title": "De Nablijf Klup",
-          "start": "2026-12-16T00:00:00+01:00",
-          "end": "2026-12-16T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/de-nablijf-klup-2/",
-          "tags": [
-            "Workshop",
-            "Kantine"
-          ]
-        },
-        {
           "id": "beton-canal-do-samba-5",
           "title": "Canal Do Samba",
           "start": "2026-12-17T00:00:00+01:00",
@@ -2121,6 +2056,102 @@
           "url": "https://www.vechtclub.nl/agenda/lan-tine-minecraft-marathon/",
           "tags": [
             "Kantine"
+          ]
+        },
+        {
+          "id": "beton-de-ku-rk",
+          "title": "De KU/RK",
+          "start": "2026-12-20T00:00:00+01:00",
+          "end": "2026-12-20T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/de-ku-rk/",
+          "tags": [
+            "Kunst",
+            "Poezië",
+            "Kantine"
+          ]
+        },
+        {
+          "id": "beton-cursus-pottenbakken-meerdere-dagen-en-tijden-30",
+          "title": "Cursus pottenbakken – meerdere dagen en tijden",
+          "start": "2026-12-21T00:00:00+01:00",
+          "end": "2026-12-21T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/cursus-pottenbakken-meerdere-dagen-en-tijden-30/",
+          "tags": [
+            "Workshop",
+            "Vechtclub XL"
+          ]
+        },
+        {
+          "id": "beton-schilderles-diverse-dagen-50",
+          "title": "Schilderles – diverse dagen",
+          "start": "2026-12-21T00:00:00+01:00",
+          "end": "2026-12-21T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/schilderles-diverse-dagen-50/",
+          "tags": [
+            "Kunst",
+            "Workshop",
+            "Vechtclub XL"
+          ]
+        },
+        {
+          "id": "beton-robotics-lessen-voor-kinderen-diverse-dagen-35",
+          "title": "Robotics lessen voor kinderen – diverse dagen",
+          "start": "2026-12-21T00:00:00+01:00",
+          "end": "2026-12-21T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/robotics-lessen-voor-kinderen-diverse-dagen-35/",
+          "tags": [
+            "Kinderen",
+            "Workshop",
+            "Vechtclub XL"
+          ]
+        },
+        {
+          "id": "beton-beton-gieten-diverse-dagen-52",
+          "title": "Beton gieten – diverse dagen",
+          "start": "2026-12-21T00:00:00+01:00",
+          "end": "2026-12-21T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/beton-gieten-diverse-dagen-52/",
+          "tags": [
+            "Kunst",
+            "Workshop",
+            "Vechtclub XL"
+          ]
+        },
+        {
+          "id": "beton-naailes-bij-neeltje-diverse-dagen-30",
+          "title": "Naailes bij Neeltje – diverse dagen",
+          "start": "2026-12-21T00:00:00+01:00",
+          "end": "2026-12-21T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/naailes-bij-neeltje-diverse-dagen-30/",
+          "tags": [
+            "Fashion",
+            "Workshop",
+            "Vechtclub Keiland"
+          ]
+        },
+        {
+          "id": "beton-maak-je-eigen-neonledlamp-in-een-dag-10",
+          "title": "Maak je eigen neonledlamp in één dag",
+          "start": "2026-12-21T00:00:00+01:00",
+          "end": "2026-12-21T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/maak-je-eigen-neonledlamp-in-een-dag-10/",
+          "tags": [
+            "Workshop",
+            "Vechtclub Keiland"
           ]
         }
       ]
@@ -2502,6 +2533,21 @@
           "url": "https://clubbasis.nl/event/basis-amara-jeno-prada2000-storm/",
           "tags": [
             "Bounce"
+          ]
+        },
+        {
+          "id": "basis-utrecht-10001560-1805583600-1805608800",
+          "title": "BASIS/ AnG b2b binparish/ Dissolver [live]/ DJ Fuckoff",
+          "start": "2027-03-20T23:00:00+01:00",
+          "end": "2027-03-21T06:00:00+01:00",
+          "location": "BASIS, Oudegracht aan de Werf 97, Utrecht, 3511 AL, Netherlands",
+          "description": "//www.youtube.com/@basisclubutrecht",
+          "url": "https://clubbasis.nl/event/basis-ang-b2b-binparish-dissolver-live-dj-fuckoff/",
+          "tags": [
+            "Experimental",
+            "House",
+            "Leftfield techno",
+            "UK Garage"
           ]
         },
         {
@@ -4000,16 +4046,6 @@
           "tags": []
         },
         {
-          "id": "muiderslot-kerstvakantie-in-het-kasteelatelier-2026",
-          "title": "Kerstvakantie in het Kasteelatelier",
-          "start": "2026-12-19T10:00:00+01:00",
-          "end": "2027-01-03T18:00:00+01:00",
-          "location": "Muiderslot, Muiden",
-          "description": "",
-          "url": "https://muiderslot.nl/activiteit/kerstvakantie-in-het-kasteelatelier/",
-          "tags": []
-        },
-        {
           "id": "muiderslot-winterse-rondleiding-2026",
           "title": "Winterse rondleiding",
           "start": "2026-12-19T10:00:00+01:00",
@@ -4017,6 +4053,16 @@
           "location": "Muiderslot, Muiden",
           "description": "",
           "url": "https://muiderslot.nl/activiteit/winterse-rondleiding/",
+          "tags": []
+        },
+        {
+          "id": "muiderslot-kerstvakantie-in-het-kasteelatelier-2026",
+          "title": "Kerstvakantie in het Kasteelatelier",
+          "start": "2026-12-19T10:00:00+01:00",
+          "end": "2027-01-03T18:00:00+01:00",
+          "location": "Muiderslot, Muiden",
+          "description": "",
+          "url": "https://muiderslot.nl/activiteit/kerstvakantie-in-het-kasteelatelier/",
           "tags": []
         },
         {
@@ -4160,6 +4206,16 @@
           "tags": []
         },
         {
+          "id": "muiderslot-kasteelmarkt-muiderslot-2-2027",
+          "title": "Kasteelmarkt Muiderslot",
+          "start": "2027-03-13T10:00:00+01:00",
+          "end": "2027-03-14T18:00:00+01:00",
+          "location": "Muiderslot, Muiden",
+          "description": "",
+          "url": "https://muiderslot.nl/activiteit/kasteelmarkt-muiderslot-2/",
+          "tags": []
+        },
+        {
           "id": "muiderslot-prikkelarme-openstelling-27-maart-2027",
           "title": "Prikkelarme openstelling 27 maart",
           "start": "2027-03-27T10:00:00+01:00",
@@ -4237,6 +4293,16 @@
           "location": "Slot Loevestein, Poederooijen",
           "description": "",
           "url": "https://www.slotloevestein.nl/agenda/rondleiding/",
+          "tags": []
+        },
+        {
+          "id": "loevestein-verdedigingserfgoed-2027-04",
+          "title": "Weekend van het verdedigingserfgoed",
+          "start": "2027-04-17T10:00:00+02:00",
+          "end": "2027-04-18T18:00:00+02:00",
+          "location": "Slot Loevestein, Poederooijen",
+          "description": "",
+          "url": "https://www.slotloevestein.nl/agenda/verdedigingserfgoed/",
           "tags": []
         }
       ]

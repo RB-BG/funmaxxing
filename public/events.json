@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:51:53.969Z",
+  "updatedAt": "2026-12-17T11:30:38.066Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -153,6 +153,18 @@
           ]
         },
         {
+          "id": "19142",
+          "title": "CLASH VOORRONDE #1",
+          "start": "2027-01-14T19:30:00+01:00",
+          "end": "2027-01-14T23:30:00+01:00",
+          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
+          "description": "",
+          "url": "https://dbstudio.nl/event/clash-voorronde-1/",
+          "tags": [
+            "CLASH OF THE TITANS"
+          ]
+        },
+        {
           "id": "18267",
           "title": "MOLOKAI - DEBUT EP RELEASE SHOW",
           "start": "2027-01-15T19:30:00+01:00",
@@ -179,11 +191,11 @@
         },
         {
           "id": "18843",
-          "title": "The Wrong Reasons album release",
+          "title": "The Wrong Reasons album release + PJM BOND",
           "start": "2027-01-17T16:00:00+01:00",
           "end": "2027-01-17T19:00:00+01:00",
-          "location": "dB's, Vlampijpstraat 63, Utrecht",
-          "description": "//www.youtube.com/watch?v=IIzd1kqgRzY",
+          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
+          "description": "//www.youtube.com/watch?v=rKPcMec45gs",
           "url": "https://dbstudio.nl/event/the-wrong-reasons-album-release/",
           "tags": [
             "Alternative",
@@ -206,6 +218,18 @@
             "Dream Pop",
             "Indierock",
             "Pop"
+          ]
+        },
+        {
+          "id": "19144",
+          "title": "CLASH VOORRONDE #2",
+          "start": "2027-01-21T19:30:00+01:00",
+          "end": "2027-01-21T23:30:00+01:00",
+          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
+          "description": "",
+          "url": "https://dbstudio.nl/event/clash-voorronde-2/",
+          "tags": [
+            "CLASH OF THE TITANS"
           ]
         },
         {
@@ -271,6 +295,18 @@
           ]
         },
         {
+          "id": "19146",
+          "title": "CLASH VOORRONDE #3",
+          "start": "2027-02-04T19:30:00+01:00",
+          "end": "2027-02-04T23:30:00+01:00",
+          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
+          "description": "",
+          "url": "https://dbstudio.nl/event/clash-voorronde-3/",
+          "tags": [
+            "CLASH OF THE TITANS"
+          ]
+        },
+        {
           "id": "18821",
           "title": "VAN TASTIK",
           "start": "2027-02-05T20:00:00+01:00",
@@ -295,6 +331,18 @@
           "tags": [
             "Alternative",
             "Concert"
+          ]
+        },
+        {
+          "id": "19148",
+          "title": "CLASH VOORRONDE #4",
+          "start": "2027-02-11T19:30:00+01:00",
+          "end": "2027-02-11T23:30:00+01:00",
+          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
+          "description": "",
+          "url": "https://dbstudio.nl/event/clash-voorronde-4/",
+          "tags": [
+            "CLASH OF THE TITANS"
           ]
         },
         {
@@ -340,6 +388,18 @@
           ]
         },
         {
+          "id": "19150",
+          "title": "CLASH VOORRONDE #5",
+          "start": "2027-02-18T19:30:00+01:00",
+          "end": "2027-02-18T23:30:00+01:00",
+          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
+          "description": "",
+          "url": "https://dbstudio.nl/event/clash-voorronde-5/",
+          "tags": [
+            "CLASH OF THE TITANS"
+          ]
+        },
+        {
           "id": "17916",
           "title": "THE LEGENDARY PINK DOTS",
           "start": "2027-02-19T20:00:00+01:00",
@@ -352,84 +412,6 @@
             "Psychedelic",
             "spacerock"
           ]
-        },
-        {
-          "id": "18463",
-          "title": "THE LOVE BUZZ (IR)",
-          "start": "2027-02-24T20:00:00+01:00",
-          "end": "2027-02-24T23:00:00+01:00",
-          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
-          "description": "//www.youtube.com/watch?v=gX-Tk6be05Q",
-          "url": "https://dbstudio.nl/event/dbs-tivolivredenburg-present-the-love-buzz-ir/",
-          "tags": [
-            "Indie Rock",
-            "Pop Punk"
-          ]
-        },
-        {
-          "id": "18290",
-          "title": "LIONSTORM",
-          "start": "2027-02-26T20:00:00+01:00",
-          "end": "2027-02-26T23:00:00+01:00",
-          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
-          "description": "//vimeo.com/1222630789?share=copy&fl=sv&fe=ci",
-          "url": "https://dbstudio.nl/event/18290/",
-          "tags": [
-            "Industrial",
-            "Queer",
-            "Queercore"
-          ]
-        },
-        {
-          "id": "18390",
-          "title": "SPAIN plays The Blue Moods of Spain + This Leo Sunrise",
-          "start": "2027-02-27T20:00:00+01:00",
-          "end": "2027-02-27T23:00:00+01:00",
-          "location": "dB's, Vlampijpstraat 63, Utrecht",
-          "description": "//youtu.be/aNtsj_26UOw?si=sDXmUnXVm4bV7YCV",
-          "url": "https://dbstudio.nl/event/spain-plays-the-blue-moods-of-spain-this-leo-sunrise/",
-          "tags": [
-            "Alternative",
-            "Concert",
-            "Folk",
-            "Slowcore"
-          ]
-        },
-        {
-          "id": "18395",
-          "title": "Brighter Death Now | Trepaneringsritualen | Arcana",
-          "start": "2027-02-28T19:30:00+01:00",
-          "end": "2027-02-28T22:30:00+01:00",
-          "location": "dB's, Vlampijpstraat 63, Utrecht",
-          "description": "//www.youtube.com/watch?v=_TpblhSD4z0",
-          "url": "https://dbstudio.nl/event/brighter-death-now-trepaneringsritualen-arcana/",
-          "tags": [
-            "Angry",
-            "Black Metal",
-            "Cold Wave",
-            "Concert",
-            "Industrial",
-            "Metal"
-          ]
-        },
-        {
-          "id": "18027",
-          "title": "ORCHESTRE TOUT PUISSANT MARCEL DUCHAMP (CH) + Joeri Chipsvingers (B)",
-          "start": "2027-03-06T20:00:00+01:00",
-          "end": "2027-03-06T23:00:00+01:00",
-          "location": "dB's, Vlampijpstraat 63, Utrecht",
-          "description": "//www.youtube.com/watch?v=KclLH2TT-ZQ&t=8s",
-          "url": "https://dbstudio.nl/event/orchestre-tout-puissant-marcel-duchamp/",
-          "tags": [
-            "Afrika",
-            "Afrobeats",
-            "Alternative",
-            "Balkan",
-            "Concert",
-            "Jazz",
-            "Post Punk",
-            "Ritualistic Dance Music"
-          ]
         }
       ]
     },
@@ -441,6 +423,26 @@
       "scene": "utrecht",
       "feedUrl": "https://ekko.nl/wp-json/wp/v2/event",
       "events": [
+        {
+          "id": "33016",
+          "title": "Jong Belegen",
+          "start": "2027-02-06T19:30:00+01:00",
+          "end": "2027-02-06T22:30:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Een concertavond voor en door jongeren, bedacht door de Utrechtse band De Kudde. Samen met STAD stelt de jonge band een avond samen waarop jong muzikaal talent de ruimte krijgt om zich op het podium te laten zien. De Kudde nodigt Baked Air en LOTT uit voor een avond vol nieuwe muziek, frisse…",
+          "url": "https://ekko.nl/event/jong-belegen/",
+          "tags": []
+        },
+        {
+          "id": "32970",
+          "title": "GET TO IT Soundsystem + Friends",
+          "start": "2027-01-23T23:30:00+01:00",
+          "end": "2027-01-24T04:00:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "De gezichten achter het Utrechtse collectief GET TO IT strijken neer in EKKO. Achter het collectief schuilt een jonge lichting makers die met hun events ruimte creëren voor verrassende sounds, aanstekelijke ritmes en nieuwe muzikale ontmoetingen. Tijdens deze all night takeover nemen ze EKKO over,…",
+          "url": "https://ekko.nl/event/get-to-it-soundsystem-friends/",
+          "tags": []
+        },
         {
           "id": "32267",
           "title": "Happy New Queer",
@@ -549,16 +551,6 @@
           "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
           "description": "SONS brengt compromisloze garagerock. De Belgen staan bekend om hun expressieve geluid, messcherpe riffs en explosieve liveshows. Met hun album ‘Hallo’, dat in september 2025 uitkwam, begon SONS aan een volgend hoofdstuk. De prettige chaos van hun eerdere werk maakte deels plaats voor meer…",
           "url": "https://ekko.nl/event/sons/",
-          "tags": []
-        },
-        {
-          "id": "30316",
-          "title": "Library Card",
-          "start": "2026-12-16T20:00:00+01:00",
-          "end": "2026-12-16T23:30:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Wegens grote vraag naar tickets is deze show verplaatst van ACU naar EKKO. Library Card maakt compromisloze gitaarmuziek waarin hoekige postpunk, explosieve garage en meeslepende post-rock voortdurend in elkaar overvloeien. Gedragen door de scherpe spoken word van Lot van Teylingen en instrumentals…",
-          "url": "https://ekko.nl/event/library-card/",
           "tags": []
         },
         {
@@ -1023,7 +1015,7 @@
         },
         {
           "id": "helling-modulation-roel-weerdenburg-alberta-balsam-ctrl-freq-20-12-2026",
-          "title": "Modulation: Roel Weerdenburg + Alberta Balsam + Ctrl Freq",
+          "title": "Modulation: Roel Weerdenburg + Alberta Balsam, + Ctrl Freq",
           "start": "2026-12-20T20:15:00+01:00",
           "end": "2026-12-20T23:00:00+01:00",
           "location": "De Helling, Helling 7, Utrecht",
@@ -1582,56 +1574,6 @@
       "feedUrl": "https://www.podiuminfo.nl/podium/3071/concerten/TivoliVredenburg/Utrecht/",
       "events": [
         {
-          "id": "505517",
-          "title": "Rabo Open Stage: The Intimate Sessions",
-          "start": "2026-12-16T20:00:00+01:00",
-          "end": "2026-12-16T22:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "The Intimate Sessions is een tweemaandelijkse singer-songwriteravond op het kleine podium bij Café Het Gegeven Paard. Deze editie brengt het popkoor van Het Popstation een speciale kerstsetlist, onder leiding van Marcel Petit. Daarnaast treedt YENNA op met poëtische, eigenzinnige liedjes over rauwe…",
-          "url": "https://www.podiuminfo.nl/concert/505517/Rabo-Open-Stage-The-Intimate-Sessions/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "451715",
-          "title": "Árstíðir",
-          "start": "2026-12-16T20:15:00+01:00",
-          "end": "2026-12-16T22:15:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "De IJslandse band Árstíðir neemt een unieke plaats in binnen de muziekwereld: niet de instrumenten, maar de vocale harmonieën vormen de basis van hun geluid. De naam van de band betekent ‘seizoenen’ in het IJslands, tijd is dan ook een centraal thema in hun werk. Inmiddels draait Árstíðir al…",
-          "url": "https://www.podiuminfo.nl/concert/451715/Arstidir/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "492426",
-          "title": "Jan Van Duikeren & Marcel Veenendaal",
-          "start": "2026-12-16T20:15:00+01:00",
-          "end": "2026-12-16T22:15:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Marcel Veenendaal en Jan van Duikeren brengen twee muzikale werelden samen. Hun gedeelde passie voor jazz vormt de basis voor een samenwerking waarin zij elkaar muzikaal inspireren en versterken. Marcel Veenendaal is vooral bekend als frontman van de rockband DIRECT. Met zijn expressieve stem en…",
-          "url": "https://www.podiuminfo.nl/concert/492426/Jan-Van-Duikeren-Marcel-Veenendaal/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "459801",
-          "title": "Jaimi Faulkner",
-          "start": "2026-12-16T20:30:00+01:00",
-          "end": "2026-12-16T22:30:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Jaimi Faulkner is een Australische singer-songwriter, bekend om zijn krachtige stem en zijn liefde voor blues, folk en soul. Na zijn verhuizing naar Berlijn in 2010 heeft hij een sterke reputatie opgebouwd in Europa. Zijn nummers zijn doordacht, zijn slide-gitaarspel virtuoos, en zijn…",
-          "url": "https://www.podiuminfo.nl/concert/459801/Jaimi-Faulkner/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "471116",
-          "title": "Dylan LeBlanc",
-          "start": "2026-12-16T20:30:00+01:00",
-          "end": "2026-12-16T22:30:00.000Z",
-          "location": "Stadsklooster Utrecht, Kanaalstraat 198, Utrecht",
-          "description": "De Amerikaanse singer-songwriter Dylan LeBlanc maakt dromerige folkrock en americana. Zijn werk heeft dankzij een ietwat etherische zangstem en uitstekende songschrijfkwaliteiten een volstrekt eigen sound. Hij viert dit jaar de tiende verjaardag van zijn derde album Cautionary Tale, waarvan een…",
-          "url": "https://www.podiuminfo.nl/concert/471116/Dylan-LeBlanc/Stadsklooster-Utrecht/",
-          "tags": []
-        },
-        {
           "id": "454066",
           "title": "The Selecter",
           "start": "2026-12-17T20:00:00+01:00",
@@ -1810,6 +1752,56 @@
           "description": "Afrolounge is een avond rond Afrobeats, Amapiano en Afro House. De bijeenkomst brengt muziek, dans en cocktails samen en richt zich op ontmoeting en verbinding binnen Afro Utrecht.",
           "url": "https://www.podiuminfo.nl/concert/506613/Afrolounge/TivoliVredenburg/",
           "tags": []
+        },
+        {
+          "id": "474766",
+          "title": "La Pegatina",
+          "start": "2026-12-19T20:00:00+01:00",
+          "end": "2026-12-19T22:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "De Spaanse mestizoband La Pegatina staat bekend om het creëren van een feestelijke sfeer. Met hun energieke mix van ska, punk, polka, cumbia en rumba, gecombineerd met hun aanstekelijke speelplezier, is de band al twintig jaar een veelgevraagde act op zomerfestivals zoals Lowlands, Pinkpop en De…",
+          "url": "https://www.podiuminfo.nl/concert/474766/La-Pegatina/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "486952",
+          "title": "Kardeş Türküler - Ter nagedachtenis aan Ahmet Kaya",
+          "start": "2026-12-19T20:00:00+01:00",
+          "end": "2026-12-19T22:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Kardeş Türküler organiseert een avond ter ere van de legendarische Turkse zanger Ahmet Kaya. Dit evenement viert de blijvende impact van zijn muziek, waarvan de stem en de liederen generaties blijven inspireren. Kardeş Türküler brengt Kaya's onvergetelijke repertoire met krachtige optredens en…",
+          "url": "https://www.podiuminfo.nl/concert/486952/Karde-Turkuler-Ter-nagedachtenis-aan-Ahmet-Kaya/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "499514",
+          "title": "Marmoucha Orchestra’s Ode to the Icons",
+          "start": "2026-12-19T20:15:00+01:00",
+          "end": "2026-12-19T22:15:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Het Marmoucha Orchestra brengt met 'Ode to the Icons' een eerbetoon aan de klassiekers uit de gouden jaren van de Marokkaanse muziek. Liederen van grote stemmen zoals Abdelwahab Doukkali en Naima Samih worden op het concertpodium gebracht met een hoogwaardige live-uitvoering. Het orkest bestaat uit…",
+          "url": "https://www.podiuminfo.nl/concert/499514/Marmoucha-Orchestra-s-Ode-to-the-Icons/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "503238",
+          "title": "WinterPANN",
+          "start": "2026-12-19T23:00:00+01:00",
+          "end": "2026-12-20T01:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "WinterPANN is de jaarlijkse wintereditie van PANN, een lhbtqia+-evenement met activiteiten en muziek in meerdere areas. In Pandora klinkt pop en dance en is er een silent disco. Op Park 6 zijn cocktails en eten beschikbaar. Het programma spreidt zich uit over Pandora, Park 6 en de Pandora Foyer,…",
+          "url": "https://www.podiuminfo.nl/concert/503238/WinterPANN/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "494784",
+          "title": "Pop-O-Matic Kerstspecial",
+          "start": "2026-12-19T23:55:00+01:00",
+          "end": "2026-12-20T01:55:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Tijdens Pop-O-Matic slingeren DJ St. Paul en VJ Switchdoctor stijlen, tijden en subculturen in de smeltpan en toveren ze Pandora om tot de meest veelzijdige dansvloer van UUU. Muzikaal is het altijd scherp en bovenop de trend. Charli XCX, KNEECAP, Tame Impala en Donna Summer zijn erbij, als…",
+          "url": "https://www.podiuminfo.nl/concert/494784/Pop-O-Matic-Kerstspecial/TivoliVredenburg/",
+          "tags": []
         }
       ]
     },
@@ -1831,62 +1823,12 @@
       "feedUrl": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
       "events": [
         {
-          "id": "614485",
-          "title": "Jingle Bell Shock - A Brindlewood Bay Holiday Mystery! (Beginner friendly one-shot)",
-          "start": "2026-12-16T19:00:00+01:00",
-          "end": "2026-12-16T22:00:00+01:00",
-          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
-          "description": "Jingle Bell Shock - A Brindlewood Bay Holiday Mystery! (Beginner friendly one-shot) Wed 16/12 7-10pm at Subcultures @Silver Heron Studios English, Brindlewood Bay Written by Jason Cordova What is Brindlewood Bay? Brindlewood Bay is a roleplaying game about a group of elderly women—members of the…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
-        {
-          "id": "615960",
-          "title": "Hallmark Christmas Movie TTRPG (beginner friendly!)",
-          "start": "2026-12-16T19:00:00+01:00",
-          "end": "2026-12-16T22:00:00+01:00",
-          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
-          "description": "Hallmark Christmas Movie TTRPG (beginner friendly!) Wed 16/12 7-10pm at Subcultures @Silver Heron Studios English, Indie RPG Written by Nick Tourville Ever wanted to star in your own cheesy holiday romcom? It’s the holiday season once again in your quaint small town. There are carols to be sung,…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
-        {
-          "id": "616220",
-          "title": "Ivory Tower: A game of Quarreling Archmages - Rook to Floating Castle 4",
-          "start": "2026-12-16T19:00:00+01:00",
-          "end": "2026-12-16T22:00:00+01:00",
+          "id": "616530",
+          "title": "D&D 5.5e Phandelver: Thralls of Eternality",
+          "start": "2026-12-23T19:00:00+01:00",
+          "end": "2026-12-23T22:00:00+01:00",
           "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
-          "description": "Ivory Tower: A game of Quarreling Archmages - Rook to Floating Castle 4 Wed 16/12 7-10pm at Subcultures @De Bierkantine English, Ivory Tower Written by RiftKid Games Ivory Tower is a Sparked by the Resistance roleplaying game about unbelievably powerful people in an ending, amazing world. You and…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
-        {
-          "id": "614488",
-          "title": "🐺PFS2 Quest (Series 2) #23: Lacking Respect🌨",
-          "start": "2026-12-16T19:00:00+01:00",
-          "end": "2026-12-16T22:00:00+01:00",
-          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
-          "description": "🐺PFS2 Quest (Series 2) #23: Lacking Respect🌨 Wed 16/12 7-10pm at Subcultures @Silver Heron Studios English, Pathfinder Roleplaying Game (2nd Edition), Pathfinder Society (2nd edition), Repeatable Character levels 1-4 Written by Jay Scott Not everyone in Irrisen has been happy with the rule of…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
-        {
-          "id": "614484",
-          "title": "Scum & Villainy - Sci-Fi Space Opera",
-          "start": "2026-12-16T19:00:00+01:00",
-          "end": "2026-12-16T22:00:00+01:00",
-          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
-          "description": "Scum &amp; Villainy - Sci-Fi Space Opera Wed 16/12 7-10pm at Subcultures @Silver Heron Studios English, Scum and Villainy Written by Stras Acimovic, John LeBoeuf-Little Unwise deals. Blaster fights. High adventure among the stars. Welcome to the world of Scum and Villainy. Scum and Villainy is a…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
-        {
-          "id": "614440",
-          "title": "Campagne: Golven in Oevervoorde",
-          "start": "2026-12-16T19:00:00+01:00",
-          "end": "2026-12-16T22:00:00+01:00",
-          "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
-          "description": "Campagne: Golven in Oevervoorde Wed 16/12 7-10pm at Subcultures @De Bierkantine Dutch; Flemish, Indie RPG Written by Reinier van Eck We spelen in de wereld van Ysailon en met rollenspelsysteem Tactique. Wereld en systeem zijn in de jaren '90 ontworpen door een groep gedreven spelers en door de tijd…",
+          "description": "D&amp;D 5.5e Phandelver: Thralls of Eternality Wed 23/12 7-10pm at Subcultures @De Bierkantine English, Dungeons &amp; Dragons 5th Edition, D&amp;D Adventurers League, Forgotten Realms Campaign Character levels 1-16 Written by Wizards of the Coast A quintessential dungeoneering adventure for…",
           "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
           "tags": []
         },
@@ -1911,12 +1853,22 @@
           "tags": []
         },
         {
+          "id": "616546",
+          "title": "The Sunken Lair, a 4th Level One Shot for Dungeons & Dragons 5th Edition (2014)",
+          "start": "2026-12-30T19:00:00+01:00",
+          "end": "2026-12-30T22:00:00+01:00",
+          "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
+          "description": "The Sunken Lair, a 4th Level One Shot for Dungeons &amp; Dragons 5th Edition (2014) Wed 30/12 7-10pm at Subcultures @De Bierkantine English, Dungeons &amp; Dragons 5th Edition Note: This is the first time this guy is GMing. Expect this one shot to be average at best. Though atleast give this guy…",
+          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
+          "tags": []
+        },
+        {
           "id": "614458",
-          "title": "🎆PFS2 Quest #5: The Dragon Who Stole Evoking Day🐲",
+          "title": "🎆PF2 oneshot: The Dragon Who Stole Evoking Day🐲",
           "start": "2026-12-30T19:00:00+01:00",
           "end": "2026-12-30T22:00:00+01:00",
           "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
-          "description": "🎆PFS2 Quest #5: The Dragon Who Stole Evoking Day🐲 Wed 30/12 7-10pm at Subcultures @Silver Heron Studios English, Pathfinder Roleplaying Game (2nd Edition), Pathfinder Society (2nd edition) Character levels 3-6 Written by Luis Loza The sage Amenopheus has a long history with the Pathfinder Society…",
+          "description": "🎆PF2 oneshot: The Dragon Who Stole Evoking Day🐲 Wed 30/12 7-10pm at Subcultures @Silver Heron Studios English, Pathfinder Roleplaying Game (2nd Edition), Pathfinder Society (2nd edition) Character levels 3-6 Written by Luis Loza The sage Amenopheus has a long history with the Pathfinder Society…",
           "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
           "tags": []
         }
@@ -2131,20 +2083,6 @@
       "feedUrl": "https://www.vechtclub.nl/beton-t/agenda",
       "events": [
         {
-          "id": "beton-canal-do-samba-5",
-          "title": "Canal Do Samba",
-          "start": "2026-12-17T00:00:00+01:00",
-          "end": "2026-12-17T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/canal-do-samba-5/",
-          "tags": [
-            "Dans",
-            "Muziek",
-            "Kantine"
-          ]
-        },
-        {
           "id": "beton-lan-tine-minecraft-marathon",
           "title": "LAN-tine: Minecraft Road to Ender Dragon",
           "start": "2026-12-18T00:00:00+01:00",
@@ -2250,6 +2188,20 @@
           "tags": [
             "Workshop",
             "Vechtclub Keiland"
+          ]
+        },
+        {
+          "id": "beton-kerst-film-marathon-love-actually",
+          "title": "Kerst Film Marathon | Love Actually",
+          "start": "2026-12-21T00:00:00+01:00",
+          "end": "2026-12-21T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/kerst-film-marathon-love-actually/",
+          "tags": [
+            "Film",
+            "Gratis",
+            "Kantine"
           ]
         }
       ]
@@ -2869,26 +2821,6 @@
       "scene": "orkest",
       "feedUrl": "https://www.moviesinconcert.nl/index.php?page=concertlist&sorter=datum",
       "events": [
-        {
-          "id": "76117",
-          "title": "Wibi Soerjadi: Jubileum Concert",
-          "start": "2026-12-16T20:00:00.000Z",
-          "end": "2026-12-16T23:00:00.000Z",
-          "location": "Maastricht, Netherlands",
-          "url": "https://www.moviesinconcert.nl/index.php?page=view&id=76117",
-          "description": "Wibi Soerjadi has been in the business as a concert pianist for 45 years. That deserves an anniversary concert. Soerjardi's program will consist of two parts; together they sketch a musical portrait of one of the most beloved and lauded Dutch pianists of the past decades. In the first part,",
-          "tags": []
-        },
-        {
-          "id": "77089",
-          "title": "Film concert Farinelli: Il Castrato",
-          "start": "2026-12-16T20:00:00.000Z",
-          "end": "2026-12-16T23:00:00.000Z",
-          "location": "Den Haag (The Hague), Netherlands",
-          "url": "https://www.moviesinconcert.nl/index.php?page=view&id=77089",
-          "description": "Casa da M&uacute;sica Porto Baroque Orchestra<BR>Thomas Geerts, conductor<BR>Vivica Genaux, mezzosopraan<BR><BR>Farinelli was one of the most famous Italian castrato singers of the eighteenth century. His unprecedented vocal qualities are amply featured in the biopic of the same name, a wonderful co",
-          "tags": []
-        },
         {
           "id": "74220",
           "title": "Film concert Farinelli: Il Castrato",
@@ -4398,7 +4330,7 @@
         },
         {
           "id": "loevestein-rondleiding-2026-12",
-          "title": "Rondleiding tijdens museumbezoek Wat is er nu leuker dan samen met een gids het kasteel en al haar verhalen te ontdekken? Lees verder Voor kinderen Rondleiding Struintochten &#8211; Meerdere data in 2026",
+          "title": "Rondleiding tijdens museumbezoek Wat is er nu leuker dan samen met een gids het kasteel en al haar verhalen te ontdekken? Lees verder Rondleiding Voor kinderen Struintochten &#8211; Meerdere data in 2026",
           "start": "2026-12-26T10:00:00+01:00",
           "end": "2026-12-26T18:00:00+01:00",
           "location": "Slot Loevestein, Poederooijen",

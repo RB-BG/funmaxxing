@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T11:00:36.965Z",
+  "updatedAt": "2026-12-19T10:31:57.902Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -9,20 +9,6 @@
       "scene": "utrecht",
       "feedUrl": "https://dbstudio.nl/events/?ical=1",
       "events": [
-        {
-          "id": "18124",
-          "title": "MARCH + MIKKI WOOD + THIRD EGO",
-          "start": "2026-12-18T20:00:00+01:00",
-          "end": "2026-12-18T23:00:00+01:00",
-          "location": "dB's, Vlampijpstraat 63, Utrecht",
-          "description": "//www.youtube.com/watch?v=6AvY1qHHiO8&list=RD6AvY1qHHiO8&start_radio=1",
-          "url": "https://dbstudio.nl/event/march-mikki-wood-third-ego/",
-          "tags": [
-            "Concert",
-            "Garage",
-            "Punk"
-          ]
-        },
         {
           "id": "18258",
           "title": "DESINTERESSE album release tour + Fellatio + Modern Figure",
@@ -413,6 +399,20 @@
           "tags": [
             "CLASH OF THE TITANS"
           ]
+        },
+        {
+          "id": "17916",
+          "title": "THE LEGENDARY PINK DOTS + Enzo Davide",
+          "start": "2027-02-19T20:00:00+01:00",
+          "end": "2027-02-19T23:00:00+01:00",
+          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
+          "description": "//www.youtube.com/watch?v=2DT1YaYne2k",
+          "url": "https://dbstudio.nl/event/the-legendary-pink-dots/",
+          "tags": [
+            "Concert",
+            "Psychedelic",
+            "spacerock"
+          ]
         }
       ]
     },
@@ -642,16 +642,6 @@
           "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
           "description": "Diep In De Groef is het muzikale alternatief op vrijdag. Elke week anders en toch vertrouwd. Dans de hele nacht op een grenzeloze mix van de nieuwste vondsten en toekomstige headliners, clubhits en (onterecht) vergeten geluiden, samengesteld door onze lokale selectors. Een dj-team dat je ook vaak…",
           "url": "https://ekko.nl/event/diep-in-de-groef-241/",
-          "tags": []
-        },
-        {
-          "id": "32223",
-          "title": "Diep In De Groef",
-          "start": "2026-12-18T23:30:00+01:00",
-          "end": "2026-12-19T03:30:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Diep In De Groef is het muzikale alternatief op vrijdag. Elke week anders en toch vertrouwd. Dans de hele nacht op een grenzeloze mix van de nieuwste vondsten en toekomstige headliners, clubhits en (onterecht) vergeten geluiden, samengesteld door onze lokale selectors. Een dj-team dat je ook vaak…",
-          "url": "https://ekko.nl/event/diep-in-de-groef-239/",
           "tags": []
         },
         {
@@ -895,16 +885,6 @@
           "tags": []
         },
         {
-          "id": "26637",
-          "title": "Class of 2026",
-          "start": "2026-12-18T20:00:00+01:00",
-          "end": "2026-12-18T22:30:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Aan het begin van het jaar drie Nederlandse talenten onder onze hoede nemen en hen een heel jaar volgen? Class of 2026 doet het. We hebben in één keer twee shows geboekt met drie opkomende Nederlandse acts, eentje in januari en eentje in december, zodat we aan het eind van het jaar kunnen laten…",
-          "url": "https://ekko.nl/event/class-of-2026-2/",
-          "tags": []
-        },
-        {
           "id": "31493",
           "title": "Echoes from the Dungeon fest III",
           "start": "2027-03-12T19:00:00+01:00",
@@ -954,16 +934,6 @@
       "scene": "utrecht",
       "feedUrl": "https://dehelling.nl/agenda",
       "events": [
-        {
-          "id": "helling-no-barrier-x-mas-special-18-12-2026",
-          "title": "NO BARRIER X-MAS SPECIAL",
-          "start": "2026-12-18T21:00:00+01:00",
-          "end": "2026-12-19T02:00:00+01:00",
-          "location": "De Helling, Helling 7, Utrecht",
-          "description": "Punk, Emo, Rock & Metalcore Christmas Party",
-          "url": "https://dehelling.nl/agenda/no-barrier-x-mas-special-18-12-2026/",
-          "tags": []
-        },
         {
           "id": "helling-isabel-usher-19-12-2026",
           "title": "Isabèl Usher",
@@ -1455,6 +1425,16 @@
           "tags": []
         },
         {
+          "id": "helling-bony-macaroni-final-show-supports-snow-coats-all-dogs-go-to-heaven-30-04-2027",
+          "title": "Bony Macaroni (Final Show) + supports Snow Coats + All Dogs Go To Heaven",
+          "start": "2027-04-30T19:30:00+02:00",
+          "end": "2027-04-30T23:00:00+02:00",
+          "location": "De Helling, Helling 7, Utrecht",
+          "description": "Emo-punkers knallen nog één keer het dak eraf.",
+          "url": "https://dehelling.nl/agenda/bony-macaroni-final-show-supports-snow-coats-all-dogs-go-to-heaven-30-04-2027/",
+          "tags": []
+        },
+        {
           "id": "helling-breakdown-of-sanity-02-05-2027",
           "title": "Breakdown Of Sanity",
           "start": "2027-05-02T19:30:00+02:00",
@@ -1574,116 +1554,6 @@
       "scene": "utrecht",
       "feedUrl": "https://www.podiuminfo.nl/podium/3071/concerten/TivoliVredenburg/Utrecht/",
       "events": [
-        {
-          "id": "506631",
-          "title": "Lunchconcert Jazz",
-          "start": "2026-12-18T12:30:00+01:00",
-          "end": "2026-12-18T14:30:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "HKU Voices presenteert een close harmony-programma met 25 studenten Jazz & Pop Zang van het HKU Utrechts Conservatorium. De studenten treden op in twee groepen onder leiding van jazzvocalisten Henk Kraaijeveld en Marit van der Lei. Het programma bestaat uit meerstemmige zang, eigen composities,…",
-          "url": "https://www.podiuminfo.nl/concert/506631/Lunchconcert-Jazz/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "505284",
-          "title": "Rabo Open Winter Stage",
-          "start": "2026-12-18T14:00:00+01:00",
-          "end": "2026-12-18T16:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Deze editie van Rabo Open Winter Stage brengt uiteenlopende acts samen op het Rabo Open Stage. BloomfieldLoes combineert piano, songwriting en covers; Eliza Romeo verweeft pop, ritme en persoonlijke verhalen. Ook staan het Rotterdamse songwritersduo Joan, Jasmijn Torrico, La Iris en Dear Valencia…",
-          "url": "https://www.podiuminfo.nl/concert/505284/Rabo-Open-Winter-Stage/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "453694",
-          "title": "Kraak & Smaak",
-          "start": "2026-12-18T20:00:00+01:00",
-          "end": "2026-12-18T22:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Het Nederlandse dj-/producerstrio Kraak & Smaak, bekend om hun warme mix van elektronica, house, funk, disco en downbeat, komt naar TivoliVredenburg. Na hun shows ter ere van hun 20-jarig bestaan en de compilatie 'Twenty', brachten de heren in 2025 hun zevende album 'Velvet Seas' uit. Verwacht een…",
-          "url": "https://www.podiuminfo.nl/concert/453694/Kraak-Smaak/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "456895",
-          "title": "Thomas Oliemans",
-          "start": "2026-12-18T20:00:00+01:00",
-          "end": "2026-12-18T22:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Bariton Thomas Oliemans verenigt de poëzie van de chanson met de swing van de Amerikaanse song in TivoliVredenburg. Gesteund door pianisten Cor Bakker en Bert van den Brink, bekend als kampioenen van het kleinkunstlied, belooft hij Hertz te transformeren in een 'zacht deinende meeneurie-arena'.…",
-          "url": "https://www.podiuminfo.nl/concert/456895/Thomas-Oliemans/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "465109",
-          "title": "Nationaal Jeugd Jazz Orkest – Opus Kaleidoskopus",
-          "start": "2026-12-18T20:00:00+01:00",
-          "end": "2026-12-18T22:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Het Nationaal Jeugd Jazz Orkest (NJJO) treedt op onder leiding van gitarist en componist Reinier Baas. Dit is de laatste keer dat Baas, winnaar van de Boy Edgar Prijs en meervoudig Edison-winnaar, artistiek leider is van het orkest. Zestien toptalenten hebben een tweejarig coachingstraject onder…",
-          "url": "https://www.podiuminfo.nl/concert/465109/Nationaal-Jeugd-Jazz-Orkest-Opus-Kaleidoskopus/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "505999",
-          "title": "ZENFEZT'26 | Dag 2",
-          "start": "2026-12-18T20:00:00+01:00",
-          "end": "2026-12-18T22:00:00.000Z",
-          "location": "Muziekhuis, Loevenhoutsedijk 301, Utrecht",
-          "description": "Tijdens de tweede dag van Zenfezt’26 staat de piano centraal. Sjoerd van Eijck speelt met cellist Jörg Brinkmann en drummer Jarle Vespestad muziek van zijn album ‘Pegasus’, waarin jazz, kamermuziek en hedendaagse improvisatie samenkomen. Het duo biggerPicture, bestaande uit pianist Laurie Rich en…",
-          "url": "https://www.podiuminfo.nl/concert/505999/ZENFEZT26-Dag-2/Muziekhuis/",
-          "tags": []
-        },
-        {
-          "id": "467626",
-          "title": "Zoë Livay",
-          "start": "2026-12-18T20:15:00+01:00",
-          "end": "2026-12-18T22:15:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "De jonge Rotterdamse popzangeres Zoë Livay is een ware muziekliefhebber. Haar eerste singles leidden direct tot bekendheid, met erkenning van zowel 3FM als Radio 538 als 'Talent van 2024'. Haar grote doorbraak kwam in 2025 met 'Ik Zing', een platina-duet met Snelle, dat inmiddels meer dan 33…",
-          "url": "https://www.podiuminfo.nl/concert/467626/Zoe-Livay/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "476754",
-          "title": "Hidden Xmas Deluxe 2026",
-          "start": "2026-12-18T20:30:00+01:00",
-          "end": "2026-12-18T22:30:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Hidden Xmas Deluxe is een (h)eerlijke traditie die inmiddels voor het negende jaar plaatsvindt. Het concept: een Nederlandse top-americanaband bestaande uit BJ Baartmans (snaren/zang), Gerald van Beuningen (bas) en Sjoerd van Bommel (drums/zang) brengt met een gastzangeres een fijn winters…",
-          "url": "https://www.podiuminfo.nl/concert/476754/Hidden-Xmas-Deluxe-2026/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "499313",
-          "title": "Park 6",
-          "start": "2026-12-18T22:00:00+01:00",
-          "end": "2026-12-19T00:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Park 6 is een gratis hangout in Utrecht, ideaal om in de weekendsfeer te komen. Bezoekers kunnen er genieten van goede muziek, vrienden uitdagen aan de tafeltennistafel of andere spellen spelen. Het is een laagdrempelige plek om na een show te blijven hangen, je op te warmen voor een clubnight, of…",
-          "url": "https://www.podiuminfo.nl/concert/499313/Park-6/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "501833",
-          "title": "Hitjesgolf",
-          "start": "2026-12-18T23:30:00+01:00",
-          "end": "2026-12-19T01:30:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Hitjesgolf is een dansavond met populaire hits uit 2026, vaste favorieten van het concept en bekende meezingers. De editie op 18 december staat in het teken van het einde van het jaar en vindt plaats in Pandora. De avond is bedoeld als dansfeest en als afsluiting van een kerstborrel. De…",
-          "url": "https://www.podiuminfo.nl/concert/501833/Hitjesgolf/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "498362",
-          "title": "Hush: Traumer, Joss Dean, Dolore",
-          "start": "2026-12-18T23:55:00+01:00",
-          "end": "2026-12-19T01:55:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Hush is de clubavond waar housemuziek centraal staat, gericht op liefhebbers en nieuwe generaties die de house vibes willen ontdekken. Deze editie brengt Traumer vanuit Frankrijk naar Utrecht, bekend om zijn unreleased tracks en geheime edits. De line-up wordt verder aangevuld met Joss Dean, die…",
-          "url": "https://www.podiuminfo.nl/concert/498362/Hush-Traumer-Joss-Dean-Dolore/TivoliVredenburg/",
-          "tags": []
-        },
         {
           "id": "505285",
           "title": "Rabo Open Winter Stage",
@@ -1813,6 +1683,86 @@
           "description": "De Niemanders is een bijzonder muziekproject dat zich richt op het geven van een stem aan mensen in moeilijke posities, zoals gedetineerden en asielzoekers. Hun nieuwste show, 'Café Habibi', is een meeslepende en opzwepende mix van zangers, muziekstijlen en diverse talen. Eerder trad de 12-koppige…",
           "url": "https://www.podiuminfo.nl/concert/461117/De-Niemanders-Cafe-Habibi/TivoliVredenburg/",
           "tags": []
+        },
+        {
+          "id": "505282",
+          "title": "Rabo Open Winter Stage",
+          "start": "2026-12-22T14:00:00+01:00",
+          "end": "2026-12-22T16:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Op deze dag van Rabo Open Winter Stage staan verschillende artiesten en bands op het programma. Kayleigh Cynthia brengt country, Maa Natura combineert alternative R&B en neo-soul en Paulowna maakt verhalende popsongs. Ook spelen singer-songwriter Tori Connell en DJ Jan de Kruif. Later volgen Duygu…",
+          "url": "https://www.podiuminfo.nl/concert/505282/Rabo-Open-Winter-Stage/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "505283",
+          "title": "Rabo Open Winter Stage",
+          "start": "2026-12-23T14:00:00+01:00",
+          "end": "2026-12-23T16:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Rabo Open Winter Stage brengt deze dag een gevarieerde reeks liveoptredens. Loose Strings maakt met gitaar, saxofoon, beatbox en zang complete tracks via een live loopstation. Verder staan onder meer singer-songwriter Carlyn Elza, John Carrie en The Niels Bonten Trio op het programma. Chloé Lunar…",
+          "url": "https://www.podiuminfo.nl/concert/505283/Rabo-Open-Winter-Stage/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "449578",
+          "title": "Clean Pete's Kerstshow",
+          "start": "2026-12-23T20:00:00+01:00",
+          "end": "2026-12-23T22:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Clean Pete’s Kerstshow komt in 2026 terug! Zussen Loes en Renée Wijnhoven, a.k.a. Clean Pete, zullen hun diepe liefde voor kerst en kerstmuziek vieren in een uitbundig kerstspektakel vol gastartiesten uit alle muzikale genres.",
+          "url": "https://www.podiuminfo.nl/concert/449578/Clean-Petes-Kerstshow/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "449763",
+          "title": "Dennis van Aarssen Kerstshow",
+          "start": "2026-12-23T20:30:00+01:00",
+          "end": "2026-12-23T22:30:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Kerstshow van de Nederlandse Frank Sinatra met de DvA Bigband - Dennis van Aarssen en zijn bigband laten de feestdagen op 23 december 2026 op onvergetelijke wijze beginnen. Bereid je voor op een avond vol kerstmuziek die je gelijk in de kerstsfeer brengt. Samen met de DvA Bigband speelt hij de…",
+          "url": "https://www.podiuminfo.nl/concert/449763/Dennis-van-Aarssen-Kerstshow/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "489761",
+          "title": "Discozwemmen",
+          "start": "2026-12-24T23:00:00+01:00",
+          "end": "2026-12-25T01:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Discozwemmen is het maandelijkse studentenfeest in Utrecht, waar bezoekers worden uitgenodigd om zich onder te dompelen in een avond vol diverse muziekstijlen. Dit evenement transformeert TivoliVredenburg's Ronda zaal in een dynamische dansvloer waar pop, dance en hiphop naadloos in elkaar…",
+          "url": "https://www.podiuminfo.nl/concert/489761/Discozwemmen/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "495833",
+          "title": "Y2Kerst",
+          "start": "2026-12-26T22:00:00+01:00",
+          "end": "2026-12-27T00:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Y2Kerst in TivoliVredenburg belooft een spectaculair kerstfeest te worden, doordrenkt met de nostalgie van de jaren '90 en '00. Na het kerstdiner opent de Ronda haar deuren voor een avond vol glitters, klassieke hits en een glimmend y2k-sausje. De DJ’s van 90’S NOW en Zer00’s Heroes zijn aanwezig…",
+          "url": "https://www.podiuminfo.nl/concert/495833/Y2Kerst/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "494913",
+          "title": "VroegZat – Derde Kerstdag",
+          "start": "2026-12-27T19:00:00+01:00",
+          "end": "2026-12-27T21:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "VroegZat presenteert een dansavond die het nachtleven verplaatst naar de vroege avonduren, speciaal georganiseerd op Derde Kerstdag. Dit concept biedt bezoekers de mogelijkheid om volop te feesten en toch op een reguliere tijd thuis te zijn, waardoor men de volgende dag uitgerust is. Het muzikale…",
+          "url": "https://www.podiuminfo.nl/concert/494913/VroegZat-Derde-Kerstdag/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "498065",
+          "title": "40UP Big Bang",
+          "start": "2026-12-28T21:00:00+01:00",
+          "end": "2026-12-28T23:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Maak je klaar voor de ultieme jaarafsluiter! Op maandag 28 december keert 40UP terug in TivoliVredenburg voor een speciale XXL Big Bang editie in drie verschillende zalen. De avond belooft een groots feest te worden om het oude jaar in stijl af te sluiten. In de Ronda dans je op de beste hits van…",
+          "url": "https://www.podiuminfo.nl/concert/498065/40UP-Big-Bang/TivoliVredenburg/",
+          "tags": []
         }
       ]
     },
@@ -1925,8 +1875,7 @@
             "Ladies'(K)night"
           ]
         }
-      ],
-      "broken": true
+      ]
     },
     {
       "id": "casual-carnage",
@@ -1996,8 +1945,7 @@
             "Warhammer"
           ]
         }
-      ],
-      "broken": true
+      ]
     },
     {
       "id": "ducosim",
@@ -2085,7 +2033,8 @@
       "icon": "🌸",
       "scene": "games",
       "feedUrl": "https://abunaicon.nl/",
-      "events": []
+      "events": [],
+      "broken": true
     },
     {
       "id": "animecon",
@@ -2213,6 +2162,20 @@
             "Gratis",
             "Kantine"
           ]
+        },
+        {
+          "id": "beton-workshop-sieraden-of-porselein-diverse-dagen-4",
+          "title": "Workshop sieraden of porselein – diverse dagen",
+          "start": "2026-12-21T00:00:00+01:00",
+          "end": "2026-12-21T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/workshop-sieraden-of-porselein-diverse-dagen-4/",
+          "tags": [
+            "Kunst",
+            "Workshop",
+            "Vechtclub XL"
+          ]
         }
       ]
     },
@@ -2324,22 +2287,6 @@
       "scene": "utrecht",
       "feedUrl": "https://clubbasis.nl/events/?ical=1",
       "events": [
-        {
-          "id": "basis-utrecht-10001527-1797638340-1797660000",
-          "title": "BASIS/ Patrick Mason [4h set]/ VLTRA VULVA",
-          "start": "2026-12-18T23:59:00+01:00",
-          "end": "2026-12-19T06:00:00+01:00",
-          "location": "BASIS, Oudegracht aan de Werf 97, Utrecht, 3511 AL, Netherlands",
-          "description": "//www.youtube.com/@basisclubutrecht",
-          "url": "https://clubbasis.nl/event/basis-patrick-mason-4h-set-vltra-vulva/",
-          "tags": [
-            "Groovy techno",
-            "Hardgroove",
-            "Leftfield techno",
-            "Old school techno",
-            "Underground techno"
-          ]
-        },
         {
           "id": "basis-utrecht-10001535-1797721200-1797746400",
           "title": "BASIS/ BURNR/ Nova Blue/ Unregular/ ZUKE",
@@ -2725,16 +2672,6 @@
       "feedUrl": "https://festivalfans.nl/stad/utrecht/",
       "events": [
         {
-          "id": "winterborrel-festival",
-          "title": "Winterborrel Festival",
-          "start": "2026-12-18T15:00:00+00:00",
-          "end": "2026-12-19T01:00:00+00:00",
-          "location": "Werkspoorkathedraal, Utrecht",
-          "description": "Heb je zin in een heerlijk winterfestival wat vooral gericht is op lekker eten en drinken? Check dan zeker het festival van TAPT in Utrecht.",
-          "url": "https://festivalfans.nl/event/winterborrel-festival/",
-          "tags": []
-        },
-        {
           "id": "soenda-nye",
           "title": "Soenda NYE",
           "start": "2027-01-01T00:30:00+00:00",
@@ -2854,46 +2791,6 @@
       "scene": "orkest",
       "feedUrl": "https://www.moviesinconcert.nl/index.php?page=concertlist&sorter=datum",
       "events": [
-        {
-          "id": "74775",
-          "title": "Christmas Classics at the Movies",
-          "start": "2026-12-18T20:00:00.000Z",
-          "end": "2026-12-18T23:00:00.000Z",
-          "location": "Amsterdam, Netherlands",
-          "url": "https://www.moviesinconcert.nl/index.php?page=view&id=74775",
-          "description": "CONCERT IS SOLD OUT<BR><BR>Under the direction of Ingmar Beck, the Philharmonie S&uuml;dwestfalen presents the most beautiful music from Christmas movies and winter classics. It is cold outside, and perhaps a snowflake or two is falling here and there, but inside you can warm yourself with the most…",
-          "tags": []
-        },
-        {
-          "id": "76171",
-          "title": "20 Live Movies in Concert",
-          "start": "2026-12-18T20:00:00.000Z",
-          "end": "2026-12-18T23:00:00.000Z",
-          "location": "Sittard, Netherlands",
-          "url": "https://www.moviesinconcert.nl/index.php?page=view&id=76171",
-          "description": "The CineMusic Film Orchestra brings 20 Films Live in Concert a breathtaking ode to the seventh art. During this concert show you will experience the music of twenty world-famous films, supported by impressive film images on a large white screen. Film journalist Ren&eacute; Mioch will host the evenin",
-          "tags": []
-        },
-        {
-          "id": "76363",
-          "title": "The Lord of the Rings: The Fellowship of the Ring in Concert",
-          "start": "2026-12-18T20:00:00.000Z",
-          "end": "2026-12-18T23:00:00.000Z",
-          "location": "Rotterdam, Netherlands",
-          "url": "https://www.moviesinconcert.nl/index.php?page=view&id=76363",
-          "description": "Howard Shore - The Lord of the Rings: The Fellowship of the Ring<BR><BR>Composer Howard Shore brings J.R.R. Tolkien’s literary imagination to vivid life with his Academy&reg;- and Grammy&reg; Award-winning score to The Lord of the Rings: The Fellowship of the Ring. Shore’s music expresse",
-          "tags": []
-        },
-        {
-          "id": "77461",
-          "title": "Merry Christmas – with Maria Pedano",
-          "start": "2026-12-18T20:00:00.000Z",
-          "end": "2026-12-18T23:00:00.000Z",
-          "location": "Den Haag (The Hague), Netherlands",
-          "url": "https://www.moviesinconcert.nl/index.php?page=view&id=77461",
-          "description": "Celebrate Christmas with Ciconia in Latin American atmospheres: warm, exuberant and full of joie de vivre. No winter silence, but sultry evenings, rhythm and harmony singing. Feliz Navidad will transport you to a world of sunny melodies, colorful nativity scenes and festive traditions under a southe",
-          "tags": []
-        },
         {
           "id": "76740",
           "title": "The Snowman & Flight to the North Pole",
@@ -4072,23 +3969,13 @@
           "tags": []
         },
         {
-          "id": "muiderslot-kasteel-kookclub-muiderslot-thema-winter-2026",
-          "title": "Kasteel Kookclub Muiderslot Thema Winter",
-          "start": "2026-12-18T10:00:00+01:00",
-          "end": "2027-02-19T18:00:00+01:00",
+          "id": "muiderslot-kerstvakantie-in-het-kasteelatelier-2026",
+          "title": "Kerstvakantie in het Kasteelatelier",
+          "start": "2026-12-19T10:00:00+01:00",
+          "end": "2027-01-03T18:00:00+01:00",
           "location": "Muiderslot, Muiden",
           "description": "",
-          "url": "https://muiderslot.nl/activiteit/kasteel-kookclub-muiderslot-thema-winter/",
-          "tags": []
-        },
-        {
-          "id": "muiderslot-het-muiderslot-bij-kaarslicht-2026",
-          "title": "Muiderslot bij kaarslicht",
-          "start": "2026-12-18T10:00:00+01:00",
-          "end": "2026-12-18T18:00:00+01:00",
-          "location": "Muiderslot, Muiden",
-          "description": "",
-          "url": "https://muiderslot.nl/activiteit/het-muiderslot-bij-kaarslicht/",
+          "url": "https://muiderslot.nl/activiteit/kerstvakantie-in-het-kasteelatelier/",
           "tags": []
         },
         {
@@ -4099,16 +3986,6 @@
           "location": "Muiderslot, Muiden",
           "description": "",
           "url": "https://muiderslot.nl/activiteit/winterse-rondleiding/",
-          "tags": []
-        },
-        {
-          "id": "muiderslot-kerstvakantie-in-het-kasteelatelier-2026",
-          "title": "Kerstvakantie in het Kasteelatelier",
-          "start": "2026-12-19T10:00:00+01:00",
-          "end": "2027-01-03T18:00:00+01:00",
-          "location": "Muiderslot, Muiden",
-          "description": "",
-          "url": "https://muiderslot.nl/activiteit/kerstvakantie-in-het-kasteelatelier/",
           "tags": []
         },
         {
@@ -5429,8 +5306,7 @@
       "icon": "⚔️",
       "scene": "buhurt",
       "feedUrl": "https://www.worldofbuhurt.com/tournaments",
-      "events": [],
-      "broken": true
+      "events": []
     },
     {
       "id": "buhurt-clubnights",
@@ -5636,6 +5512,19 @@
       "feedUrl": "https://brommerritten.nl/wp-json/tribe/events/v1/events",
       "events": [
         {
+          "id": "brommerritten-nl-2913",
+          "title": "Tulpenrit AMBC Staphorst",
+          "start": "2027-04-20T19:00:00+02:00",
+          "end": "2027-04-20T21:30:00+02:00",
+          "location": "Spoordijk 2 Staphorst, Staphorst (Overijssel)",
+          "description": "Op dinsdagavond 20 april zal het brommerseizoen in Staphorst weer worden afgetrapt. Deze traditionele rit gaat naar de tulpenvelden bij Balkbrug vanaf de kantine van de motorclub. De organisatie hoopt op veel bromfietsen van Nederlandse makelij, maar mocht u geen ander merk hebben dan is dat…",
+          "url": "https://brommerritten.nl/ritten/tulpenrit-ambc-staphorst/",
+          "tags": [
+            "Bromfiets"
+          ],
+          "country": "Nederland"
+        },
+        {
           "id": "brommerritten-nl-746",
           "title": "Oldtimerdag De Westereen",
           "start": "2027-05-01T11:00:00+02:00",
@@ -5653,6 +5542,21 @@
           "country": "Nederland"
         },
         {
+          "id": "brommerritten-nl-403",
+          "title": "AMBC Oldtimerdagrit 2027",
+          "start": "2027-05-08T10:30:00+02:00",
+          "end": "2027-05-08T17:00:00+02:00",
+          "location": "Viaductweg 1 Staphorst, Staphorst (Overijssel)",
+          "description": "Op zaterdag 8 mei organiseert de AMBC Staphorst de jaarlijkse Oldtimerdagrit voor brommers, motoren en auto&#8217;s. De route is circa 100 kilometer lang.",
+          "url": "https://brommerritten.nl/ritten/ambc-oldtimerdagrit/",
+          "tags": [
+            "Auto",
+            "Bromfiets",
+            "Motor"
+          ],
+          "country": "Nederland"
+        },
+        {
           "id": "brommerritten-nl-793",
           "title": "Pareltoertocht Vasse 2027",
           "start": "2027-05-16T08:00:00+02:00",
@@ -5660,6 +5564,19 @@
           "location": "Denekamperweg Vasse, Vasse (Overijssel)",
           "description": "",
           "url": "https://brommerritten.nl/ritten/pareltoertocht-vasse-2024/",
+          "tags": [
+            "Bromfiets"
+          ],
+          "country": "Nederland"
+        },
+        {
+          "id": "brommerritten-nl-2915",
+          "title": "AMBC Staphorst Avondrit",
+          "start": "2027-05-18T19:00:00+02:00",
+          "end": "2027-05-18T21:30:00+02:00",
+          "location": "Spoordijk 2 Staphorst, Staphorst (Overijssel)",
+          "description": "De tweede avondrit van 2026 van de AMBC vanaf de kantine.",
+          "url": "https://brommerritten.nl/ritten/ambc-staphorst-avondrit/",
           "tags": [
             "Bromfiets"
           ],
@@ -5731,6 +5648,21 @@
           "country": "Nederland"
         },
         {
+          "id": "brommerritten-nl-1964",
+          "title": "Munnikenslagrit Rouveen",
+          "start": "2027-07-02T18:30:00+02:00",
+          "end": "2027-07-02T21:30:00+02:00",
+          "location": "Prunuslaan Rouveen, Rouveen (Overijssel)",
+          "description": "",
+          "url": "https://brommerritten.nl/ritten/munnikenslagrit-rouveen/",
+          "tags": [
+            "Auto",
+            "Bromfiets",
+            "Motor"
+          ],
+          "country": "Nederland"
+        },
+        {
           "id": "brommerritten-nl-2470",
           "title": "Moped at Sea Goes",
           "start": "2027-07-03T10:00:00+02:00",
@@ -5738,6 +5670,32 @@
           "location": "Oostschans 26C Goes, 4463 AM (Zeeland)",
           "description": "Op zoek naar een dag vol passie voor bromfietsen, vintage sfeer en technische pracht? Kom naar Mopedatsea! Dit is hét 2-takt &amp; 4-takt bromfietsevenement in Zeeland, georganiseerd door ons, TomosOnderdelenZeeland. Na het grote succes van het afgelopen jaar kunnen wij wel stellen dat wij dit jaar…",
           "url": "https://brommerritten.nl/ritten/moped-at-sea-goes/",
+          "tags": [
+            "Bromfiets"
+          ],
+          "country": "Nederland"
+        },
+        {
+          "id": "brommerritten-nl-2917",
+          "title": "AMBC Staphorst Avondrit",
+          "start": "2027-07-06T19:00:00+02:00",
+          "end": "2027-07-06T21:30:00+02:00",
+          "location": "Spoordijk 2 Staphorst, Staphorst (Overijssel)",
+          "description": "De derde avondrit van 2026 van de AMBC vanaf de kantine.",
+          "url": "https://brommerritten.nl/ritten/ambc-staphorst-avondrit-2/",
+          "tags": [
+            "Bromfiets"
+          ],
+          "country": "Nederland"
+        },
+        {
+          "id": "brommerritten-nl-2801",
+          "title": "Oldtimer brommerrit Dalfsen 2027",
+          "start": "2027-07-09T18:00:00+02:00",
+          "end": "2027-07-09T21:30:00+02:00",
+          "location": "Kerkplein Dalfsen, Dalfsen (Overijssel)",
+          "description": "Op vrijdagavond 9 juli zal het Kerkplein in Dalfsen weer overspoeld worden door tientallen prachtige oude bromfietsen. Vanaf 18:00 uur kunnen de brommers worden opgesteld en om 19:00 uur zal de rit over circa 45 kilometer vertrekken richting Hasselt en Zwolle. Zoals het hoort is de deelname gratis…",
+          "url": "https://brommerritten.nl/ritten/oldtimer-brommerrit-dalfsen-2026/",
           "tags": [
             "Bromfiets"
           ],
@@ -5764,6 +5722,47 @@
           "location": "de Haar 9 Assen, Assen (Drenthe)",
           "description": "Met &#8216;entree met Bromfiets&#8217; mag iedere bromfietser zo door de tunnel het evenementterrein oprijden. Daar wacht niet alleen een dag kijken en bekeken worden, je mag op gezette tijden ook de baan op om te rijden op het legendarische Grand Prix asfalt waar GP-helden als Jan de Vries, Aalt…",
           "url": "https://brommerritten.nl/ritten/beleef-de-jmpb-bromfietts-2024/",
+          "tags": [
+            "Bromfiets"
+          ],
+          "country": "Nederland"
+        },
+        {
+          "id": "brommerritten-nl-2919",
+          "title": "AMBC Staphorst Avondrit",
+          "start": "2027-08-10T08:00:00+02:00",
+          "end": "2027-08-10T17:00:00+02:00",
+          "location": "Spoordijk 2 Staphorst, Staphorst (Overijssel)",
+          "description": "De vierde avondrit van 2026 van de AMBC vanaf de kantine.",
+          "url": "https://brommerritten.nl/ritten/ambc-staphorst-avondrit-3/",
+          "tags": [
+            "Bromfiets"
+          ],
+          "country": "Nederland"
+        },
+        {
+          "id": "brommerritten-nl-415",
+          "title": "AMBC Oldtimer avondrit vanaf de Tippe Staphorst",
+          "start": "2027-08-12T18:00:00+02:00",
+          "end": "2027-08-12T21:30:00+02:00",
+          "location": "Viaductweg 1 Staphorst, Staphorst (Overijssel)",
+          "description": "De oldtimercommissie van de AMBC is alweer druk bezig met de voorbereidingen voor de tweede oldtimer rit voor auto’s , motoren en brommers. Aan deze rit, die op donderdagavond 12 augustus wordt verreden, kan deelgenomen worden met een auto, motor of bromfiets van 25 jaar en ouder. De rit heeft een…",
+          "url": "https://brommerritten.nl/ritten/ambc-oldtimer-avondrit-vanaf-de-tippe/",
+          "tags": [
+            "Auto",
+            "Bromfiets",
+            "Motor"
+          ],
+          "country": "Nederland"
+        },
+        {
+          "id": "brommerritten-nl-2921",
+          "title": "AMBC Staphorst herfstrit",
+          "start": "2027-09-18T13:00:00+02:00",
+          "end": "2027-09-18T17:00:00+02:00",
+          "location": "Spoordijk 2 Staphorst, Staphorst (Overijssel)",
+          "description": "De afsluiter van het 2026 toerseizoen van de AMBC vanaf de kantine.",
+          "url": "https://brommerritten.nl/ritten/ambc-staphorst-herfstrit/",
           "tags": [
             "Bromfiets"
           ],

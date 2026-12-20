@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T10:31:57.902Z",
+  "updatedAt": "2026-12-20T10:39:30.381Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -9,25 +9,6 @@
       "scene": "utrecht",
       "feedUrl": "https://dbstudio.nl/events/?ical=1",
       "events": [
-        {
-          "id": "18258",
-          "title": "DESINTERESSE album release tour + Fellatio + Modern Figure",
-          "start": "2026-12-19T20:00:00+01:00",
-          "end": "2026-12-19T23:00:00+01:00",
-          "location": "dB's, Vlampijpstraat 63, Utrecht",
-          "description": "//www.youtube.com/watch?v=VhUgpByLTU0",
-          "url": "https://dbstudio.nl/event/desinteresse-album-release-tour/",
-          "tags": [
-            "80's",
-            "Alternative",
-            "Cold Wave",
-            "Concert",
-            "Darker Wave",
-            "New Wave",
-            "No Wave",
-            "Post Punk"
-          ]
-        },
         {
           "id": "18837",
           "title": "PopPubQuiz Live!",
@@ -262,7 +243,7 @@
         },
         {
           "id": "19086",
-          "title": "REVUE BIZARRE feat. REVEREND BEAT-MAN & MILAN SLICK + OH NON + LALLA MORTE",
+          "title": "REVUE BIZARRE feat. REVEREND BEAT-MAN & MILAN SLICK + OH NON + LALLA MORTE + MASHA KILLS",
           "start": "2027-01-31T19:00:00+01:00",
           "end": "2027-01-31T22:30:00+01:00",
           "location": "dB's, Vlampijpstraat 63, Utrecht",
@@ -413,6 +394,19 @@
             "Psychedelic",
             "spacerock"
           ]
+        },
+        {
+          "id": "18463",
+          "title": "THE LOVE BUZZ (IR)",
+          "start": "2027-02-24T20:00:00+01:00",
+          "end": "2027-02-24T23:00:00+01:00",
+          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
+          "description": "//www.youtube.com/watch?v=gX-Tk6be05Q",
+          "url": "https://dbstudio.nl/event/dbs-tivolivredenburg-present-the-love-buzz-ir/",
+          "tags": [
+            "Indie Rock",
+            "Pop Punk"
+          ]
         }
       ]
     },
@@ -505,16 +499,6 @@
           "tags": []
         },
         {
-          "id": "32255",
-          "title": "Musical Rave",
-          "start": "2026-12-19T23:00:00+01:00",
-          "end": "2026-12-20T03:00:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Some people are worth melting for, en de beste nachten ook. Tijdens Musical Rave verandert EKKO in een nacht vol musical anthems, Disney classics, Broadway bangers en iconische soundtrack-hits. Van Wicked tot Frozen, van Hamilton tot Glee met een Studio 100 omweg: alles kan voorbij komen. Musical…",
-          "url": "https://ekko.nl/event/musicalrave-2/",
-          "tags": []
-        },
-        {
           "id": "32795",
           "title": "Grote Komeet",
           "start": "2027-03-11T20:00:00+01:00",
@@ -542,16 +526,6 @@
           "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
           "description": "Een verjaardag vier je nooit alleen. Tenminste, dat wensen we niemand toe. Daarom nodigen we als slotstuk van ons 40-jarig jubileum drie Utrechtse indie-iconen uit om hun 10-jarige albums integraal te spelen in EKKO. Een heuse tijdmachine naar 2016 dus, toen het leven nog simpel was en Utrecht gold…",
           "url": "https://ekko.nl/event/amber-arcades-i-am-oak-the-t-s-eliot-appreciation-society/",
-          "tags": []
-        },
-        {
-          "id": "32385",
-          "title": "The Cat Eye Cabaret: Boots with the fur",
-          "start": "2026-12-19T19:30:00+01:00",
-          "end": "2026-12-19T22:00:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "The Cat Eye Cabaret is terug met een burlesque-show om je op te warmen tijdens de koudste dagen van het jaar! Na meerdere uitverkochte shows bij EKKO is de groep klaar om de winter in te luiden met faux fur, feestdagenmagie en een flinke dosis glitter. Met &#8220;Boots with the Fur&#8221;…",
-          "url": "https://ekko.nl/event/the-cat-eye-cabaret-boots-with-the-fur/",
           "tags": []
         },
         {
@@ -934,26 +908,6 @@
       "scene": "utrecht",
       "feedUrl": "https://dehelling.nl/agenda",
       "events": [
-        {
-          "id": "helling-isabel-usher-19-12-2026",
-          "title": "Isabèl Usher",
-          "start": "2026-12-19T20:00:00+01:00",
-          "end": "2026-12-19T22:00:00+01:00",
-          "location": "De Helling, Helling 7, Utrecht",
-          "description": "Popster-in-wording met platinahit op zak",
-          "url": "https://dehelling.nl/agenda/isabel-usher-19-12-2026/",
-          "tags": []
-        },
-        {
-          "id": "helling-tropenrooster-19-12-2026",
-          "title": "Tropenrooster",
-          "start": "2026-12-19T23:00:00+01:00",
-          "end": "2026-12-20T04:00:00+01:00",
-          "location": "De Helling, Helling 7, Utrecht",
-          "description": "De heetste latin, dancehall en afro ",
-          "url": "https://dehelling.nl/agenda/tropenrooster-19-12-2026/",
-          "tags": []
-        },
         {
           "id": "helling-modulation-roel-weerdenburg-alberta-balsam-ctrl-freq-20-12-2026",
           "title": "Modulation: Roel Weerdenburg + Alberta Balsam, + Ctrl Freq",
@@ -1555,76 +1509,6 @@
       "feedUrl": "https://www.podiuminfo.nl/podium/3071/concerten/TivoliVredenburg/Utrecht/",
       "events": [
         {
-          "id": "505285",
-          "title": "Rabo Open Winter Stage",
-          "start": "2026-12-19T14:00:00+01:00",
-          "end": "2026-12-19T16:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Rabo Open Winter Stage presenteert een dagprogramma met acht liveacts op Rabo Open Stage. Louise Wage maakt elektronische muziek, terwijl ANISA eigen Engelstalige songs brengt. Sweet April speelt covers en eigen werk; Guilty Pleasures brengt bekende meezingers als koor. Duo LUMA combineert zang en…",
-          "url": "https://www.podiuminfo.nl/concert/505285/Rabo-Open-Winter-Stage/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "506613",
-          "title": "Afrolounge",
-          "start": "2026-12-19T19:15:00+01:00",
-          "end": "2026-12-19T21:15:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Afrolounge is een avond rond Afrobeats, Amapiano en Afro House. De bijeenkomst brengt muziek, dans en cocktails samen en richt zich op ontmoeting en verbinding binnen Afro Utrecht.",
-          "url": "https://www.podiuminfo.nl/concert/506613/Afrolounge/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "474766",
-          "title": "La Pegatina",
-          "start": "2026-12-19T20:00:00+01:00",
-          "end": "2026-12-19T22:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "De Spaanse mestizoband La Pegatina staat bekend om het creëren van een feestelijke sfeer. Met hun energieke mix van ska, punk, polka, cumbia en rumba, gecombineerd met hun aanstekelijke speelplezier, is de band al twintig jaar een veelgevraagde act op zomerfestivals zoals Lowlands, Pinkpop en De…",
-          "url": "https://www.podiuminfo.nl/concert/474766/La-Pegatina/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "486952",
-          "title": "Kardeş Türküler - Ter nagedachtenis aan Ahmet Kaya",
-          "start": "2026-12-19T20:00:00+01:00",
-          "end": "2026-12-19T22:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Kardeş Türküler organiseert een avond ter ere van de legendarische Turkse zanger Ahmet Kaya. Dit evenement viert de blijvende impact van zijn muziek, waarvan de stem en de liederen generaties blijven inspireren. Kardeş Türküler brengt Kaya's onvergetelijke repertoire met krachtige optredens en…",
-          "url": "https://www.podiuminfo.nl/concert/486952/Karde-Turkuler-Ter-nagedachtenis-aan-Ahmet-Kaya/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "499514",
-          "title": "Marmoucha Orchestra’s Ode to the Icons",
-          "start": "2026-12-19T20:15:00+01:00",
-          "end": "2026-12-19T22:15:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Het Marmoucha Orchestra brengt met 'Ode to the Icons' een eerbetoon aan de klassiekers uit de gouden jaren van de Marokkaanse muziek. Liederen van grote stemmen zoals Abdelwahab Doukkali en Naima Samih worden op het concertpodium gebracht met een hoogwaardige live-uitvoering. Het orkest bestaat uit…",
-          "url": "https://www.podiuminfo.nl/concert/499514/Marmoucha-Orchestra-s-Ode-to-the-Icons/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "503238",
-          "title": "WinterPANN",
-          "start": "2026-12-19T23:00:00+01:00",
-          "end": "2026-12-20T01:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "WinterPANN is de jaarlijkse wintereditie van PANN, een lhbtqia+-evenement met activiteiten en muziek in meerdere areas. In Pandora klinkt pop en dance en is er een silent disco. Op Park 6 zijn cocktails en eten beschikbaar. Het programma spreidt zich uit over Pandora, Park 6 en de Pandora Foyer,…",
-          "url": "https://www.podiuminfo.nl/concert/503238/WinterPANN/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "494784",
-          "title": "Pop-O-Matic Kerstspecial",
-          "start": "2026-12-19T23:55:00+01:00",
-          "end": "2026-12-20T01:55:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Tijdens Pop-O-Matic slingeren DJ St. Paul en VJ Switchdoctor stijlen, tijden en subculturen in de smeltpan en toveren ze Pandora om tot de meest veelzijdige dansvloer van UUU. Muzikaal is het altijd scherp en bovenop de trend. Charli XCX, KNEECAP, Tame Impala en Donna Summer zijn erbij, als…",
-          "url": "https://www.podiuminfo.nl/concert/494784/Pop-O-Matic-Kerstspecial/TivoliVredenburg/",
-          "tags": []
-        },
-        {
           "id": "505286",
           "title": "Rabo Open Winter Stage",
           "start": "2026-12-20T14:00:00+01:00",
@@ -1763,6 +1647,26 @@
           "description": "Maak je klaar voor de ultieme jaarafsluiter! Op maandag 28 december keert 40UP terug in TivoliVredenburg voor een speciale XXL Big Bang editie in drie verschillende zalen. De avond belooft een groots feest te worden om het oude jaar in stijl af te sluiten. In de Ronda dans je op de beste hits van…",
           "url": "https://www.podiuminfo.nl/concert/498065/40UP-Big-Bang/TivoliVredenburg/",
           "tags": []
+        },
+        {
+          "id": "498541",
+          "title": "SUPERSTRINGS & FRIENDS",
+          "start": "2026-12-29T19:00:00+01:00",
+          "end": "2026-12-29T21:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Op 29 december sluit SUPERSTRINGS het jaar af in volle trance-extase, samen met Fiene, S3PPA en DEVERAUX. Het Nijmeegse trancecollectief combineert het geluid van de jaren 90 en 00 met de hedendaagse muziek, en verkocht eerder al de Ronda uit. Fiene draait een mix van trance, hardgroove, acid en…",
+          "url": "https://www.podiuminfo.nl/concert/498541/SUPERSTRINGS-FRIENDS/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "501794",
+          "title": "Fiesta Macumba XL",
+          "start": "2026-12-30T21:00:00+01:00",
+          "end": "2026-12-30T23:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Fiesta Macumba neemt op 30 december TivoliVredenburg over voor een speciale Early New Year's XL Edition. Dit grote feest biedt vijf verschillende areas met een molotovcocktail van exotische geluiden, waaronder Reggaeton, Salsa, Bachata en Merengue. De avond begint vroeg en eindigt vroeg, zodat…",
+          "url": "https://www.podiuminfo.nl/concert/501794/Fiesta-Macumba-XL/TivoliVredenburg/",
+          "tags": []
         }
       ]
     },
@@ -1790,6 +1694,16 @@
           "end": "2026-12-23T22:00:00+01:00",
           "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
           "description": "D&amp;D 5.5e Phandelver: Thralls of Eternality Wed 23/12 7-10pm at Subcultures @De Bierkantine English, Dungeons &amp; Dragons 5th Edition, D&amp;D Adventurers League, Forgotten Realms Campaign Character levels 1-16 Written by Wizards of the Coast A quintessential dungeoneering adventure for…",
+          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
+          "tags": []
+        },
+        {
+          "id": "616713",
+          "title": "Lasers & Feelings - Beginner Friendly Sci-fi Roleplaying",
+          "start": "2026-12-23T19:00:00+01:00",
+          "end": "2026-12-23T22:00:00+01:00",
+          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
+          "description": "Lasers &amp; Feelings - Beginner Friendly Sci-fi Roleplaying Wed 23/12 7-10pm at Subcultures @Silver Heron Studios English, Lasers and Feelings Written by John Harper You are the crew of the interstellar scout ship Raptor. Your mission is to explore uncharted regions of space, deal with aliens both…",
           "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
           "tags": []
         },
@@ -1863,6 +1777,18 @@
       "scene": "games",
       "feedUrl": "https://www.lab-monkey.nl/wp-json/tribe/events/v1/events",
       "events": [
+        {
+          "id": "lab-monkey-24086",
+          "title": "Commander Tuesday",
+          "start": "2026-12-22T18:00:00+01:00",
+          "end": "2026-12-22T22:00:00+01:00",
+          "location": "t Lab, Utrecht",
+          "description": "Elke week kan je bij &#8216;T Lab in Utrecht terecht voor een Booster Draft van de nieuwste Magic the Gathering set. We beginnen stipt om 19:00, dus wees op tijd! Boosterprijzen worden toegekend op basis van je succes op het toernooi. Draft Deelnamekosten: €27,50 We spelen 3 rondes Swiss (je kunt…",
+          "url": "https://www.lab-monkey.nl/event_new/commander-tuesday-257/",
+          "tags": [
+            "Commander"
+          ]
+        },
         {
           "id": "lab-monkey-11402",
           "title": "Ladies Knight",
@@ -1985,8 +1911,7 @@
           "url": "https://www.ducosim.nl/agenda/ducosim-spellenbeurs-2027-3/",
           "tags": []
         }
-      ],
-      "broken": true
+      ]
     },
     {
       "id": "weighted-dice",
@@ -2033,8 +1958,7 @@
       "icon": "🌸",
       "scene": "games",
       "feedUrl": "https://abunaicon.nl/",
-      "events": [],
-      "broken": true
+      "events": []
     },
     {
       "id": "animecon",
@@ -2053,20 +1977,6 @@
       "scene": "utrecht",
       "feedUrl": "https://www.vechtclub.nl/beton-t/agenda",
       "events": [
-        {
-          "id": "beton-de-ku-rk",
-          "title": "De KU/RK",
-          "start": "2026-12-20T00:00:00+01:00",
-          "end": "2026-12-20T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/de-ku-rk/",
-          "tags": [
-            "Kunst",
-            "Poezië",
-            "Kantine"
-          ]
-        },
         {
           "id": "beton-cursus-pottenbakken-meerdere-dagen-en-tijden-30",
           "title": "Cursus pottenbakken – meerdere dagen en tijden",
@@ -2176,6 +2086,20 @@
             "Workshop",
             "Vechtclub XL"
           ]
+        },
+        {
+          "id": "beton-kerst-film-marathon-frozen",
+          "title": "Kerst Film Marathon | Frozen",
+          "start": "2026-12-22T00:00:00+01:00",
+          "end": "2026-12-22T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/kerst-film-marathon-frozen/",
+          "tags": [
+            "Film",
+            "Gratis",
+            "Kantine"
+          ]
         }
       ]
     },
@@ -2205,16 +2129,6 @@
           "location": "ACU, Voorstraat 71, Utrecht",
           "description": "January 15th. FERAL Rowdy Spanish/American electronic punk duo is in the business of doing Cool Shit™. Their live gigs are fast, loud and chaotic. Accompanied by their drumcomputer Susan, the rogue karaoke singer and a rowdy bass player guarantee a show you can’t help but to move to. @feral.band…",
           "url": "https://acu.nl/events/20270115/feral-snackbar-haackula",
-          "tags": []
-        },
-        {
-          "id": "acu-20261220-tranny-jackass-afterparty",
-          "title": "Tranny jackass afterparty",
-          "start": "2026-12-20T00:00:00+01:00",
-          "end": "2026-12-20T00:00:00+01:00",
-          "location": "ACU, Voorstraat 71, Utrecht",
-          "description": "December 20th. After the movie screening and q&a we will keep acu open with an afterparty. It’ll start a little bit after the q&a is done (so we can do some quick set up). there will be loud electronic music in the venue so take your dancing shoes.",
-          "url": "https://acu.nl/events/20261220/tranny-jackass-afterparty",
           "tags": []
         },
         {
@@ -2287,20 +2201,6 @@
       "scene": "utrecht",
       "feedUrl": "https://clubbasis.nl/events/?ical=1",
       "events": [
-        {
-          "id": "basis-utrecht-10001535-1797721200-1797746400",
-          "title": "BASIS/ BURNR/ Nova Blue/ Unregular/ ZUKE",
-          "start": "2026-12-19T23:00:00+01:00",
-          "end": "2026-12-20T06:00:00+01:00",
-          "location": "BASIS, Oudegracht aan de Werf 97, Utrecht, 3511 AL, Netherlands",
-          "description": "//www.youtube.com/@basisclubutrecht",
-          "url": "https://clubbasis.nl/event/basis-burnr-nova-blue-unregular-zuke/",
-          "tags": [
-            "Hard house",
-            "Trance",
-            "UK Garage"
-          ]
-        },
         {
           "id": "basis-utrecht-10001529-1798329540-1798354800",
           "title": "BASIS/ GWELDBATUN All Night Long",
@@ -2791,26 +2691,6 @@
       "scene": "orkest",
       "feedUrl": "https://www.moviesinconcert.nl/index.php?page=concertlist&sorter=datum",
       "events": [
-        {
-          "id": "76740",
-          "title": "The Snowman & Flight to the North Pole",
-          "start": "2026-12-19T20:00:00.000Z",
-          "end": "2026-12-19T23:00:00.000Z",
-          "location": "Haarlem, Netherlands",
-          "url": "https://www.moviesinconcert.nl/index.php?page=view&id=76740",
-          "description": "The James Whale Orchestra (JWO) makes film screenings special by adding live music, with both their own compositions and well-known soundtracks. They are known for their immersive concerts that transform films into a unique total experience. <BR><BR>The orchestra presents two types of programs: mode",
-          "tags": []
-        },
-        {
-          "id": "77219",
-          "title": "Home Alone in Concert",
-          "start": "2026-12-19T20:00:00.000Z",
-          "end": "2026-12-19T23:00:00.000Z",
-          "location": "Rotterdam, Netherlands",
-          "url": "https://www.moviesinconcert.nl/index.php?page=view&id=77219",
-          "description": "John Williams - Home Alone<BR><BR>Home Alone in Concert brings the ultimate Christmas classic back to the big screen with live orchestra and choir<BR><BR>This Christmas, Cinema in Concert brings one of the most beloved Christmas films of all time back to the stage: Home Alone in Concert. During this",
-          "tags": []
-        },
         {
           "id": "73173",
           "title": "Disney in Concert - Wonderful Worlds",
@@ -3969,26 +3849,6 @@
           "tags": []
         },
         {
-          "id": "muiderslot-kerstvakantie-in-het-kasteelatelier-2026",
-          "title": "Kerstvakantie in het Kasteelatelier",
-          "start": "2026-12-19T10:00:00+01:00",
-          "end": "2027-01-03T18:00:00+01:00",
-          "location": "Muiderslot, Muiden",
-          "description": "",
-          "url": "https://muiderslot.nl/activiteit/kerstvakantie-in-het-kasteelatelier/",
-          "tags": []
-        },
-        {
-          "id": "muiderslot-winterse-rondleiding-2026",
-          "title": "Winterse rondleiding",
-          "start": "2026-12-19T10:00:00+01:00",
-          "end": "2027-01-10T18:00:00+01:00",
-          "location": "Muiderslot, Muiden",
-          "description": "",
-          "url": "https://muiderslot.nl/activiteit/winterse-rondleiding/",
-          "tags": []
-        },
-        {
           "id": "muiderslot-optreden-kerstkoor-2026",
           "title": "Optreden kerstkoor",
           "start": "2026-12-20T10:00:00+01:00",
@@ -4189,16 +4049,6 @@
       "feedUrl": "https://www.slotloevestein.nl/agenda/",
       "events": [
         {
-          "id": "loevestein-kerstvakantie-2026-12",
-          "title": "Kerstvakantie",
-          "start": "2026-12-19T10:00:00+01:00",
-          "end": "2027-01-03T18:00:00+01:00",
-          "location": "Slot Loevestein, Poederooijen",
-          "description": "",
-          "url": "https://www.slotloevestein.nl/agenda/kerstvakantie/",
-          "tags": []
-        },
-        {
           "id": "loevestein-winteravonden-2026-12",
           "title": "Warme Winteravonden",
           "start": "2026-12-28T10:00:00+01:00",
@@ -4247,8 +4097,7 @@
       "icon": "🏚️",
       "scene": "middeleeuwen",
       "feedUrl": "https://ruinevanbrederode.nl/activiteiten/",
-      "events": [],
-      "broken": true
+      "events": []
     },
     {
       "id": "hoensbroek",
@@ -4257,8 +4106,7 @@
       "icon": "🛡️",
       "scene": "middeleeuwen",
       "feedUrl": "https://www.kasteelhoensbroek.nl/wat-is-er-te-doen/",
-      "events": [],
-      "broken": true
+      "events": []
     },
     {
       "id": "montfort",
@@ -5477,28 +5325,6 @@
           "country": "Germany",
           "description": "Buhurt-toernooi in Germany.",
           "url": "https://www.buhurtinternational.com/tournament/drei-königs-triathlon",
-          "tags": []
-        },
-        {
-          "id": "bi-castleton-cup",
-          "title": "Castleton Cup 2027",
-          "start": "2027-04-17T00:00:00+02:00",
-          "end": "2027-04-17T23:00:00+02:00",
-          "location": "United Kingdom",
-          "country": "United Kingdom",
-          "description": "Buhurt-toernooi in United Kingdom.",
-          "url": "https://www.buhurtinternational.com/tournament/castleton-cup",
-          "tags": []
-        },
-        {
-          "id": "bi-alpine-warrior-2027",
-          "title": "Alpine Warrior 2027",
-          "start": "2027-05-01T00:00:00+02:00",
-          "end": "2027-05-01T23:00:00+02:00",
-          "location": "Austria",
-          "country": "Austria",
-          "description": "Buhurt-toernooi in Austria.",
-          "url": "https://www.buhurtinternational.com/tournament/alpine-warrior-2027",
           "tags": []
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T10:39:30.381Z",
+  "updatedAt": "2026-12-21T12:45:28.018Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -9,18 +9,6 @@
       "scene": "utrecht",
       "feedUrl": "https://dbstudio.nl/events/?ical=1",
       "events": [
-        {
-          "id": "18837",
-          "title": "PopPubQuiz Live!",
-          "start": "2026-12-20T15:00:00+01:00",
-          "end": "2026-12-20T17:30:00+01:00",
-          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
-          "description": "Gratis ticket voor elk lid voor een concert naar keuze in oktober. \nKom winnen dan! Maximaal 6 spelers in één team | geen minimum \nGeef ook vooral je iets te hippe of stoere 𝘁𝗲𝗮𝗺𝗻𝗮𝗮𝗺 door. Altijd leuk.",
-          "url": "https://dbstudio.nl/event/poppubquiz-live-2/",
-          "tags": [
-            "PopPubQuiz Live"
-          ]
-        },
         {
           "id": "18810",
           "title": "Punkdog Christmas Dinner",
@@ -306,13 +294,26 @@
           "start": "2027-02-07T16:00:00+01:00",
           "end": "2027-02-07T21:00:00+01:00",
           "location": "dB's, Vlampijpstraat 63, Utrecht",
-          "description": "Aight, broeders en broedsters, u know the drill! REGGAE BOMB in da house betekent een middag en vooravond hyperrelaxte reggae & dancehall tunes in de knusse dB’s bar. \nMartial Ard, Skank Around, Sista Souljah & Don Arco vieren heel 2027 hun 25-jarig bestaan met verschillende events waarvan dit er…",
+          "description": "Aight, broeders en broedsters, u know the drill! REGGAE BOMB in da house betekent een middag en vooravond hyperrelaxte reggae & dancehall tunes in de knusse dB’s bar. \nDJ’s Skank Around, Sista Souljah & Don Arco vieren heel 2027 hun 25-jarig bestaan met verschillende events waarvan dit er ook…",
           "url": "https://dbstudio.nl/event/reggae-bomb-fissa/",
           "tags": [
             "Cafe",
             "Concert",
             "Reggae",
             "REGGAE BOMB"
+          ]
+        },
+        {
+          "id": "19219",
+          "title": "METAL BATTLE VOORRONDE UTRECHT",
+          "start": "2027-02-10T19:00:00+01:00",
+          "end": "2027-02-10T22:30:00+01:00",
+          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
+          "description": "Sportieve strijd om de winnaar van de provincie Utrecht. 4 Bands spelen elk 30 minuten en worden door de jury beoordeeld.De Metal Battle is inmiddels de grootste underground metal competitie van Nederland, met 48 bands in twaalf voorrondes, verspreid over het hele land. Er zijn drie halve finales,…",
+          "url": "https://dbstudio.nl/event/metal-battle-voorronde-utrecht-2/",
+          "tags": [
+            "Metal",
+            "Metal Battle"
           ]
         },
         {
@@ -419,6 +420,36 @@
       "feedUrl": "https://ekko.nl/wp-json/wp/v2/event",
       "events": [
         {
+          "id": "32684",
+          "title": "Diep In De Kroeg",
+          "start": "2026-12-27T21:00:00+01:00",
+          "end": "2026-12-28T02:00:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Op derde kerstdag is het traditiegetrouw weer tijd voor Diep In De Kroeg. Met een gepaste hoeveelheid bloed, zweet en tranen presenteren DJ Cor 2 en zijn makkers een oer-Hollands extravaganza. Ter ere van het robijnen jubileum van Partycentrum de EKKO vieren we het deze keer op een bijzondere…",
+          "url": "https://ekko.nl/event/diep-in-de-kroeg-6/",
+          "tags": []
+        },
+        {
+          "id": "32992",
+          "title": "Clutch",
+          "start": "2027-02-13T23:30:00+01:00",
+          "end": "2027-02-14T04:00:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "CLUTCH keert terug naar EKKO! Deze derde editie staat in het teken van Galentine’s: Valentijnsdag, maar dan met je besties. Geen cupido en geen appjes naar je ex, wél een nacht dansen met je favo gals, speelse house met candy-sweet pop edits, friendship bracelets en chocola voor jezelf. Because…",
+          "url": "https://ekko.nl/event/clutch-13-feb-2027/",
+          "tags": []
+        },
+        {
+          "id": "32193",
+          "title": "Géonne Hartman",
+          "start": "2027-01-30T20:00:00+01:00",
+          "end": "2027-01-30T22:15:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "De Utrechtse singer-songwriter Géonne Hartman maakt intieme indiefolk vol persoonlijke verhalen, subtiele arrangementen en bitterzoete melodieën. Na haar debuutalbum He Went To The Sea uit 2022 verscheen in september haar tweede plaat Once More. Daarop verkent ze thema’s als liefde, vriendschap,…",
+          "url": "https://ekko.nl/event/geonne-hartman/",
+          "tags": []
+        },
+        {
           "id": "32691",
           "title": "Class of 2027",
           "start": "2027-01-22T20:00:00+01:00",
@@ -469,26 +500,6 @@
           "tags": []
         },
         {
-          "id": "32684",
-          "title": "Diep In De Kroeg",
-          "start": "2026-12-27T21:00:00+01:00",
-          "end": "2026-12-28T02:00:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Op derde kerstdag is het traditiegetrouw weer tijd voor Diep In De Kroeg. Met een gepaste hoeveelheid bloed, zweet en tranen presenteren DJ Cor 2 en zijn makkers een oer-Hollands extravaganza. Ter ere van het robijnen jubileum van Partycentrum de EKKO vieren we het deze keer op een bijzondere…",
-          "url": "https://ekko.nl/event/diep-in-de-kroeg-6/",
-          "tags": []
-        },
-        {
-          "id": "32992",
-          "title": "Clutch",
-          "start": "2027-02-13T23:30:00+01:00",
-          "end": "2027-02-14T04:00:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "CLUTCH keert terug naar EKKO! Deze derde editie staat in het teken van Galentine’s: Valentijnsdag, maar dan met je besties. Geen cupido en geen appjes naar je ex, wél een nacht dansen met je favo gals, speelse house met candy-sweet pop edits, friendship bracelets en chocola voor jezelf. Because…",
-          "url": "https://ekko.nl/event/clutch-13-feb-2027/",
-          "tags": []
-        },
-        {
           "id": "32244",
           "title": "Is This It? de Popquiz",
           "start": "2027-01-31T15:30:00+01:00",
@@ -516,16 +527,6 @@
           "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
           "description": "Het Londense World News brengt indie waarin janglepop, shoegaze en postpunk samenkomen. Met hun melodieuze gitaren en nostalgische geluid bouwde de band de afgelopen tijd aan een stevige livereputatie. In de online wandelgangen werden ze al “London’s hottest new band” genoemd: niet gek dat de band…",
           "url": "https://ekko.nl/event/world-news/",
-          "tags": []
-        },
-        {
-          "id": "31787",
-          "title": "Amber Arcades, I am Oak & The T.S. Eliot Appreciation Society",
-          "start": "2026-12-20T15:00:00+01:00",
-          "end": "2026-12-20T18:30:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Een verjaardag vier je nooit alleen. Tenminste, dat wensen we niemand toe. Daarom nodigen we als slotstuk van ons 40-jarig jubileum drie Utrechtse indie-iconen uit om hun 10-jarige albums integraal te spelen in EKKO. Een heuse tijdmachine naar 2016 dus, toen het leven nog simpel was en Utrecht gold…",
-          "url": "https://ekko.nl/event/amber-arcades-i-am-oak-the-t-s-eliot-appreciation-society/",
           "tags": []
         },
         {
@@ -789,16 +790,6 @@
           "tags": []
         },
         {
-          "id": "32193",
-          "title": "Géonne Hartman",
-          "start": "2027-01-30T20:00:00+01:00",
-          "end": "2027-01-30T22:15:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "De Utrechtse singer-songwriter Géonne Hartman maakt intieme indiefolk vol persoonlijke verhalen, subtiele arrangementen en bitterzoete melodieën. Na haar debuutalbum He Went To The Sea uit 2022 verscheen in september haar tweede plaat Once More. Daarop verkent ze thema’s als liefde, vriendschap,…",
-          "url": "https://ekko.nl/event/geonne-hartman/",
-          "tags": []
-        },
-        {
           "id": "31966",
           "title": "Bess Atwell",
           "start": "2027-05-19T20:00:00+02:00",
@@ -908,16 +899,6 @@
       "scene": "utrecht",
       "feedUrl": "https://dehelling.nl/agenda",
       "events": [
-        {
-          "id": "helling-modulation-roel-weerdenburg-alberta-balsam-ctrl-freq-20-12-2026",
-          "title": "Modulation: Roel Weerdenburg + Alberta Balsam, + Ctrl Freq",
-          "start": "2026-12-20T20:15:00+01:00",
-          "end": "2026-12-20T23:00:00+01:00",
-          "location": "De Helling, Helling 7, Utrecht",
-          "description": "Live modulaire synthesizers in intieme setting. ",
-          "url": "https://dehelling.nl/agenda/modulation-roel-weerdenburg-alberta-balsam-ctrl-freq-20-12-2026/",
-          "tags": []
-        },
         {
           "id": "helling-uuunight-23-12-2026",
           "title": "UUUNIGHT",
@@ -1509,46 +1490,6 @@
       "feedUrl": "https://www.podiuminfo.nl/podium/3071/concerten/TivoliVredenburg/Utrecht/",
       "events": [
         {
-          "id": "505286",
-          "title": "Rabo Open Winter Stage",
-          "start": "2026-12-20T14:00:00+01:00",
-          "end": "2026-12-20T16:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "De Rabo Open Winter Stage presenteert een dag vol live muziek en nieuw talent. Het programma omvat onder meer de alternatieve popsongs van Danny van der Wielen, de Portugeestalige composities van EMALU en de dreampop van Sophie Louisa. Ook Level Joy, Linda van der Linden, AppeTight, Beaudine en…",
-          "url": "https://www.podiuminfo.nl/concert/505286/Rabo-Open-Winter-Stage/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "465012",
-          "title": "Yuri Honing Acoustic Quartet – This Is Not David Bowie",
-          "start": "2026-12-20T15:00:00+01:00",
-          "end": "2026-12-20T17:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Het Yuri Honing Acoustic Quartet verkent het omvangrijke werk van David Bowie. De inspiratie voor bewerkingen voor het kwartet wordt gevormd door Bowies muziek, kunst en zijn drang naar vernieuwing. Zijn unieke eigenzinnigheid en het scheppen zonder vooraf bepaalde verwachtingen sluiten goed aan…",
-          "url": "https://www.podiuminfo.nl/concert/465012/Yuri-Honing-Acoustic-Quartet-This-Is-Not-David-Bowie/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "453066",
-          "title": "Five Dollar Shake",
-          "start": "2026-12-20T15:30:00+01:00",
-          "end": "2026-12-20T17:30:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Op 20 december cureert de Utrechtse band Five Dollar Shake een festival waarop blues de toekomst in knalt. Verwacht geen klassieke 12-bars met eindeloze gitaarsolo’s, maar een brede line-up met verrassende artiesten uit binnen- en buitenland.",
-          "url": "https://www.podiuminfo.nl/concert/453066/Five-Dollar-Shake/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "479511",
-          "title": "Thijs Boontjes",
-          "start": "2026-12-20T20:00:00+01:00",
-          "end": "2026-12-20T22:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "De Nederlandse zanger en toetsenist Thijs Boontjes combineert de charme van een volkszanger met de uitstraling van een charismatische rockster. Zijn optredens staan bekend om de aanstekelijke ambiance. Boontjes heeft in 2024 zijn meest recente album 'Dancing Boontjes' uitgebracht, als opvolger van…",
-          "url": "https://www.podiuminfo.nl/concert/479511/Thijs-Boontjes/TivoliVredenburg/",
-          "tags": []
-        },
-        {
           "id": "505281",
           "title": "Rabo Open Winter Stage",
           "start": "2026-12-21T14:00:00+01:00",
@@ -1667,6 +1608,56 @@
           "description": "Fiesta Macumba neemt op 30 december TivoliVredenburg over voor een speciale Early New Year's XL Edition. Dit grote feest biedt vijf verschillende areas met een molotovcocktail van exotische geluiden, waaronder Reggaeton, Salsa, Bachata en Merengue. De avond begint vroeg en eindigt vroeg, zodat…",
           "url": "https://www.podiuminfo.nl/concert/501794/Fiesta-Macumba-XL/TivoliVredenburg/",
           "tags": []
+        },
+        {
+          "id": "505287",
+          "title": "Rabo Open Winter Stage",
+          "start": "2027-01-02T14:00:00+01:00",
+          "end": "2027-01-02T16:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Rabo Open Winter Stage brengt acht acts samen op Rabo Open Stage. Singer-songwriters Cristina Almeide Carrion en Iris Ilse spelen persoonlijke, Nederlandstalige en Engelstalige liedjes. CARMEN beweegt tussen indiepop en soulvolle storytelling, terwijl Lonn Nederlandstalige dagboekmuziek met folk-…",
+          "url": "https://www.podiuminfo.nl/concert/505287/Rabo-Open-Winter-Stage/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "495438",
+          "title": "De Microclub",
+          "start": "2027-01-02T20:00:00+01:00",
+          "end": "2027-01-02T22:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "De Microclub is een unieke clubavond, speciaal ontworpen voor de 23+ generatie die een intense clubervaring zoekt op een eerder tijdstip. Vanaf 20.00 uur kunnen bezoekers volledig opgaan in een zorgvuldig samengestelde mix van funky house beats, opzwepende techno en tijdloze clubklassiekers. Dit…",
+          "url": "https://www.podiuminfo.nl/concert/495438/De-Microclub/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "498292",
+          "title": "The Timeless Orchestra",
+          "start": "2027-01-02T20:00:00+01:00",
+          "end": "2027-01-02T22:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Met deze alleszeggende titel brengt de 20 jaar jonge Timeless Big Band een nieuwe, weergaloze big band show van internationale allure op de Nederlandse planken. Muziek van o.a. Count Basie, Duke Ellington, Frank Sinatra, Nat King Cole, Paul Anka, Sarah Vaughan, Ella Fitzgerald, Peggy Lee, om eens…",
+          "url": "https://www.podiuminfo.nl/concert/498292/The-Timeless-Orchestra/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "502210",
+          "title": "Nationaal Jeugd Fanfare Orkest",
+          "start": "2027-01-02T20:00:00+01:00",
+          "end": "2027-01-02T22:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Het NJFO bestaat uit zo’n 75 muzikanten tussen de 15 en 27 jaar, afkomstig uit alle windstreken van Nederland. De jonge musici combineren de middelbare school, hun studie of werk met een serieuze muzikale ambitie. Het NJFO biedt een kans om met gelijkgestemden een hoog niveau na te streven.\r\nSinds…",
+          "url": "https://www.podiuminfo.nl/concert/502210/Nationaal-Jeugd-Fanfare-Orkest/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "506941",
+          "title": "Rabo Open Winter Stage",
+          "start": "2027-01-03T14:00:00+01:00",
+          "end": "2027-01-03T16:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Rabo Open Winter Stage brengt tijdens de kerstvakantie live muziek op het kleine podium Rabo Open Stage. Op het programma staan uiteenlopende acts en genres: KOSMOSIS Big Band speelt moderne jazz, groove en funk, terwijl Bad News & the Sugarcoats blues, bluegrass en klassiekers combineren. Ook…",
+          "url": "https://www.podiuminfo.nl/concert/506941/Rabo-Open-Winter-Stage/TivoliVredenburg/",
+          "tags": []
         }
       ]
     },
@@ -1694,6 +1685,16 @@
           "end": "2026-12-23T22:00:00+01:00",
           "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
           "description": "D&amp;D 5.5e Phandelver: Thralls of Eternality Wed 23/12 7-10pm at Subcultures @De Bierkantine English, Dungeons &amp; Dragons 5th Edition, D&amp;D Adventurers League, Forgotten Realms Campaign Character levels 1-16 Written by Wizards of the Coast A quintessential dungeoneering adventure for…",
+          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
+          "tags": []
+        },
+        {
+          "id": "616806",
+          "title": "Incarnis",
+          "start": "2026-12-23T19:00:00+01:00",
+          "end": "2026-12-23T22:00:00+01:00",
+          "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
+          "description": "Incarnis Wed 23/12 7-10pm at Subcultures @De Bierkantine English, Indie RPG Written by Peter Elroy Incarnis is a tabletop roleplaying game about a pantheon of gods who are all about interfering with each other's lives and with the world they created. Think of Disney's Hercules, Terry Pratchett's…",
           "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
           "tags": []
         },
@@ -1978,116 +1979,6 @@
       "feedUrl": "https://www.vechtclub.nl/beton-t/agenda",
       "events": [
         {
-          "id": "beton-cursus-pottenbakken-meerdere-dagen-en-tijden-30",
-          "title": "Cursus pottenbakken – meerdere dagen en tijden",
-          "start": "2026-12-21T00:00:00+01:00",
-          "end": "2026-12-21T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/cursus-pottenbakken-meerdere-dagen-en-tijden-30/",
-          "tags": [
-            "Workshop",
-            "Vechtclub XL"
-          ]
-        },
-        {
-          "id": "beton-schilderles-diverse-dagen-50",
-          "title": "Schilderles – diverse dagen",
-          "start": "2026-12-21T00:00:00+01:00",
-          "end": "2026-12-21T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/schilderles-diverse-dagen-50/",
-          "tags": [
-            "Kunst",
-            "Workshop",
-            "Vechtclub XL"
-          ]
-        },
-        {
-          "id": "beton-robotics-lessen-voor-kinderen-diverse-dagen-35",
-          "title": "Robotics lessen voor kinderen – diverse dagen",
-          "start": "2026-12-21T00:00:00+01:00",
-          "end": "2026-12-21T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/robotics-lessen-voor-kinderen-diverse-dagen-35/",
-          "tags": [
-            "Kinderen",
-            "Workshop",
-            "Vechtclub XL"
-          ]
-        },
-        {
-          "id": "beton-beton-gieten-diverse-dagen-52",
-          "title": "Beton gieten – diverse dagen",
-          "start": "2026-12-21T00:00:00+01:00",
-          "end": "2026-12-21T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/beton-gieten-diverse-dagen-52/",
-          "tags": [
-            "Kunst",
-            "Workshop",
-            "Vechtclub XL"
-          ]
-        },
-        {
-          "id": "beton-naailes-bij-neeltje-diverse-dagen-30",
-          "title": "Naailes bij Neeltje – diverse dagen",
-          "start": "2026-12-21T00:00:00+01:00",
-          "end": "2026-12-21T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/naailes-bij-neeltje-diverse-dagen-30/",
-          "tags": [
-            "Fashion",
-            "Workshop",
-            "Vechtclub Keiland"
-          ]
-        },
-        {
-          "id": "beton-maak-je-eigen-neonledlamp-in-een-dag-10",
-          "title": "Maak je eigen neonledlamp in één dag",
-          "start": "2026-12-21T00:00:00+01:00",
-          "end": "2026-12-21T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/maak-je-eigen-neonledlamp-in-een-dag-10/",
-          "tags": [
-            "Workshop",
-            "Vechtclub Keiland"
-          ]
-        },
-        {
-          "id": "beton-kerst-film-marathon-love-actually",
-          "title": "Kerst Film Marathon | Love Actually",
-          "start": "2026-12-21T00:00:00+01:00",
-          "end": "2026-12-21T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/kerst-film-marathon-love-actually/",
-          "tags": [
-            "Film",
-            "Gratis",
-            "Kantine"
-          ]
-        },
-        {
-          "id": "beton-workshop-sieraden-of-porselein-diverse-dagen-4",
-          "title": "Workshop sieraden of porselein – diverse dagen",
-          "start": "2026-12-21T00:00:00+01:00",
-          "end": "2026-12-21T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/workshop-sieraden-of-porselein-diverse-dagen-4/",
-          "tags": [
-            "Kunst",
-            "Workshop",
-            "Vechtclub XL"
-          ]
-        },
-        {
           "id": "beton-kerst-film-marathon-frozen",
           "title": "Kerst Film Marathon | Frozen",
           "start": "2026-12-22T00:00:00+01:00",
@@ -2095,6 +1986,20 @@
           "location": "Beton-T, Atoomweg 100, Utrecht",
           "description": "",
           "url": "https://www.vechtclub.nl/agenda/kerst-film-marathon-frozen/",
+          "tags": [
+            "Film",
+            "Gratis",
+            "Kantine"
+          ]
+        },
+        {
+          "id": "beton-kerst-film-marathon-carol",
+          "title": "Kerst Film Marathon | Carol",
+          "start": "2026-12-23T00:00:00+01:00",
+          "end": "2026-12-23T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/kerst-film-marathon-carol/",
           "tags": [
             "Film",
             "Gratis",
@@ -2344,6 +2249,18 @@
           "tags": [
             "Hard house",
             "Trance"
+          ]
+        },
+        {
+          "id": "basis-utrecht-10001564-1801868400-1801893600",
+          "title": "BASIS/ BLNK/ JALO/ Maike Depas/ ROWIN",
+          "start": "2027-02-05T23:00:00+01:00",
+          "end": "2027-02-06T06:00:00+01:00",
+          "location": "BASIS, Oudegracht aan de Werf 97, Utrecht, 3511 AL, Netherlands",
+          "description": "//www.youtube.com/@basisclubutrecht",
+          "url": "https://clubbasis.nl/event/basis-blnk-jalo-maike-depas-rowin/",
+          "tags": [
+            "Hardtechno"
           ]
         },
         {
@@ -2691,36 +2608,6 @@
       "scene": "orkest",
       "feedUrl": "https://www.moviesinconcert.nl/index.php?page=concertlist&sorter=datum",
       "events": [
-        {
-          "id": "73173",
-          "title": "Disney in Concert - Wonderful Worlds",
-          "start": "2026-12-20T20:00:00.000Z",
-          "end": "2026-12-20T23:00:00.000Z",
-          "location": "Amsterdam, Netherlands",
-          "url": "https://www.moviesinconcert.nl/index.php?page=view&id=73173",
-          "description": "Disney in Concert returns to the Ziggo Dome on December 20, 2026 with a brand new, enchanting show: Wonderful Worlds! Immerse yourself in the magic of Disney this Christmas holiday.<BR><BR>Disney in Concert brings the legendary Disney movies to life. All hits from the rich Disney repertoire are sung",
-          "tags": []
-        },
-        {
-          "id": "77462",
-          "title": "Merry Christmas – with Maria Pedano",
-          "start": "2026-12-20T20:00:00.000Z",
-          "end": "2026-12-20T23:00:00.000Z",
-          "location": "Muiden, Netherlands",
-          "url": "https://www.moviesinconcert.nl/index.php?page=view&id=77462",
-          "description": "Celebrate Christmas with Ciconia in Latin American atmospheres: warm, exuberant and full of joie de vivre. No winter silence, but sultry evenings, rhythm and harmony singing. Feliz Navidad will transport you to a world of sunny melodies, colorful nativity scenes and festive traditions under a southe",
-          "tags": []
-        },
-        {
-          "id": "78356",
-          "title": "The Snowman & Flight to the North Pole",
-          "start": "2026-12-20T20:00:00.000Z",
-          "end": "2026-12-20T23:00:00.000Z",
-          "location": "Arnhem, Netherlands",
-          "url": "https://www.moviesinconcert.nl/index.php?page=view&id=78356",
-          "description": "The James Whale Orchestra (JWO) makes film screenings special by adding live music, with both their own compositions and well-known soundtracks. They are known for their immersive concerts that transform films into a unique total experience. <BR><BR>The orchestra presents two types of programs: mode",
-          "tags": []
-        },
         {
           "id": "76647",
           "title": "Wibi Soerjadi Christmas Gala",
@@ -3846,16 +3733,6 @@
           "location": "Muiderslot, Muiden",
           "description": "",
           "url": "https://muiderslot.nl/activiteit/kasteelclubs/",
-          "tags": []
-        },
-        {
-          "id": "muiderslot-optreden-kerstkoor-2026",
-          "title": "Optreden kerstkoor",
-          "start": "2026-12-20T10:00:00+01:00",
-          "end": "2026-12-20T18:00:00+01:00",
-          "location": "Muiderslot, Muiden",
-          "description": "",
-          "url": "https://muiderslot.nl/activiteit/optreden-kerstkoor/",
           "tags": []
         },
         {
@@ -5173,6 +5050,17 @@
       "scene": "buhurt",
       "feedUrl": "https://www.buhurtinternational.com/tournaments",
       "events": [
+        {
+          "id": "bi-torneio-medieval-de-pirescoxe-2027",
+          "title": "Torneio Medieval de Pirescoxe 2027",
+          "start": "2027-05-01T00:00:00+02:00",
+          "end": "2027-05-01T23:00:00+02:00",
+          "location": "Portugal",
+          "country": "Portugal",
+          "description": "Buhurt-toernooi in Portugal.",
+          "url": "https://www.buhurtinternational.com/tournament/torneio-medieval-de-pirescoxe-2027",
+          "tags": []
+        },
         {
           "id": "bi-king-kazimierz-cup-vi",
           "title": "King Kazimierz Cup VI 2027",

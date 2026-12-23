@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T12:29:07.775Z",
+  "updatedAt": "2026-12-23T12:03:12.187Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -85,6 +85,18 @@
           ]
         },
         {
+          "id": "19245",
+          "title": "I LOVE YOU BANDS FESTIVAL",
+          "start": "2027-01-11T18:30:00+01:00",
+          "end": "2027-01-11T23:30:00+01:00",
+          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
+          "description": "30 — Empty spot because Athena cancelled",
+          "url": "https://dbstudio.nl/event/hku-presents-i-love-you-bands-festival/",
+          "tags": [
+            "HKU"
+          ]
+        },
+        {
           "id": "18693",
           "title": "SLOW MASS (USA) + OUTLANDER (UK)",
           "start": "2027-01-13T20:00:00+01:00",
@@ -99,11 +111,11 @@
         },
         {
           "id": "19142",
-          "title": "CLASH VOORRONDE #1",
-          "start": "2027-01-14T19:30:00+01:00",
+          "title": "CLASH VOORRONDE #1 *Line-up bekend*",
+          "start": "2027-01-14T19:20:00+01:00",
           "end": "2027-01-14T23:30:00+01:00",
           "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
-          "description": "",
+          "description": "//www.instagram.com/jetlekband?gwpx=NXF0NG5renRlY2Jy",
           "url": "https://dbstudio.nl/event/clash-voorronde-1/",
           "tags": [
             "CLASH OF THE TITANS"
@@ -167,11 +179,11 @@
         },
         {
           "id": "19144",
-          "title": "CLASH VOORRONDE #2",
+          "title": "CLASH VOORRONDE #2 *Line-up bekend*",
           "start": "2027-01-21T19:30:00+01:00",
           "end": "2027-01-21T23:30:00+01:00",
           "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
-          "description": "",
+          "description": "//www.instagram.com/bitingstrangersband/",
           "url": "https://dbstudio.nl/event/clash-voorronde-2/",
           "tags": [
             "CLASH OF THE TITANS"
@@ -186,6 +198,19 @@
           "description": "overal brengen ze hun opzwepende mix van post-hardcoregeluiden naar een groeiende, toegewijde fanbase. Geïnspireerd door bands als Alexisonfire, Viva Belgrado en Orchid laten ze het zweet van het plafond druipen. \n \n  \n\n\n\n32 Elephants\n\n32elephants beweegt zich tussen emo en post-hardcore, waarbij…",
           "url": "https://dbstudio.nl/event/torn-from-oblivion-nothing-ends-quietly-aquelarre-32-elephants/",
           "tags": []
+        },
+        {
+          "id": "19251",
+          "title": "Donker Dansen - Shades of techno + De Housekamer",
+          "start": "2027-01-23T20:00:00+01:00",
+          "end": "2027-01-24T03:00:00+01:00",
+          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
+          "description": "Yes, op 23 januari gaat het weer gebeuren, Donker Dansen met twee area’s met de heerlijkste techno & house. No nonsense, Berlijnse vibes en vroeg pieken op de lekkerste muziek! Dit is alweer onze vijfde editie in januari en tot nu toe altijd uitverkocht. Scoor je tickets dus snel, want deze wil je…",
+          "url": "https://dbstudio.nl/event/donker-dansen-shades-of-techno-de-housekamer/",
+          "tags": [
+            "Dansavond",
+            "Techno"
+          ]
         },
         {
           "id": "18152",
@@ -385,33 +410,6 @@
             "Psychedelic",
             "spacerock"
           ]
-        },
-        {
-          "id": "18463",
-          "title": "THE LOVE BUZZ (IR)",
-          "start": "2027-02-24T20:00:00+01:00",
-          "end": "2027-02-24T23:00:00+01:00",
-          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
-          "description": "//www.youtube.com/watch?v=gX-Tk6be05Q",
-          "url": "https://dbstudio.nl/event/dbs-tivolivredenburg-present-the-love-buzz-ir/",
-          "tags": [
-            "Indie Rock",
-            "Pop Punk"
-          ]
-        },
-        {
-          "id": "18290",
-          "title": "LIONSTORM + Curselifter",
-          "start": "2027-02-26T20:00:00+01:00",
-          "end": "2027-02-26T23:00:00+01:00",
-          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
-          "description": "//www.youtube.com/watch?v=871noYRynIs&t=4s",
-          "url": "https://dbstudio.nl/event/18290/",
-          "tags": [
-            "Industrial",
-            "Queer",
-            "Queercore"
-          ]
         }
       ]
     },
@@ -423,6 +421,36 @@
       "scene": "utrecht",
       "feedUrl": "https://ekko.nl/wp-json/wp/v2/event",
       "events": [
+        {
+          "id": "32244",
+          "title": "Is This It? de Popquiz",
+          "start": "2027-01-31T15:30:00+01:00",
+          "end": "2027-01-31T18:00:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Deze editie is uitverkocht! Er zijn nog wel tickets voor de avondeditie . Terug in EKKO: ‘Is This It?’ de popquiz, gehost door DJ’s Mr &amp; Mevr Koot. Verwacht verrassende rondes in beeld én geluid. Altijd met een goede dosis humor en op z’n tijd een live-element. Geschikt voor zowel nieuwe…",
+          "url": "https://ekko.nl/event/is-this-it-de-popquiz-5-middag/",
+          "tags": []
+        },
+        {
+          "id": "32246",
+          "title": "Is This It? de Popquiz",
+          "start": "2027-01-31T19:30:00+01:00",
+          "end": "2027-01-31T22:00:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Er vindt ook een editie in de middag plaats, kijk hier voor meer informatie. Terug in EKKO: ‘Is This It?’ de popquiz, gehost door DJ’s Mr &amp; Mevr Koot. Verwacht verrassende rondes in beeld én geluid. Altijd met een goede dosis humor en op z’n tijd een live-element. Geschikt voor zowel nieuwe…",
+          "url": "https://ekko.nl/event/https-ekko-nl-event-is-this-it-de-popquiz-5-avond/",
+          "tags": []
+        },
+        {
+          "id": "32267",
+          "title": "Happy New Queer",
+          "start": "2026-12-31T23:59:00+01:00",
+          "end": "2027-01-01T05:00:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Let op: deze clubnacht begint om 00:30 (in de nacht van 31 december op 1 januari). De deuren openen ook om 00:30. Happy New Queer! We trappen het nieuwe jaar af met een gezonde dosis knaldrang: een nieuwjaarsnacht voor en door queers. Samen met de Utrechtse collectieven Queer in Wonderland en…",
+          "url": "https://ekko.nl/event/happy-new-queer-2027/",
+          "tags": []
+        },
         {
           "id": "32684",
           "title": "Diep In De Kroeg",
@@ -491,26 +519,6 @@
           "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
           "description": "De gezichten achter het Utrechtse collectief GET TO IT strijken neer in EKKO. Achter het collectief schuilt een jonge lichting makers die met hun events ruimte creëren voor verrassende sounds, aanstekelijke ritmes en nieuwe muzikale ontmoetingen. Tijdens deze all night takeover nemen ze EKKO over,…",
           "url": "https://ekko.nl/event/get-to-it-soundsystem-friends/",
-          "tags": []
-        },
-        {
-          "id": "32267",
-          "title": "Happy New Queer",
-          "start": "2026-12-31T23:59:00+01:00",
-          "end": "2027-01-01T05:00:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Let op: deze clubnacht begint om 00:30 (in de nacht van 31 december op 1 januari). De deuren openen ook om 00:30. Happy New Queer! We trappen het nieuwe jaar af met een gezonde dosis knaldrang: een nieuwjaarsnacht voor en door queers. Samen met de Utrechtse collectieven Queer in Wonderland en…",
-          "url": "https://ekko.nl/event/happy-new-queer-2027/",
-          "tags": []
-        },
-        {
-          "id": "32244",
-          "title": "Is This It? de Popquiz",
-          "start": "2027-01-31T15:30:00+01:00",
-          "end": "2027-01-31T18:00:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Er vindt ook een editie in de avond plaats, kijk hier voor meer informatie. Deze editie is uitverkocht! Er zijn nog wel tickets voor de avond editie . Terug in EKKO: ‘Is This It?’ de popquiz, gehost door DJ’s Mr &amp; Mevr Koot. Verwacht verrassende rondes in beeld én geluid. Altijd met een goede…",
-          "url": "https://ekko.nl/event/is-this-it-de-popquiz-5-middag/",
           "tags": []
         },
         {
@@ -761,16 +769,6 @@
           "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
           "description": "Het Weense collectief Takeshi’s Cashew mixt psychedelische funk, krautrock en wereldse grooves tot een dansbare trip. Na optredens op festivals als Eurosonic Noorderslag, Into The Great Wide Open, Wilde Weide en Footprints is de band terug met een nieuw album: Planet Odyssey 64. Daarop breiden ze…",
           "url": "https://ekko.nl/event/takeshis-cashew/",
-          "tags": []
-        },
-        {
-          "id": "32246",
-          "title": "Is This It? de Popquiz",
-          "start": "2027-01-31T19:30:00+01:00",
-          "end": "2027-01-31T22:00:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Er vindt ook een editie in de middag plaats, kijk hier voor meer informatie. Terug in EKKO: ‘Is This It?’ de popquiz, gehost door DJ’s Mr &amp; Mevr Koot. Verwacht verrassende rondes in beeld én geluid. Altijd met een goede dosis humor en op z’n tijd een live-element. Geschikt voor zowel nieuwe…",
-          "url": "https://ekko.nl/event/https-ekko-nl-event-is-this-it-de-popquiz-5-avond/",
           "tags": []
         },
         {
@@ -1492,6 +1490,16 @@
           "description": "16+ Clubnacht",
           "url": "https://dehelling.nl/agenda/uuunight-22-10-2027/",
           "tags": []
+        },
+        {
+          "id": "helling-icons-of-wave-i-found-the-cure-1984-mistress-of-jersey-11-12-2027",
+          "title": "Icons Of Wave – I Found The Cure + 1984 + Mistress Of Jersey",
+          "start": "2027-12-11T19:45:00+01:00",
+          "end": "2027-12-11T23:45:00+01:00",
+          "location": "De Helling, Helling 7, Utrecht",
+          "description": "Een driedubbele ode aan de beste bands uit de jaren tachtig",
+          "url": "https://dehelling.nl/agenda/icons-of-wave-i-found-the-cure-1984-mistress-of-jersey-11-12-2027/",
+          "tags": []
         }
       ]
     },
@@ -1513,16 +1521,6 @@
       "scene": "utrecht",
       "feedUrl": "https://www.podiuminfo.nl/podium/3071/concerten/TivoliVredenburg/Utrecht/",
       "events": [
-        {
-          "id": "505282",
-          "title": "Rabo Open Winter Stage",
-          "start": "2026-12-22T14:00:00+01:00",
-          "end": "2026-12-22T16:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Op deze dag van Rabo Open Winter Stage staan verschillende artiesten en bands op het programma. Kayleigh Cynthia brengt country, Maa Natura combineert alternative R&B en neo-soul en Paulowna maakt verhalende popsongs. Ook spelen singer-songwriter Tori Connell en DJ Jan de Kruif. Later volgen Duygu…",
-          "url": "https://www.podiuminfo.nl/concert/505282/Rabo-Open-Winter-Stage/TivoliVredenburg/",
-          "tags": []
-        },
         {
           "id": "505283",
           "title": "Rabo Open Winter Stage",
@@ -1683,7 +1681,8 @@
           "url": "https://www.podiuminfo.nl/concert/459667/Het-Zesde-Metaal-Even-Tussen-Ons/TivoliVredenburg/",
           "tags": []
         }
-      ]
+      ],
+      "broken": true
     },
     {
       "id": "gietijzer",
@@ -1723,22 +1722,22 @@
           "tags": []
         },
         {
-          "id": "616713",
-          "title": "Lasers & Feelings - Beginner Friendly Sci-fi Roleplaying",
-          "start": "2026-12-23T19:00:00+01:00",
-          "end": "2026-12-23T22:00:00+01:00",
-          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
-          "description": "Lasers &amp; Feelings - Beginner Friendly Sci-fi Roleplaying Wed 23/12 7-10pm at Subcultures @Silver Heron Studios English, Lasers and Feelings Written by John Harper You are the crew of the interstellar scout ship Raptor. Your mission is to explore uncharted regions of space, deal with aliens both…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
-        {
           "id": "616019",
           "title": "Murder of Crows [playtest - beginner friendly] - Murder at redtail Manor",
           "start": "2026-12-23T19:00:00+01:00",
           "end": "2026-12-23T22:00:00+01:00",
           "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
           "description": "Murder of Crows [playtest - beginner friendly] - Murder at redtail Manor Wed 23/12 7-10pm at Subcultures @Silver Heron Studios English, Indie RPG Written by Maya Saveliev &amp;amp;amp; Michael E. Weil A murder investigation TTRPG Play as agents of the Crow Anticrime Wing (C.A.W) as they try to…",
+          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
+          "tags": []
+        },
+        {
+          "id": "616922",
+          "title": "(Beginner friendly) PFS2 Quest: Student Exchange",
+          "start": "2026-12-23T19:00:00+01:00",
+          "end": "2026-12-23T22:00:00+01:00",
+          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
+          "description": "(Beginner friendly) PFS2 Quest: Student Exchange Wed 23/12 7-10pm at Subcultures @Silver Heron Studios English, Pathfinder Roleplaying Game (2nd Edition), Pathfinder Society (2nd edition), Repeatable, All Ages Character levels 1-4 The PCs have been placed in a sort of exchange program, wherein the…",
           "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
           "tags": []
         },
@@ -1801,32 +1800,7 @@
       "icon": "🃏",
       "scene": "games",
       "feedUrl": "https://www.lab-monkey.nl/wp-json/tribe/events/v1/events",
-      "events": [
-        {
-          "id": "lab-monkey-24086",
-          "title": "Commander Tuesday",
-          "start": "2026-12-22T18:00:00+01:00",
-          "end": "2026-12-22T22:00:00+01:00",
-          "location": "t Lab, Utrecht",
-          "description": "Elke week kan je bij &#8216;T Lab in Utrecht terecht voor een Booster Draft van de nieuwste Magic the Gathering set. We beginnen stipt om 19:00, dus wees op tijd! Boosterprijzen worden toegekend op basis van je succes op het toernooi. Draft Deelnamekosten: €27,50 We spelen 3 rondes Swiss (je kunt…",
-          "url": "https://www.lab-monkey.nl/event_new/commander-tuesday-257/",
-          "tags": [
-            "Commander"
-          ]
-        },
-        {
-          "id": "lab-monkey-11402",
-          "title": "Ladies Knight",
-          "start": "2026-12-22T19:00:00+01:00",
-          "end": "2026-12-22T23:00:00+01:00",
-          "location": "t Lab, Utrecht",
-          "description": "Zin om Magic te spelen met andere vrouwen+? Voelt het weleens intimiderend of wat ongemakkelijk om de enige niet-man aan tafel te zijn? Kom dan naar Ladies Knight! We spelen allerlei formaten, zoals limited (Draft/Sealed), Commander en Jumpstart. Geen idee hoe het moet? Maakt niks uit, we leren het…",
-          "url": "https://www.lab-monkey.nl/event_new/ladiesknight-2023/",
-          "tags": [
-            "Ladies'(K)night"
-          ]
-        }
-      ]
+      "events": []
     },
     {
       "id": "casual-carnage",
@@ -2003,20 +1977,6 @@
       "feedUrl": "https://www.vechtclub.nl/beton-t/agenda",
       "events": [
         {
-          "id": "beton-kerst-film-marathon-carol",
-          "title": "Kerst Film Marathon | Carol",
-          "start": "2026-12-23T00:00:00+01:00",
-          "end": "2026-12-23T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/kerst-film-marathon-carol/",
-          "tags": [
-            "Film",
-            "Gratis",
-            "Kantine"
-          ]
-        },
-        {
           "id": "beton-kerst-film-marathon-the-holiday",
           "title": "Kerst Film Marathon | The Holiday",
           "start": "2026-12-24T00:00:00+01:00",
@@ -2113,6 +2073,20 @@
             "Workshop",
             "Vechtclub XL"
           ]
+        },
+        {
+          "id": "beton-naailes-bij-neeltje-diverse-dagen-31",
+          "title": "Naailes bij Neeltje – diverse dagen",
+          "start": "2026-12-28T00:00:00+01:00",
+          "end": "2026-12-28T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/naailes-bij-neeltje-diverse-dagen-31/",
+          "tags": [
+            "Fashion",
+            "Workshop",
+            "Vechtclub Keiland"
+          ]
         }
       ]
     },
@@ -2124,6 +2098,36 @@
       "scene": "utrecht",
       "feedUrl": "https://acu.nl/events/feed/",
       "events": [
+        {
+          "id": "acu-20270116-diy-workshop",
+          "title": "DIY Workshop",
+          "start": "2027-01-16T00:00:00+01:00",
+          "end": "2027-01-16T00:00:00+01:00",
+          "location": "ACU, Voorstraat 71, Utrecht",
+          "description": "January 16th. DIY workshop for all!. DIY stands for Do It Yourself. It is both a protest and a ritual. Making your own stuff is an act of rebellion against capitalism’s mass production. It makes you realize you’re capable of making a lot of cool things on your own, independently, often with items…",
+          "url": "https://acu.nl/events/20270116/diy-workshop",
+          "tags": []
+        },
+        {
+          "id": "acu-20270129-heavy-jam-session",
+          "title": "Heavy Jam session",
+          "start": "2027-01-29T00:00:00+01:00",
+          "end": "2027-01-29T00:00:00+01:00",
+          "location": "ACU, Voorstraat 71, Utrecht",
+          "description": "January 29th. Heavy jam Session at Acu!. ACU Heavy Jam Session Ready to turn up the volume? Join us at ACU for a night of heavy riffs, loud amps and raw energy! The Heavy Jam Session is an open space for musicians to come together, plug in and make some noise. Whether you’re into punk,...",
+          "url": "https://acu.nl/events/20270129/heavy-jam-session",
+          "tags": []
+        },
+        {
+          "id": "acu-20270102-post-new-year-hangover-bar-night",
+          "title": "post new year recovery bar night",
+          "start": "2027-01-02T00:00:00+01:00",
+          "end": "2027-01-02T00:00:00+01:00",
+          "location": "ACU, Voorstraat 71, Utrecht",
+          "description": "January 2nd. with DJ Dead Cops (2000s mashups and more). Heya, we are gonna open our bar for the first time in 2027 to listen to some music and do some silly dancing. No venue, no fancy lights, no entrance fees, just friends in a small bar and DJ Dead Cops playing 2000s mashups. Air...",
+          "url": "https://acu.nl/events/20270102/post-new-year-hangover-bar-night",
+          "tags": []
+        },
         {
           "id": "acu-20270220-dionysus-11",
           "title": "Dionysus",
@@ -2162,46 +2166,6 @@
           "location": "ACU, Voorstraat 71, Utrecht",
           "description": "October 19th. For all your EECtronic experiments. This is an 18+ no AI event. Buildup starts at 19:00. The bar is open at: 19:00 We start playing around 20:00 – 20:30 FREE ENTRANCE. What to bring? Any electronic experiment that you would like to show to the community. All genres are welcome as long…",
           "url": "https://acu.nl/events/20271019/eectronic-open-stage-28",
-          "tags": []
-        },
-        {
-          "id": "acu-20270817-eectronic-open-stage-27",
-          "title": "EECtronic open stage",
-          "start": "2027-08-17T00:00:00+02:00",
-          "end": "2027-08-17T00:00:00+02:00",
-          "location": "ACU, Voorstraat 71, Utrecht",
-          "description": "August 17th. For all your EECtronic experiments. This is an 18+ no AI event. Buildup starts at 19:00. The bar is open at: 19:00 We start playing around 20:00 – 20:30 FREE ENTRANCE. What to bring? Any electronic experiment that you would like to show to the community. All genres are welcome as long…",
-          "url": "https://acu.nl/events/20270817/eectronic-open-stage-27",
-          "tags": []
-        },
-        {
-          "id": "acu-20270615-eectronic-open-stage-26",
-          "title": "EECtronic open stage",
-          "start": "2027-06-15T00:00:00+02:00",
-          "end": "2027-06-15T00:00:00+02:00",
-          "location": "ACU, Voorstraat 71, Utrecht",
-          "description": "June 15th. For all your EECtronic experiments. This is an 18+ no AI event. Buildup starts at 19:00. The bar is open at: 19:00 We start playing around 20:00 – 20:30 FREE ENTRANCE. What to bring? Any electronic experiment that you would like to show to the community. All genres are welcome as long…",
-          "url": "https://acu.nl/events/20270615/eectronic-open-stage-26",
-          "tags": []
-        },
-        {
-          "id": "acu-20270420-eectronic-open-stage-25",
-          "title": "EECtronic open stage",
-          "start": "2027-04-20T00:00:00+02:00",
-          "end": "2027-04-20T00:00:00+02:00",
-          "location": "ACU, Voorstraat 71, Utrecht",
-          "description": "April 20th. For all your EECtronic experiments. This is an 18+ no AI event. Buildup starts at 19:00. The bar is open at: 19:00 We start playing around 20:00 – 20:30 FREE ENTRANCE. What to bring? Any electronic experiment that you would like to show to the community. All genres are welcome as long…",
-          "url": "https://acu.nl/events/20270420/eectronic-open-stage-25",
-          "tags": []
-        },
-        {
-          "id": "acu-20270124-deftera-band-ft-consensual-peggy",
-          "title": "Deftera Band",
-          "start": "2027-01-24T00:00:00+01:00",
-          "end": "2027-01-24T00:00:00+01:00",
-          "location": "ACU, Voorstraat 71, Utrecht",
-          "description": "January 24th. ft. Consensual Peggy. Consensual Peggy Local riot grrrl punkband, who aren’t averse to hysteria. Unpredictable, loud and fantastically ferocious. Born out of anger and disbelief against patriarchal society. From a fearful toddler to a brave adolescent; Consensual Peggy grew up to be…",
-          "url": "https://acu.nl/events/20270124/deftera-band-ft-consensual-peggy",
           "tags": []
         }
       ]
@@ -2632,10 +2596,10 @@
         {
           "id": "sneeuwbal-winterfestival",
           "title": "Sneeuwbal Winterfestival",
-          "start": "2027-02-12T14:00:00+00:00",
-          "end": "2027-02-12T14:00:00+00:00",
+          "start": "2027-02-13T14:00:00+00:00",
+          "end": "2027-02-13T14:00:00+00:00",
           "location": "Fort Vechten, Utrecht",
-          "description": "Hou jij niet van een winterstop? En ben jij klaar om te feesten? Dan is Sneeuwbal Winterfestival echt een feest voor jou. Check hier alle info.",
+          "description": "Hou jij niet van een winterstop, en klaar om te feesten? Dan is Sneeuwbal Winterfestival echt een feest voor jou. Check hier alle info.",
           "url": "https://festivalfans.nl/event/sneeuwbal-winterfestival/",
           "tags": []
         },
@@ -3756,7 +3720,7 @@
           "start": "2027-02-26T12:00:00+01:00",
           "end": "2027-02-28T23:00:00+01:00",
           "location": "Hoorn, Hoorn, North Holland",
-          "description": "The Wurst of Times is a small 15 person A&S event focusing on butchery, preservation and sausage making skills, with hands on training from a professional butcher.",
+          "description": "The Wurst of Times is a small 15 person A&S event focusing on butchery, preservation and sausage making skills, with hands on training from a professional butcher. Event is now full 🥩!",
           "url": "https://polderslot.info/agenda/#/polderslot/26-feb-2027/the-wurst-of-times-cut-and-cure",
           "tags": []
         },
@@ -5313,17 +5277,6 @@
           "country": "Germany",
           "description": "Buhurt-toernooi in Germany.",
           "url": "https://www.buhurtinternational.com/tournament/st.-georgen-cup-2.0",
-          "tags": []
-        },
-        {
-          "id": "bi-drei-königs-triathlon",
-          "title": "Drei Königs Triathlon 2027",
-          "start": "2027-01-09T00:00:00+01:00",
-          "end": "2027-01-09T23:00:00+01:00",
-          "location": "Germany",
-          "country": "Germany",
-          "description": "Buhurt-toernooi in Germany.",
-          "url": "https://www.buhurtinternational.com/tournament/drei-königs-triathlon",
           "tags": []
         }
       ]

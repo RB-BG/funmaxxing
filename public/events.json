@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:03:12.187Z",
+  "updatedAt": "2026-12-24T12:12:20.427Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -148,7 +148,7 @@
         },
         {
           "id": "18843",
-          "title": "The Wrong Reasons album release + PJM BOND",
+          "title": "The Wrong Reasons album release + PJM BOND & DJ Hans Vrijmoed",
           "start": "2027-01-17T16:00:00+01:00",
           "end": "2027-01-17T19:00:00+01:00",
           "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
@@ -422,6 +422,26 @@
       "feedUrl": "https://ekko.nl/wp-json/wp/v2/event",
       "events": [
         {
+          "id": "33047",
+          "title": "DOTS",
+          "start": "2027-02-06T23:30:00+01:00",
+          "end": "2027-02-07T04:00:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "DOTS is niet zomaar een clubnacht. Het is een explosie van beats, een samensmelting van genres, een trip zonder grenzen met vrouwen op de voorgrond. Global club, bass, UK garage en alles ertussen lopen vlekkeloos in elkaar over en zorgen voor een verbindende flow op de dansvloer. DOTS is een space…",
+          "url": "https://ekko.nl/event/dots-feb-2027/",
+          "tags": []
+        },
+        {
+          "id": "32267",
+          "title": "Happy New Queer",
+          "start": "2026-12-31T23:59:00+01:00",
+          "end": "2027-01-01T05:00:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Let op: deze clubnacht begint om 00:30 (in de nacht van 31 december op 1 januari). De deuren openen ook om 00:30. Happy New Queer! We trappen het nieuwe jaar af met een gezonde dosis knaldrang: een nieuwjaarsnacht voor en door queers. Samen met de Utrechtse collectieven Queer in Wonderland en…",
+          "url": "https://ekko.nl/event/happy-new-queer-2027/",
+          "tags": []
+        },
+        {
           "id": "32244",
           "title": "Is This It? de Popquiz",
           "start": "2027-01-31T15:30:00+01:00",
@@ -439,16 +459,6 @@
           "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
           "description": "Er vindt ook een editie in de middag plaats, kijk hier voor meer informatie. Terug in EKKO: ‘Is This It?’ de popquiz, gehost door DJ’s Mr &amp; Mevr Koot. Verwacht verrassende rondes in beeld én geluid. Altijd met een goede dosis humor en op z’n tijd een live-element. Geschikt voor zowel nieuwe…",
           "url": "https://ekko.nl/event/https-ekko-nl-event-is-this-it-de-popquiz-5-avond/",
-          "tags": []
-        },
-        {
-          "id": "32267",
-          "title": "Happy New Queer",
-          "start": "2026-12-31T23:59:00+01:00",
-          "end": "2027-01-01T05:00:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Let op: deze clubnacht begint om 00:30 (in de nacht van 31 december op 1 januari). De deuren openen ook om 00:30. Happy New Queer! We trappen het nieuwe jaar af met een gezonde dosis knaldrang: een nieuwjaarsnacht voor en door queers. Samen met de Utrechtse collectieven Queer in Wonderland en…",
-          "url": "https://ekko.nl/event/happy-new-queer-2027/",
           "tags": []
         },
         {
@@ -901,16 +911,6 @@
       "scene": "utrecht",
       "feedUrl": "https://dehelling.nl/agenda",
       "events": [
-        {
-          "id": "helling-uuunight-23-12-2026",
-          "title": "UUUNIGHT",
-          "start": "2026-12-23T22:00:00+01:00",
-          "end": "2026-12-24T02:00:00+01:00",
-          "location": "De Helling, Helling 7, Utrecht",
-          "description": "16+ Clubnacht",
-          "url": "https://dehelling.nl/agenda/uuunight-23-12-2026/",
-          "tags": []
-        },
         {
           "id": "helling-80s-verantwoord-kerstspecial-26-12-2026",
           "title": "80s Verantwoord Kerstspecial",
@@ -1522,36 +1522,6 @@
       "feedUrl": "https://www.podiuminfo.nl/podium/3071/concerten/TivoliVredenburg/Utrecht/",
       "events": [
         {
-          "id": "505283",
-          "title": "Rabo Open Winter Stage",
-          "start": "2026-12-23T14:00:00+01:00",
-          "end": "2026-12-23T16:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Rabo Open Winter Stage brengt deze dag een gevarieerde reeks liveoptredens. Loose Strings maakt met gitaar, saxofoon, beatbox en zang complete tracks via een live loopstation. Verder staan onder meer singer-songwriter Carlyn Elza, John Carrie en The Niels Bonten Trio op het programma. Chloé Lunar…",
-          "url": "https://www.podiuminfo.nl/concert/505283/Rabo-Open-Winter-Stage/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "449578",
-          "title": "Clean Pete's Kerstshow",
-          "start": "2026-12-23T20:00:00+01:00",
-          "end": "2026-12-23T22:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Clean Pete’s Kerstshow komt in 2026 terug! Zussen Loes en Renée Wijnhoven, a.k.a. Clean Pete, zullen hun diepe liefde voor kerst en kerstmuziek vieren in een uitbundig kerstspektakel vol gastartiesten uit alle muzikale genres.",
-          "url": "https://www.podiuminfo.nl/concert/449578/Clean-Petes-Kerstshow/TivoliVredenburg/",
-          "tags": []
-        },
-        {
-          "id": "449763",
-          "title": "Dennis van Aarssen Kerstshow",
-          "start": "2026-12-23T20:30:00+01:00",
-          "end": "2026-12-23T22:30:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Kerstshow van de Nederlandse Frank Sinatra met de DvA Bigband - Dennis van Aarssen en zijn bigband laten de feestdagen op 23 december 2026 op onvergetelijke wijze beginnen. Bereid je voor op een avond vol kerstmuziek die je gelijk in de kerstsfeer brengt. Samen met de DvA Bigband speelt hij de…",
-          "url": "https://www.podiuminfo.nl/concert/449763/Dennis-van-Aarssen-Kerstshow/TivoliVredenburg/",
-          "tags": []
-        },
-        {
           "id": "489761",
           "title": "Discozwemmen",
           "start": "2026-12-24T23:00:00+01:00",
@@ -1672,6 +1642,16 @@
           "tags": []
         },
         {
+          "id": "508682",
+          "title": "ULTRAJAZZ x TivoliVredenburg",
+          "start": "2027-01-07T21:00:00+01:00",
+          "end": "2027-01-07T23:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "ULTRAJAZZ organiseert op donderdagavonden op Rabo Open Stage jazzjamsessies rond talentontwikkeling en muzikale ontmoeting. Kika Sprangers en Bob Roos organiseren de sessies om de week. Elke bijeenkomst begint met een openingsset van een uur, waarbij de host musici uitnodigt om een ode te brengen…",
+          "url": "https://www.podiuminfo.nl/concert/508682/ULTRAJAZZ-x-TivoliVredenburg/TivoliVredenburg/",
+          "tags": []
+        },
+        {
           "id": "459667",
           "title": "Het Zesde Metaal - Even Tussen Ons",
           "start": "2027-01-08T20:30:00+01:00",
@@ -1680,9 +1660,28 @@
           "description": "De Vlaamse band Het Zesde Metaal, bekend van klassiekers als Ploegsteert en albums zoals Nie Voe Kinders en Het Langste Jaar, komt in het voorjaar van 2027 naar Nederland. Frontman Wannes Cappelle en cellist Frans Grapperhaus presenteren de intieme show 'Even tussen ons'. Dit duo-optreden brengt…",
           "url": "https://www.podiuminfo.nl/concert/459667/Het-Zesde-Metaal-Even-Tussen-Ons/TivoliVredenburg/",
           "tags": []
+        },
+        {
+          "id": "471863",
+          "title": "Pim Muda en Sabine Krol - Laat Me",
+          "start": "2027-01-08T20:30:00+01:00",
+          "end": "2027-01-08T22:30:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "In de voorstelling 'Laat Me' brengen Pim Muda en Sabine Krol een intens en meeslepend eerbetoon aan Ramses Shaffy en Liesbeth List. Het duo vertolkt het repertoire dat het Nederlandse chanson zijn ziel gaf, met nummers die raken en vastgrijpen. Pim Muda zingt Shaffy’s werk, waarbij hij diens rauwe,…",
+          "url": "https://www.podiuminfo.nl/concert/471863/Pim-Muda-en-Sabine-Krol-Laat-Me/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "450410",
+          "title": "Rufus Wainwright & Metropole Orkest - Wainwright Does Weill",
+          "start": "2027-01-09T20:15:00+01:00",
+          "end": "2027-01-09T22:15:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "De veelzijdige Canadees-Amerikaanse singer-songwriter Rufus Wainwright brengt samen met het Metropole Orkest (onder leiding van Chris Walden) een eerbetoon aan de legendarische componist Kurt Weill. Deze tour vormt een vervolg op Wainwrights nieuwe album I’m A Stranger Here Myself – Wainwright Does…",
+          "url": "https://www.podiuminfo.nl/concert/450410/Rufus-Wainwright-Metropole-Orkest-Wainwright-Does-Weill/TivoliVredenburg/",
+          "tags": []
         }
-      ],
-      "broken": true
+      ]
     },
     {
       "id": "gietijzer",
@@ -1701,66 +1700,6 @@
       "scene": "games",
       "feedUrl": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
       "events": [
-        {
-          "id": "616530",
-          "title": "D&D 5.5e Phandelver: Thralls of Eternality",
-          "start": "2026-12-23T19:00:00+01:00",
-          "end": "2026-12-23T22:00:00+01:00",
-          "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
-          "description": "D&amp;D 5.5e Phandelver: Thralls of Eternality Wed 23/12 7-10pm at Subcultures @De Bierkantine English, Dungeons &amp; Dragons 5th Edition, D&amp;D Adventurers League, Forgotten Realms Campaign Character levels 1-16 Written by Wizards of the Coast A quintessential dungeoneering adventure for…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
-        {
-          "id": "616806",
-          "title": "Incarnis",
-          "start": "2026-12-23T19:00:00+01:00",
-          "end": "2026-12-23T22:00:00+01:00",
-          "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
-          "description": "Incarnis Wed 23/12 7-10pm at Subcultures @De Bierkantine English, Indie RPG Written by Peter Elroy Incarnis is a tabletop roleplaying game about a pantheon of gods who are all about interfering with each other's lives and with the world they created. Think of Disney's Hercules, Terry Pratchett's…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
-        {
-          "id": "616019",
-          "title": "Murder of Crows [playtest - beginner friendly] - Murder at redtail Manor",
-          "start": "2026-12-23T19:00:00+01:00",
-          "end": "2026-12-23T22:00:00+01:00",
-          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
-          "description": "Murder of Crows [playtest - beginner friendly] - Murder at redtail Manor Wed 23/12 7-10pm at Subcultures @Silver Heron Studios English, Indie RPG Written by Maya Saveliev &amp;amp;amp; Michael E. Weil A murder investigation TTRPG Play as agents of the Crow Anticrime Wing (C.A.W) as they try to…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
-        {
-          "id": "616922",
-          "title": "(Beginner friendly) PFS2 Quest: Student Exchange",
-          "start": "2026-12-23T19:00:00+01:00",
-          "end": "2026-12-23T22:00:00+01:00",
-          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
-          "description": "(Beginner friendly) PFS2 Quest: Student Exchange Wed 23/12 7-10pm at Subcultures @Silver Heron Studios English, Pathfinder Roleplaying Game (2nd Edition), Pathfinder Society (2nd edition), Repeatable, All Ages Character levels 1-4 The PCs have been placed in a sort of exchange program, wherein the…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
-        {
-          "id": "614434",
-          "title": "Campagne: De Mist van Aelendyn",
-          "start": "2026-12-23T19:00:00+01:00",
-          "end": "2026-12-23T22:00:00+01:00",
-          "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
-          "description": "Campagne: De Mist van Aelendyn Wed 23/12 7-10pm at Subcultures @De Bierkantine Dutch; Flemish, Indie RPG Written by Reinier van Eck We spelen in de wereld van Ysailon en met rollenspelsysteem Tactique. Wereld en systeem zijn in de jaren '90 ontworpen door een groep gedreven spelers en door de tijd…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
-        {
-          "id": "616581",
-          "title": "🕯️Wanderhome - Candlefeast in the cidery🕯️ (beginner friendly; homemade cookies welcome!!!)",
-          "start": "2026-12-23T19:00:00+01:00",
-          "end": "2026-12-23T22:00:00+01:00",
-          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
-          "description": "🕯️Wanderhome - Candlefeast in the cidery🕯️ (beginner friendly; homemade cookies welcome!!!) Wed 23/12 7-10pm at Subcultures @Silver Heron Studios English, Wanderhome Written by Jay Dragon Wanderhome is a pastoral fantasy role-playing game about traveling animal-folk, the world they inhabit, and…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
         {
           "id": "616546",
           "title": "The Sunken Lair, a 4th Level One Shot for Dungeons & Dragons 5th Edition (2014)",
@@ -1977,20 +1916,6 @@
       "feedUrl": "https://www.vechtclub.nl/beton-t/agenda",
       "events": [
         {
-          "id": "beton-kerst-film-marathon-the-holiday",
-          "title": "Kerst Film Marathon | The Holiday",
-          "start": "2026-12-24T00:00:00+01:00",
-          "end": "2026-12-24T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/kerst-film-marathon-the-holiday/",
-          "tags": [
-            "Film",
-            "Gratis",
-            "Kantine"
-          ]
-        },
-        {
           "id": "beton-kerst-film-marathon-home-alone",
           "title": "Kerst Film Marathon | Home Alone",
           "start": "2026-12-25T00:00:00+01:00",
@@ -2099,13 +2024,13 @@
       "feedUrl": "https://acu.nl/events/feed/",
       "events": [
         {
-          "id": "acu-20270116-diy-workshop",
-          "title": "DIY Workshop",
-          "start": "2027-01-16T00:00:00+01:00",
-          "end": "2027-01-16T00:00:00+01:00",
+          "id": "acu-20270128-voku-for-polish-prisoner",
+          "title": "Voku for Polish prisoner",
+          "start": "2027-01-28T00:00:00+01:00",
+          "end": "2027-01-28T00:00:00+01:00",
           "location": "ACU, Voorstraat 71, Utrecht",
-          "description": "January 16th. DIY workshop for all!. DIY stands for Do It Yourself. It is both a protest and a ritual. Making your own stuff is an act of rebellion against capitalism’s mass production. It makes you realize you’re capable of making a lot of cool things on your own, independently, often with items…",
-          "url": "https://acu.nl/events/20270116/diy-workshop",
+          "description": "January 28th. Support political prisoners!. When the state doesn’t protect us, I will defend my countrymen! We are setting up this fundraiser for our friend – musician, social activist – Kuba, better known as the Street Professor. In 2020, Kuba was sentenced to community service for activities…",
+          "url": "https://acu.nl/events/20270128/voku-for-polish-prisoner",
           "tags": []
         },
         {
@@ -5134,17 +5059,6 @@
           "country": "Portugal",
           "description": "Buhurt-toernooi in Portugal.",
           "url": "https://www.buhurtinternational.com/tournament/torneio-medieval-de-pirescoxe-2027",
-          "tags": []
-        },
-        {
-          "id": "bi-king-kazimierz-cup-vi",
-          "title": "King Kazimierz Cup VI 2027",
-          "start": "2027-08-14T00:00:00+02:00",
-          "end": "2027-08-14T23:00:00+02:00",
-          "location": "Poland",
-          "country": "Poland",
-          "description": "Buhurt-toernooi in Poland.",
-          "url": "https://www.buhurtinternational.com/tournament/king-kazimierz-cup-vi",
           "tags": []
         },
         {

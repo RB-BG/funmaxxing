@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T12:12:20.427Z",
+  "updatedAt": "2026-12-25T11:59:38.070Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -127,7 +127,7 @@
           "start": "2027-01-15T19:30:00+01:00",
           "end": "2027-01-15T23:00:00+01:00",
           "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
-          "description": "00u show MOLOKAI \nEasy to hide – eerste single\n \nEmilia – tweede single\n \nIG MOLOKAI",
+          "description": "00u show MOLOKAI \nEasy to hide – eerste single\n \nEmilia – tweede single\n \nIG MOLOKAI \nVoorprogramma \nHOLLY-ANN is het alter ego van de 26-jarige Brits-Nederlandse Holly Hergelink uit Den Haag. Waar Holly een people-pleaser is, is HOLLY-ANN stout, mysterieus en compromisloos. \nMet een sound tussen…",
           "url": "https://dbstudio.nl/event/molokai-debut-ep-release-show/",
           "tags": [
             "Heavy Rock"
@@ -719,16 +719,6 @@
           "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
           "description": "Met haar poppy indiefolk en eerlijke songwriting weet de Schotse singer-songwriter Katie Gregson-MacLeod persoonlijke verhalen te vertalen naar nummers die blijven hangen. Haar muziek beweegt tussen intieme folk, catchy popmelodieën en melancholische teksten, waarin ze naar eigen zeggen invloeden…",
           "url": "https://ekko.nl/event/katie-gregson-macleod/",
-          "tags": []
-        },
-        {
-          "id": "32589",
-          "title": "karaEKKO: Kersteditie",
-          "start": "2026-12-24T23:30:00+01:00",
-          "end": "2026-12-25T03:00:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "U vraagt, wij draaien. Op 24 december brengt karaEKKO karaoke naar, jawel, EKKO. En deze keer helemaal in kerstsferen! Bring out your inner Mariah Carey, want IT’S TIIIIIIME. Of je nou alle hoge noten van All I Want for Christmas Is You eruit knalt, je High School Musical-fantasie wil uitleven of…",
-          "url": "https://ekko.nl/event/karaekko-kerst-2026/",
           "tags": []
         },
         {
@@ -1522,16 +1512,6 @@
       "feedUrl": "https://www.podiuminfo.nl/podium/3071/concerten/TivoliVredenburg/Utrecht/",
       "events": [
         {
-          "id": "489761",
-          "title": "Discozwemmen",
-          "start": "2026-12-24T23:00:00+01:00",
-          "end": "2026-12-25T01:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Discozwemmen is het maandelijkse studentenfeest in Utrecht, waar bezoekers worden uitgenodigd om zich onder te dompelen in een avond vol diverse muziekstijlen. Dit evenement transformeert TivoliVredenburg's Ronda zaal in een dynamische dansvloer waar pop, dance en hiphop naadloos in elkaar…",
-          "url": "https://www.podiuminfo.nl/concert/489761/Discozwemmen/TivoliVredenburg/",
-          "tags": []
-        },
-        {
           "id": "495833",
           "title": "Y2Kerst",
           "start": "2026-12-26T22:00:00+01:00",
@@ -1680,6 +1660,16 @@
           "description": "De veelzijdige Canadees-Amerikaanse singer-songwriter Rufus Wainwright brengt samen met het Metropole Orkest (onder leiding van Chris Walden) een eerbetoon aan de legendarische componist Kurt Weill. Deze tour vormt een vervolg op Wainwrights nieuwe album I’m A Stranger Here Myself – Wainwright Does…",
           "url": "https://www.podiuminfo.nl/concert/450410/Rufus-Wainwright-Metropole-Orkest-Wainwright-Does-Weill/TivoliVredenburg/",
           "tags": []
+        },
+        {
+          "id": "495367",
+          "title": "Ghosttown - The Forest of Fear",
+          "start": "2027-01-09T22:00:00+01:00",
+          "end": "2027-01-10T00:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Ghosttown keert terug naar TivoliVredenburg voor een nieuwe editie op 9 januari. Bezoekers worden uitgenodigd The Forest of Fear te betreden voor een unieke Ghosttown-ervaring. Het evenement zal plaatsvinden in meerdere zalen van TivoliVredenburg, waar de focus ligt op een sfeervolle en meeslepende…",
+          "url": "https://www.podiuminfo.nl/concert/495367/Ghosttown-The-Forest-of-Fear/TivoliVredenburg/",
+          "tags": []
         }
       ]
     },
@@ -1727,6 +1717,16 @@
           "end": "2026-12-30T22:00:00+01:00",
           "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
           "description": "Campagne: Golven in Oevervoorde Wed 30/12 7-10pm at Subcultures @De Bierkantine Dutch; Flemish, Indie RPG Written by Reinier van Eck We spelen in de wereld van Ysailon en met rollenspelsysteem Tactique. Wereld en systeem zijn in de jaren '90 ontworpen door een groep gedreven spelers en door de tijd…",
+          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
+          "tags": []
+        },
+        {
+          "id": "617123",
+          "title": "Dungeons & Dragons 5.5e Eberron Campaign, Session 0",
+          "start": "2027-01-13T19:00:00+01:00",
+          "end": "2027-01-13T23:00:00+01:00",
+          "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
+          "description": "Dungeons &amp; Dragons 5.5e Eberron Campaign, Session 0 Wed 13/1 7-11pm at Subcultures @De Bierkantine English, Dungeons &amp; Dragons 5th Edition In an ancient ruin beneath the Demon Wastes, a band of heroes races to claim the Reaper’s Heart. If the agents of the Emerald Claw reach it first,…",
           "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
           "tags": []
         }
@@ -1916,20 +1916,6 @@
       "feedUrl": "https://www.vechtclub.nl/beton-t/agenda",
       "events": [
         {
-          "id": "beton-kerst-film-marathon-home-alone",
-          "title": "Kerst Film Marathon | Home Alone",
-          "start": "2026-12-25T00:00:00+01:00",
-          "end": "2026-12-25T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/kerst-film-marathon-home-alone/",
-          "tags": [
-            "Film",
-            "Gratis",
-            "Kantine"
-          ]
-        },
-        {
           "id": "beton-kilokilo-x-kantine-kerst-party",
           "title": "KiloKilo x Kantine Kerst Party!",
           "start": "2026-12-26T00:00:00+01:00",
@@ -2009,6 +1995,19 @@
           "url": "https://www.vechtclub.nl/agenda/naailes-bij-neeltje-diverse-dagen-31/",
           "tags": [
             "Fashion",
+            "Workshop",
+            "Vechtclub Keiland"
+          ]
+        },
+        {
+          "id": "beton-maak-je-eigen-neonledlamp-in-een-dag-11",
+          "title": "Maak je eigen neonledlamp in één dag",
+          "start": "2026-12-28T00:00:00+01:00",
+          "end": "2026-12-28T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/maak-je-eigen-neonledlamp-in-een-dag-11/",
+          "tags": [
             "Workshop",
             "Vechtclub Keiland"
           ]
@@ -5059,6 +5058,17 @@
           "country": "Portugal",
           "description": "Buhurt-toernooi in Portugal.",
           "url": "https://www.buhurtinternational.com/tournament/torneio-medieval-de-pirescoxe-2027",
+          "tags": []
+        },
+        {
+          "id": "bi-king-kazimierz-cup-vi",
+          "title": "King Kazimierz Cup VI 2027",
+          "start": "2027-08-14T00:00:00+02:00",
+          "end": "2027-08-14T23:00:00+02:00",
+          "location": "Poland",
+          "country": "Poland",
+          "description": "Buhurt-toernooi in Poland.",
+          "url": "https://www.buhurtinternational.com/tournament/king-kazimierz-cup-vi",
           "tags": []
         },
         {

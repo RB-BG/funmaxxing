@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T11:59:38.070Z",
+  "updatedAt": "2026-12-26T11:30:33.983Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -1671,7 +1671,8 @@
           "url": "https://www.podiuminfo.nl/concert/495367/Ghosttown-The-Forest-of-Fear/TivoliVredenburg/",
           "tags": []
         }
-      ]
+      ],
+      "broken": true
     },
     {
       "id": "gietijzer",
@@ -1680,7 +1681,8 @@
       "icon": "🏭",
       "scene": "utrecht",
       "feedUrl": "https://www.podiuminfo.nl/podium/6061/concerten/m-1/Gietijzer/Utrecht/",
-      "events": []
+      "events": [],
+      "broken": true
     },
     {
       "id": "rpg-night-utrecht",
@@ -1697,6 +1699,26 @@
           "end": "2026-12-30T22:00:00+01:00",
           "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
           "description": "The Sunken Lair, a 4th Level One Shot for Dungeons &amp; Dragons 5th Edition (2014) Wed 30/12 7-10pm at Subcultures @De Bierkantine English, Dungeons &amp; Dragons 5th Edition Note: This is the first time this guy is GMing. Expect this one shot to be average at best. Though atleast give this guy…",
+          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
+          "tags": []
+        },
+        {
+          "id": "617167",
+          "title": "Soth: A game of cultists vs investigators",
+          "start": "2026-12-30T19:00:00+01:00",
+          "end": "2026-12-30T22:00:00+01:00",
+          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
+          "description": "Soth: A game of cultists vs investigators Wed 30/12 7-10pm at Subcultures @Silver Heron Studios English, Indie RPG Soth is a game about cultists in small town America trying to bring on the end of times by summoning the great old one Soth. The difficult part is trying to hide this from your family…",
+          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
+          "tags": []
+        },
+        {
+          "id": "617174",
+          "title": "Ghosts - a LARP experience (playtest)",
+          "start": "2026-12-30T19:00:00+01:00",
+          "end": "2026-12-30T22:00:00+01:00",
+          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
+          "description": "Ghosts - a LARP experience (playtest) Wed 30/12 7-10pm at Subcultures @Silver Heron Studios English, Indie RPG Location: Silver Heron Studios , Utrecht | Walk-in: 18:30 to 19:00 | Participation fee: €5 | No need to bring or know anything about LARPing | Age rating: 18+ | Themes include death ,…",
           "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
           "tags": []
         },
@@ -1915,21 +1937,6 @@
       "scene": "utrecht",
       "feedUrl": "https://www.vechtclub.nl/beton-t/agenda",
       "events": [
-        {
-          "id": "beton-kilokilo-x-kantine-kerst-party",
-          "title": "KiloKilo x Kantine Kerst Party!",
-          "start": "2026-12-26T00:00:00+01:00",
-          "end": "2026-12-26T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/kilokilo-x-kantine-kerst-party/",
-          "tags": [
-            "Dans",
-            "Gratis",
-            "Muziek",
-            "Kantine"
-          ]
-        },
         {
           "id": "beton-cursus-pottenbakken-meerdere-dagen-en-tijden-31",
           "title": "Cursus pottenbakken – meerdere dagen en tijden",
@@ -5255,6 +5262,19 @@
             "Auto",
             "Bromfiets",
             "Motor"
+          ],
+          "country": "Nederland"
+        },
+        {
+          "id": "brommerritten-nl-533",
+          "title": "Etten Leurse Bromfiets Vrienden Gezelligheidsrit",
+          "start": "2027-05-15T09:00:00+02:00",
+          "end": "2027-05-15T17:00:00+02:00",
+          "location": "Bergenplein 41 Etten Leur, Etten Leur (Noord-Brabant)",
+          "description": "Zoals al jaren vindt op de Zaterdag voor pinksteren weer de Gezelligheidsrit plaats. In samenwerking met de Adriaan van Bergen stichting welke dan de Leurse havenfeesten organiseert. Sinds vorig jaar zet de stichting speciaal voor ons het van Bergenplein en het Lichttorenhoofd af om onze brommers…",
+          "url": "https://brommerritten.nl/ritten/etten-leurse-bromfiets-vrienden-gezelligheidsrit/",
+          "tags": [
+            "Bromfiets"
           ],
           "country": "Nederland"
         },

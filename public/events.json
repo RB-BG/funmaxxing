@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T11:30:33.983Z",
+  "updatedAt": "2026-12-27T11:39:18.109Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -902,16 +902,6 @@
       "feedUrl": "https://dehelling.nl/agenda",
       "events": [
         {
-          "id": "helling-80s-verantwoord-kerstspecial-26-12-2026",
-          "title": "80s Verantwoord Kerstspecial",
-          "start": "2026-12-26T21:00:00+01:00",
-          "end": "2026-12-27T02:00:00+01:00",
-          "location": "De Helling, Helling 7, Utrecht",
-          "description": "ÉXTRA GEZELLIGE KERSTEDITIE",
-          "url": "https://dehelling.nl/agenda/80s-verantwoord-kerstspecial-26-12-2026/",
-          "tags": []
-        },
-        {
           "id": "helling-getikt-nye-31-12-2026",
           "title": "GETiKT NYE",
           "start": "2026-12-31T23:59:00+01:00",
@@ -1512,16 +1502,6 @@
       "feedUrl": "https://www.podiuminfo.nl/podium/3071/concerten/TivoliVredenburg/Utrecht/",
       "events": [
         {
-          "id": "495833",
-          "title": "Y2Kerst",
-          "start": "2026-12-26T22:00:00+01:00",
-          "end": "2026-12-27T00:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Y2Kerst in TivoliVredenburg belooft een spectaculair kerstfeest te worden, doordrenkt met de nostalgie van de jaren '90 en '00. Na het kerstdiner opent de Ronda haar deuren voor een avond vol glitters, klassieke hits en een glimmend y2k-sausje. De DJ’s van 90’S NOW en Zer00’s Heroes zijn aanwezig…",
-          "url": "https://www.podiuminfo.nl/concert/495833/Y2Kerst/TivoliVredenburg/",
-          "tags": []
-        },
-        {
           "id": "494913",
           "title": "VroegZat – Derde Kerstdag",
           "start": "2026-12-27T19:00:00+01:00",
@@ -1670,9 +1650,18 @@
           "description": "Ghosttown keert terug naar TivoliVredenburg voor een nieuwe editie op 9 januari. Bezoekers worden uitgenodigd The Forest of Fear te betreden voor een unieke Ghosttown-ervaring. Het evenement zal plaatsvinden in meerdere zalen van TivoliVredenburg, waar de focus ligt op een sfeervolle en meeslepende…",
           "url": "https://www.podiuminfo.nl/concert/495367/Ghosttown-The-Forest-of-Fear/TivoliVredenburg/",
           "tags": []
+        },
+        {
+          "id": "503314",
+          "title": "Salsa on Wednesday",
+          "start": "2027-01-13T20:15:00+01:00",
+          "end": "2027-01-13T22:15:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Tijdens Salsa on Wednesday draaien dj’s salsa, van klassiekers tot nieuwe favorieten. De avond is bedoeld voor bezoekers die willen dansen, leren of nieuwe mensen ontmoeten; beginners en gevorderden zijn welkom. Er is een workshop voor beginners of voor wie de passen wil opfrissen. De dansavond…",
+          "url": "https://www.podiuminfo.nl/concert/503314/Salsa-on-Wednesday/TivoliVredenburg/",
+          "tags": []
         }
-      ],
-      "broken": true
+      ]
     },
     {
       "id": "gietijzer",
@@ -1681,8 +1670,7 @@
       "icon": "🏭",
       "scene": "utrecht",
       "feedUrl": "https://www.podiuminfo.nl/podium/6061/concerten/m-1/Gietijzer/Utrecht/",
-      "events": [],
-      "broken": true
+      "events": []
     },
     {
       "id": "rpg-night-utrecht",
@@ -2019,7 +2007,8 @@
             "Vechtclub Keiland"
           ]
         }
-      ]
+      ],
+      "broken": true
     },
     {
       "id": "acu-utrecht",
@@ -2029,6 +2018,16 @@
       "scene": "utrecht",
       "feedUrl": "https://acu.nl/events/feed/",
       "events": [
+        {
+          "id": "acu-20270103-tranny-jackass-2",
+          "title": "Tranny Jackass",
+          "start": "2027-01-03T00:00:00+01:00",
+          "end": "2027-01-03T00:00:00+01:00",
+          "location": "ACU, Voorstraat 71, Utrecht",
+          "description": "January 3rd. Second screening at acu. SECOND SCREENING Movie screening at Acu on Sunday 3-1-2026 Starting at 20:30 Tranny Jackass It looks just as stupid when you do it. On the 3th of January we will be hosting another screening of tranny jackass. Afterwards there will be an in person Q@A with…",
+          "url": "https://acu.nl/events/20270103/tranny-jackass-2",
+          "tags": []
+        },
         {
           "id": "acu-20270128-voku-for-polish-prisoner",
           "title": "Voku for Polish prisoner",
@@ -2088,16 +2087,6 @@
           "description": "December 21st. For all your EECtronic experiments. This is an 18+ no AI event. Buildup starts at 19:00. The bar is open at: 19:00 We start playing around 20:00 – 20:30 FREE ENTRANCE. What to bring? Any electronic experiment that you would like to show to the community. All genres are welcome as…",
           "url": "https://acu.nl/events/20271221/eectronic-open-stage-29",
           "tags": []
-        },
-        {
-          "id": "acu-20271019-eectronic-open-stage-28",
-          "title": "EECtronic open stage",
-          "start": "2027-10-19T00:00:00+01:00",
-          "end": "2027-10-19T00:00:00+01:00",
-          "location": "ACU, Voorstraat 71, Utrecht",
-          "description": "October 19th. For all your EECtronic experiments. This is an 18+ no AI event. Buildup starts at 19:00. The bar is open at: 19:00 We start playing around 20:00 – 20:30 FREE ENTRANCE. What to bring? Any electronic experiment that you would like to show to the community. All genres are welcome as long…",
-          "url": "https://acu.nl/events/20271019/eectronic-open-stage-28",
-          "tags": []
         }
       ]
     },
@@ -2109,19 +2098,6 @@
       "scene": "utrecht",
       "feedUrl": "https://clubbasis.nl/events/?ical=1",
       "events": [
-        {
-          "id": "basis-utrecht-10001529-1798329540-1798354800",
-          "title": "BASIS/ GWELDBATUN All Night Long",
-          "start": "2026-12-26T23:59:00+01:00",
-          "end": "2026-12-27T07:00:00+01:00",
-          "location": "BASIS, Oudegracht aan de Werf 97, Utrecht, 3511 AL, Netherlands",
-          "description": "//www.youtube.com/@basisclubutrecht",
-          "url": "https://clubbasis.nl/event/basis-gweldbatun-all-night-long/",
-          "tags": [
-            "Hardtechno",
-            "Industrial"
-          ]
-        },
         {
           "id": "basis-utrecht-10001534-1798763400-1798869600",
           "title": "BASIS NYE/ Azzurro/ Lucky Done Gone/ Olivia Lensen",
@@ -3942,16 +3918,6 @@
           "tags": []
         },
         {
-          "id": "loevestein-rondleiding-2026-12",
-          "title": "Rondleiding tijdens museumbezoek Wat is er nu leuker dan samen met een gids het kasteel en al haar verhalen te ontdekken? Lees verder Voor kinderen Rondleiding Struintochten &#8211; Meerdere data in 2026",
-          "start": "2026-12-26T10:00:00+01:00",
-          "end": "2026-12-26T18:00:00+01:00",
-          "location": "Slot Loevestein, Poederooijen",
-          "description": "",
-          "url": "https://www.slotloevestein.nl/agenda/rondleiding/",
-          "tags": []
-        },
-        {
           "id": "loevestein-boekenweekactie-2027-03",
           "title": "Boekenweekactie",
           "start": "2027-03-21T10:00:00+01:00",
@@ -4008,19 +3974,6 @@
       "scene": "middeleeuwen",
       "feedUrl": "https://www.larp-platform.nl/evenementenoverzicht/",
       "events": [
-        {
-          "id": "larp-2221-emphebion-winterlive-2026",
-          "title": "Emphebion Winterlive 2026",
-          "start": "2026-12-27T00:00:00+01:00",
-          "end": "2026-12-30T23:59:00+01:00",
-          "location": "Locatie t.b.a.",
-          "country": "Nederland",
-          "description": "High-fantasy — Binnen- of buiten slapen · Vanaf 18 jaar",
-          "url": "https://www.larp-platform.nl/evenement/2221-emphebion-winterlive-2026/",
-          "tags": [
-            "High-fantasy"
-          ]
-        },
         {
           "id": "larp-2254-project-m-academie-der-toverkunsten-11-2",
           "title": "Project M Academie der Toverkunsten 11",

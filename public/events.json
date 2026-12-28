@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T11:39:18.109Z",
+  "updatedAt": "2026-12-28T13:58:52.433Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -9,20 +9,6 @@
       "scene": "utrecht",
       "feedUrl": "https://dbstudio.nl/events/?ical=1",
       "events": [
-        {
-          "id": "18715",
-          "title": "DE METAL QUIZ + METAL KARAOKE",
-          "start": "2026-12-27T16:00:00+01:00",
-          "end": "2026-12-27T19:30:00+01:00",
-          "location": "dB's, Vlampijpstraat 63, Utrecht",
-          "description": "METAL KARAOKE!\nOf je nu klinkt als Rob Halford of een kettingzaag in de regen — het podium is van jou. Niet zo’n metalhead, maar wél karaokegek?\nZing je favoriete Mariah Carey, maar je grunt wel eerst de eerste zin. Regels zijn regels, ook voor glitterdiva’s. Kom headbangen, lachen, winnen en…",
-          "url": "https://dbstudio.nl/event/de-metal-quiz-metal-karaoke/",
-          "tags": [
-            "Cafe",
-            "Concert",
-            "Metal Quiz & Karaoke"
-          ]
-        },
         {
           "id": "18695",
           "title": "AUTO NIEUW!",
@@ -410,6 +396,19 @@
             "Psychedelic",
             "spacerock"
           ]
+        },
+        {
+          "id": "18463",
+          "title": "THE LOVE BUZZ (IR)",
+          "start": "2027-02-24T20:00:00+01:00",
+          "end": "2027-02-24T23:00:00+01:00",
+          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
+          "description": "//www.youtube.com/watch?v=gX-Tk6be05Q",
+          "url": "https://dbstudio.nl/event/dbs-tivolivredenburg-present-the-love-buzz-ir/",
+          "tags": [
+            "Indie Rock",
+            "Pop Punk"
+          ]
         }
       ]
     },
@@ -459,16 +458,6 @@
           "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
           "description": "Er vindt ook een editie in de middag plaats, kijk hier voor meer informatie. Terug in EKKO: ‘Is This It?’ de popquiz, gehost door DJ’s Mr &amp; Mevr Koot. Verwacht verrassende rondes in beeld én geluid. Altijd met een goede dosis humor en op z’n tijd een live-element. Geschikt voor zowel nieuwe…",
           "url": "https://ekko.nl/event/https-ekko-nl-event-is-this-it-de-popquiz-5-avond/",
-          "tags": []
-        },
-        {
-          "id": "32684",
-          "title": "Diep In De Kroeg",
-          "start": "2026-12-27T21:00:00+01:00",
-          "end": "2026-12-28T02:00:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Op derde kerstdag is het traditiegetrouw weer tijd voor Diep In De Kroeg. Met een gepaste hoeveelheid bloed, zweet en tranen presenteren DJ Cor 2 en zijn makkers een oer-Hollands extravaganza. Ter ere van het robijnen jubileum van Partycentrum de EKKO vieren we het deze keer op een bijzondere…",
-          "url": "https://ekko.nl/event/diep-in-de-kroeg-6/",
           "tags": []
         },
         {
@@ -1502,16 +1491,6 @@
       "feedUrl": "https://www.podiuminfo.nl/podium/3071/concerten/TivoliVredenburg/Utrecht/",
       "events": [
         {
-          "id": "494913",
-          "title": "VroegZat – Derde Kerstdag",
-          "start": "2026-12-27T19:00:00+01:00",
-          "end": "2026-12-27T21:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "VroegZat presenteert een dansavond die het nachtleven verplaatst naar de vroege avonduren, speciaal georganiseerd op Derde Kerstdag. Dit concept biedt bezoekers de mogelijkheid om volop te feesten en toch op een reguliere tijd thuis te zijn, waardoor men de volgende dag uitgerust is. Het muzikale…",
-          "url": "https://www.podiuminfo.nl/concert/494913/VroegZat-Derde-Kerstdag/TivoliVredenburg/",
-          "tags": []
-        },
-        {
           "id": "498065",
           "title": "40UP Big Bang",
           "start": "2026-12-28T21:00:00+01:00",
@@ -1659,6 +1638,26 @@
           "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
           "description": "Tijdens Salsa on Wednesday draaien dj’s salsa, van klassiekers tot nieuwe favorieten. De avond is bedoeld voor bezoekers die willen dansen, leren of nieuwe mensen ontmoeten; beginners en gevorderden zijn welkom. Er is een workshop voor beginners of voor wie de passen wil opfrissen. De dansavond…",
           "url": "https://www.podiuminfo.nl/concert/503314/Salsa-on-Wednesday/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "481191",
+          "title": "Jef Neve",
+          "start": "2027-01-13T20:30:00+01:00",
+          "end": "2027-01-13T22:30:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "De veelzijdige Vlaamse componist en pianist Jef Neve viert zijn 25-jarige jubileum met een speciale tour. Neve, die zich thuis voelt in jazzclubs, op popfestivals en in concertzalen met symfonieorkesten, heeft inspiratie uit zijn diverse muzikale kruisbestuivingen geput voor zijn nieuwe album ‘Key…",
+          "url": "https://www.podiuminfo.nl/concert/481191/Jef-Neve/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "479413",
+          "title": "Het Nederlands Filmorkest - Maestro del Cinema",
+          "start": "2027-01-14T20:00:00+01:00",
+          "end": "2027-01-14T22:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Het Nederlands Filmorkest presenteert 'Maestro del Cinema', een avond waarop legendarische filmmuziek van Italiaanse meestercomponisten tot leven komt. Onder leiding van dirigent Sander Vredenborg worden bezoekers meegenomen op een reis langs klassieke en moderne filmmuziek, van Morricone tot…",
+          "url": "https://www.podiuminfo.nl/concert/479413/Het-Nederlands-Filmorkest-Maestro-del-Cinema/TivoliVredenburg/",
           "tags": []
         }
       ]
@@ -1926,89 +1925,34 @@
       "feedUrl": "https://www.vechtclub.nl/beton-t/agenda",
       "events": [
         {
-          "id": "beton-cursus-pottenbakken-meerdere-dagen-en-tijden-31",
-          "title": "Cursus pottenbakken – meerdere dagen en tijden",
-          "start": "2026-12-28T00:00:00+01:00",
-          "end": "2026-12-28T00:00:00+01:00",
+          "id": "beton-de-ku-rk-15",
+          "title": "per liminal",
+          "start": "2027-01-01T00:00:00+01:00",
+          "end": "2027-01-01T00:00:00+01:00",
           "location": "Beton-T, Atoomweg 100, Utrecht",
           "description": "",
-          "url": "https://www.vechtclub.nl/agenda/cursus-pottenbakken-meerdere-dagen-en-tijden-31/",
+          "url": "https://www.vechtclub.nl/agenda/de-ku-rk-15/",
           "tags": [
-            "Workshop",
-            "Vechtclub XL"
+            "Gratis",
+            "Muziek",
+            "Kantine"
           ]
         },
         {
-          "id": "beton-schilderles-diverse-dagen-51",
-          "title": "Schilderles – diverse dagen",
-          "start": "2026-12-28T00:00:00+01:00",
-          "end": "2026-12-28T00:00:00+01:00",
+          "id": "beton-bikes-under-dykes-presents-winter-movie-nights-3",
+          "title": "Bikes under Dykes x Filmhuis Pluis",
+          "start": "2027-01-03T00:00:00+01:00",
+          "end": "2027-01-03T00:00:00+01:00",
           "location": "Beton-T, Atoomweg 100, Utrecht",
           "description": "",
-          "url": "https://www.vechtclub.nl/agenda/schilderles-diverse-dagen-51/",
+          "url": "https://www.vechtclub.nl/agenda/bikes-under-dykes-presents-winter-movie-nights-3/",
           "tags": [
-            "Kunst",
-            "Workshop",
-            "Vechtclub XL"
-          ]
-        },
-        {
-          "id": "beton-robotics-lessen-voor-kinderen-diverse-dagen-36",
-          "title": "Robotics lessen voor kinderen – diverse dagen",
-          "start": "2026-12-28T00:00:00+01:00",
-          "end": "2026-12-28T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/robotics-lessen-voor-kinderen-diverse-dagen-36/",
-          "tags": [
-            "Kinderen",
-            "Workshop",
-            "Vechtclub XL"
-          ]
-        },
-        {
-          "id": "beton-beton-gieten-diverse-dagen-53",
-          "title": "Beton gieten – diverse dagen",
-          "start": "2026-12-28T00:00:00+01:00",
-          "end": "2026-12-28T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/beton-gieten-diverse-dagen-53/",
-          "tags": [
-            "Kunst",
-            "Workshop",
-            "Vechtclub XL"
-          ]
-        },
-        {
-          "id": "beton-naailes-bij-neeltje-diverse-dagen-31",
-          "title": "Naailes bij Neeltje – diverse dagen",
-          "start": "2026-12-28T00:00:00+01:00",
-          "end": "2026-12-28T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/naailes-bij-neeltje-diverse-dagen-31/",
-          "tags": [
-            "Fashion",
-            "Workshop",
-            "Vechtclub Keiland"
-          ]
-        },
-        {
-          "id": "beton-maak-je-eigen-neonledlamp-in-een-dag-11",
-          "title": "Maak je eigen neonledlamp in één dag",
-          "start": "2026-12-28T00:00:00+01:00",
-          "end": "2026-12-28T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/maak-je-eigen-neonledlamp-in-een-dag-11/",
-          "tags": [
-            "Workshop",
-            "Vechtclub Keiland"
+            "Film",
+            "Gratis",
+            "Kantine"
           ]
         }
-      ],
-      "broken": true
+      ]
     },
     {
       "id": "acu-utrecht",
@@ -2600,16 +2544,6 @@
       "scene": "orkest",
       "feedUrl": "https://www.moviesinconcert.nl/index.php?page=concertlist&sorter=datum",
       "events": [
-        {
-          "id": "76647",
-          "title": "Wibi Soerjadi Christmas Gala",
-          "start": "2026-12-27T20:00:00.000Z",
-          "end": "2026-12-27T23:00:00.000Z",
-          "location": "Amsterdam, Netherlands",
-          "url": "https://www.moviesinconcert.nl/index.php?page=view&id=76647",
-          "description": "During this Christmas Gala, Wibi Soerjadi celebrates a special anniversary: he has been in the business as a concert pianist for 45 years. We know Wibi as a pianist with an impressive stature. Both connoisseurs and less experienced listeners are impressed by Wibi's masterful piano playing.<",
-          "tags": []
-        },
         {
           "id": "76282",
           "title": "Vibrant New Year's Concert in Kielzog theate",
@@ -3698,7 +3632,18 @@
       "icon": "🏛️",
       "scene": "middeleeuwen",
       "feedUrl": "https://archeon.eu",
-      "events": []
+      "events": [
+        {
+          "id": "archeon-midzomerfair-2027",
+          "title": "Archeon Midzomer Fair 2027",
+          "start": "2027-07-03T11:00:00+02:00",
+          "end": "2027-07-04T23:00:00+02:00",
+          "location": "Archeon Museumpark, Alphen aan den Rijn",
+          "description": "3 &#038; 4 juli 2027 Waar historie en fantasie samenkomen Archeon Museumpark presenteert de viering van de Zonnewende. Op dit moment bereikt de zon haar noordelijkste positie aan de hemel ten opzichte van de evenaar. Ze staat dan loodrecht boven de Kreeftskeerkring. Voor ons op het noordelijk…",
+          "url": "https://archeon.eu/midzomerfair/",
+          "tags": []
+        }
+      ]
     },
     {
       "id": "kommus-kasteelfestival",
@@ -3908,13 +3853,13 @@
       "feedUrl": "https://www.slotloevestein.nl/agenda/",
       "events": [
         {
-          "id": "loevestein-winteravonden-2026-12",
-          "title": "Warme Winteravonden",
+          "id": "loevestein-rondleiding-2026-12",
+          "title": "Rondleiding tijdens museumbezoek Wat is er nu leuker dan samen met een gids het kasteel en al haar verhalen te ontdekken? Lees verder Voor kinderen Rondleiding Warme Winteravonden",
           "start": "2026-12-28T10:00:00+01:00",
           "end": "2026-12-30T18:00:00+01:00",
           "location": "Slot Loevestein, Poederooijen",
           "description": "",
-          "url": "https://www.slotloevestein.nl/agenda/winteravonden/",
+          "url": "https://www.slotloevestein.nl/agenda/rondleiding/",
           "tags": []
         },
         {
@@ -4298,6 +4243,19 @@
           ]
         },
         {
+          "id": "larp-2418-call-56",
+          "title": "Call 56 Ravenskeep Adventures",
+          "start": "2027-05-21T00:00:00+02:00",
+          "end": "2027-05-23T23:59:00+02:00",
+          "location": "Adres kampterrein Maashorst Inkaweg 1 5411SZ Zeeland",
+          "country": "Nederland",
+          "description": "High-fantasy — Buiten slapen · Vanaf 12 jaar",
+          "url": "https://www.larp-platform.nl/evenement/2418-call-56/",
+          "tags": [
+            "High-fantasy"
+          ]
+        },
+        {
           "id": "larp-2320-omen-xxxix",
           "title": "Omen XXXIX",
           "start": "2027-05-28T00:00:00+02:00",
@@ -4510,6 +4468,19 @@
           "country": "Nederland",
           "description": "High-fantasy — Binnen- of buiten slapen · Vanaf 18 jaar",
           "url": "https://www.larp-platform.nl/evenement/2026-charm-50/",
+          "tags": [
+            "High-fantasy"
+          ]
+        },
+        {
+          "id": "larp-2419-call-57",
+          "title": "Call 57 Ravenskeep Adventures",
+          "start": "2027-09-17T00:00:00+02:00",
+          "end": "2027-09-19T23:59:00+02:00",
+          "location": "Adres kampterrein Maashorst Inkaweg 1 5411SZ Zeeland",
+          "country": "Nederland",
+          "description": "High-fantasy — Buiten slapen · Vanaf 12 jaar",
+          "url": "https://www.larp-platform.nl/evenement/2419-call-57/",
           "tags": [
             "High-fantasy"
           ]
@@ -5345,6 +5316,19 @@
           "location": "Oostschans 26C Goes, 4463 AM (Zeeland)",
           "description": "Op zoek naar een dag vol passie voor bromfietsen, vintage sfeer en technische pracht? Kom naar Mopedatsea! Dit is hét 2-takt &amp; 4-takt bromfietsevenement in Zeeland, georganiseerd door ons, TomosOnderdelenZeeland. Na het grote succes van het afgelopen jaar kunnen wij wel stellen dat wij dit jaar…",
           "url": "https://brommerritten.nl/ritten/moped-at-sea-goes/",
+          "tags": [
+            "Bromfiets"
+          ],
+          "country": "Nederland"
+        },
+        {
+          "id": "brommerritten-nl-2068",
+          "title": "Bromfiets treffen met brommerrit Borculo",
+          "start": "2027-07-04T12:00:00+02:00",
+          "end": "2027-07-04T17:00:00+02:00",
+          "location": "Ruurloseweg 51 Borculo, Borculo (Gelderland)",
+          "description": "Een weekend vol brommer vertier! Zaterdag avond 3 juli BBQ (opgave verplicht) Zondag een dag vol nostalgisch brommer gevoel. Een toertocht van 77km die met pijltjes is uitgezet, en d.m.v. een QR code te downloaden na dat u zich heeft ingeschreven. De rit gaar door de mooie Achterhoek. Een…",
+          "url": "https://brommerritten.nl/ritten/bromfiets-treffen-2-dagen-met-brommerritten/",
           "tags": [
             "Bromfiets"
           ],

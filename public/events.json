@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T13:58:52.433Z",
+  "updatedAt": "2026-12-29T13:22:30.944Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -282,7 +282,7 @@
           "start": "2027-02-06T15:00:00+01:00",
           "end": "2027-02-06T15:00:00+01:00",
           "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
-          "description": "00 \nBuy your tickets here",
+          "description": "STAATSEINDE\nMARATHON",
           "url": "https://dbstudio.nl/event/10years-of-kromme-haring-in-dbs-with-lots-and-lots-of-beers/",
           "tags": [
             "Alternative",
@@ -398,16 +398,17 @@
           ]
         },
         {
-          "id": "18463",
-          "title": "THE LOVE BUZZ (IR)",
-          "start": "2027-02-24T20:00:00+01:00",
-          "end": "2027-02-24T23:00:00+01:00",
+          "id": "19277",
+          "title": "TIMBR EP release show + Nova Zembla",
+          "start": "2027-02-21T14:30:00+01:00",
+          "end": "2027-02-21T18:00:00+01:00",
           "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
-          "description": "//www.youtube.com/watch?v=gX-Tk6be05Q",
-          "url": "https://dbstudio.nl/event/dbs-tivolivredenburg-present-the-love-buzz-ir/",
+          "description": "Jean (zang), Rick (gitaar), Marc (bas), Martijn (drums)",
+          "url": "https://dbstudio.nl/event/timbr-ep-release-show-nova-zembla/",
           "tags": [
-            "Indie Rock",
-            "Pop Punk"
+            "Pop",
+            "Rock",
+            "Ska"
           ]
         }
       ]
@@ -1491,16 +1492,6 @@
       "feedUrl": "https://www.podiuminfo.nl/podium/3071/concerten/TivoliVredenburg/Utrecht/",
       "events": [
         {
-          "id": "498065",
-          "title": "40UP Big Bang",
-          "start": "2026-12-28T21:00:00+01:00",
-          "end": "2026-12-28T23:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Maak je klaar voor de ultieme jaarafsluiter! Op maandag 28 december keert 40UP terug in TivoliVredenburg voor een speciale XXL Big Bang editie in drie verschillende zalen. De avond belooft een groots feest te worden om het oude jaar in stijl af te sluiten. In de Ronda dans je op de beste hits van…",
-          "url": "https://www.podiuminfo.nl/concert/498065/40UP-Big-Bang/TivoliVredenburg/",
-          "tags": []
-        },
-        {
           "id": "498541",
           "title": "SUPERSTRINGS & FRIENDS",
           "start": "2026-12-29T19:00:00+01:00",
@@ -1660,7 +1651,8 @@
           "url": "https://www.podiuminfo.nl/concert/479413/Het-Nederlands-Filmorkest-Maestro-del-Cinema/TivoliVredenburg/",
           "tags": []
         }
-      ]
+      ],
+      "broken": true
     },
     {
       "id": "gietijzer",
@@ -1726,6 +1718,16 @@
           "end": "2026-12-30T22:00:00+01:00",
           "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
           "description": "Campagne: Golven in Oevervoorde Wed 30/12 7-10pm at Subcultures @De Bierkantine Dutch; Flemish, Indie RPG Written by Reinier van Eck We spelen in de wereld van Ysailon en met rollenspelsysteem Tactique. Wereld en systeem zijn in de jaren '90 ontworpen door een groep gedreven spelers en door de tijd…",
+          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
+          "tags": []
+        },
+        {
+          "id": "617417",
+          "title": "The Dream Shrine - Beginner friendly one-shot",
+          "start": "2026-12-30T19:00:00+01:00",
+          "end": "2026-12-30T22:00:00+01:00",
+          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
+          "description": "The Dream Shrine - Beginner friendly one-shot Wed 30/12 7-10pm at Subcultures @Silver Heron Studios English, Indie RPG Written by Brad Kerr and Skullfungus The Dream Shrine is a compact dream-world escape-room style adventure module for Old-School Essentials, Cairn, or other fantasy role-playing…",
           "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
           "tags": []
         },
@@ -1951,6 +1953,20 @@
             "Gratis",
             "Kantine"
           ]
+        },
+        {
+          "id": "beton-gentle-yoga-6",
+          "title": "Gentle Yoga",
+          "start": "2027-01-03T00:00:00+01:00",
+          "end": "2027-01-03T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/gentle-yoga-6/",
+          "tags": [
+            "Gratis",
+            "Workshop",
+            "Kantine"
+          ]
         }
       ]
     },
@@ -1962,6 +1978,26 @@
       "scene": "utrecht",
       "feedUrl": "https://acu.nl/events/feed/",
       "events": [
+        {
+          "id": "acu-20270715-drag-me-to-utrecht-15",
+          "title": "Drag Me to Utrecht",
+          "start": "2027-07-15T00:00:00+02:00",
+          "end": "2027-07-15T00:00:00+02:00",
+          "location": "ACU, Voorstraat 71, Utrecht",
+          "description": "July 15th. With Miss Mia Mora and Loena Maas. Beautiful people, fabulous souls, and walking mysteries: welcome to Drag Me to Utrecht! A night where we celebrate the art of drag with glamour, beauty, and sheer nonsense. Hosted by the dazzling Miss Mia More and the enchanting Loena Maas, each show is…",
+          "url": "https://acu.nl/events/20270715/drag-me-to-utrecht-15",
+          "tags": []
+        },
+        {
+          "id": "acu-20270520-drag-me-to-utrecht-14",
+          "title": "Drag Me to Utrecht",
+          "start": "2027-05-20T00:00:00+02:00",
+          "end": "2027-05-20T00:00:00+02:00",
+          "location": "ACU, Voorstraat 71, Utrecht",
+          "description": "May 20th. With Miss Mia Mora and Loena Maas. Beautiful people, fabulous souls, and walking mysteries: welcome to Drag Me to Utrecht! A night where we celebrate the art of drag with glamour, beauty, and sheer nonsense. Hosted by the dazzling Miss Mia More and the enchanting Loena Maas, each show is…",
+          "url": "https://acu.nl/events/20270520/drag-me-to-utrecht-14",
+          "tags": []
+        },
         {
           "id": "acu-20270103-tranny-jackass-2",
           "title": "Tranny Jackass",
@@ -2020,16 +2056,6 @@
           "location": "ACU, Voorstraat 71, Utrecht",
           "description": "January 15th. FERAL Rowdy Spanish/American electronic punk duo is in the business of doing Cool Shit™. Their live gigs are fast, loud and chaotic. Accompanied by their drumcomputer Susan, the rogue karaoke singer and a rowdy bass player guarantee a show you can’t help but to move to. @feral.band…",
           "url": "https://acu.nl/events/20270115/feral-snackbar-haackula",
-          "tags": []
-        },
-        {
-          "id": "acu-20271221-eectronic-open-stage-29",
-          "title": "EECtronic open stage",
-          "start": "2027-12-21T00:00:00+01:00",
-          "end": "2027-12-21T00:00:00+01:00",
-          "location": "ACU, Voorstraat 71, Utrecht",
-          "description": "December 21st. For all your EECtronic experiments. This is an 18+ no AI event. Buildup starts at 19:00. The bar is open at: 19:00 We start playing around 20:00 – 20:30 FREE ENTRANCE. What to bring? Any electronic experiment that you would like to show to the community. All genres are welcome as…",
-          "url": "https://acu.nl/events/20271221/eectronic-open-stage-29",
           "tags": []
         }
       ]
@@ -3841,6 +3867,16 @@
           "description": "",
           "url": "https://muiderslot.nl/activiteit/prikkelarme-openstelling-28-augustus/",
           "tags": []
+        },
+        {
+          "id": "muiderslot-prikkelarme-openstelling-30-oktober-2027",
+          "title": "Prikkelarme openstelling 30 oktober",
+          "start": "2027-10-30T10:00:00+01:00",
+          "end": "2027-10-30T18:00:00+01:00",
+          "location": "Muiderslot, Muiden",
+          "description": "",
+          "url": "https://muiderslot.nl/activiteit/prikkelarme-openstelling-30-oktober/",
+          "tags": []
         }
       ]
     },
@@ -3852,16 +3888,6 @@
       "scene": "middeleeuwen",
       "feedUrl": "https://www.slotloevestein.nl/agenda/",
       "events": [
-        {
-          "id": "loevestein-rondleiding-2026-12",
-          "title": "Rondleiding tijdens museumbezoek Wat is er nu leuker dan samen met een gids het kasteel en al haar verhalen te ontdekken? Lees verder Voor kinderen Rondleiding Warme Winteravonden",
-          "start": "2026-12-28T10:00:00+01:00",
-          "end": "2026-12-30T18:00:00+01:00",
-          "location": "Slot Loevestein, Poederooijen",
-          "description": "",
-          "url": "https://www.slotloevestein.nl/agenda/rondleiding/",
-          "tags": []
-        },
         {
           "id": "loevestein-boekenweekactie-2027-03",
           "title": "Boekenweekactie",

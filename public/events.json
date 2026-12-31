@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:37:47.873Z",
+  "updatedAt": "2026-12-31T12:55:29.916Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -422,6 +422,46 @@
       "feedUrl": "https://ekko.nl/wp-json/wp/v2/event",
       "events": [
         {
+          "id": "32859",
+          "title": "Diep In De Groef",
+          "start": "2027-02-05T23:30:00+01:00",
+          "end": "2027-02-06T03:30:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Diep In De Groef is het muzikale alternatief op vrijdag. Elke week anders en toch vertrouwd. Dans de hele nacht op een grenzeloze mix van de nieuwste vondsten en toekomstige headliners, clubhits en (onterecht) vergeten geluiden, samengesteld door onze lokale selectors. Een dj-team dat je ook vaak…",
+          "url": "https://ekko.nl/event/diep-in-de-groef-247/",
+          "tags": []
+        },
+        {
+          "id": "32855",
+          "title": "Diep In De Groef",
+          "start": "2027-01-29T23:30:00+01:00",
+          "end": "2027-01-29T03:30:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Diep In De Groef is het muzikale alternatief op vrijdag. Elke week anders en toch vertrouwd. Dans de hele nacht op een grenzeloze mix van de nieuwste vondsten en toekomstige headliners, clubhits en (onterecht) vergeten geluiden, samengesteld door onze lokale selectors. Een dj-team dat je ook vaak…",
+          "url": "https://ekko.nl/event/diep-in-de-groef-245/",
+          "tags": []
+        },
+        {
+          "id": "32839",
+          "title": "Diep In De Groef",
+          "start": "2027-01-15T23:30:00+01:00",
+          "end": "2027-01-16T03:30:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Diep In De Groef is het muzikale alternatief op vrijdag. Elke week anders en toch vertrouwd. Dans de hele nacht op een grenzeloze mix van de nieuwste vondsten en toekomstige headliners, clubhits en (onterecht) vergeten geluiden, samengesteld door onze lokale selectors. Een dj-team dat je ook vaak…",
+          "url": "https://ekko.nl/event/diep-in-de-groef-241/",
+          "tags": []
+        },
+        {
+          "id": "32845",
+          "title": "Diep In De Groef",
+          "start": "2027-01-22T23:30:00+01:00",
+          "end": "2027-01-23T03:30:00+01:00",
+          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
+          "description": "Diep In De Groef is het muzikale alternatief op vrijdag. Elke week anders en toch vertrouwd. Dans de hele nacht op een grenzeloze mix van de nieuwste vondsten en toekomstige headliners, clubhits en (onterecht) vergeten geluiden, samengesteld door onze lokale selectors. Een dj-team dat je ook vaak…",
+          "url": "https://ekko.nl/event/diep-in-de-groef-243/",
+          "tags": []
+        },
+        {
           "id": "33074",
           "title": "Housewarming",
           "start": "2027-01-30T23:30:00+01:00",
@@ -599,46 +639,6 @@
           "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
           "description": "Ireland rules! Moeten we dat nog uitleggen? Nee. Deze speciale editie van Perfect Indie Disco staat in groene sterren geschreven. De hele avond dansen op Fontaines D.C., Kneecap, Gilla Band, Thin Lizzy, CMAT, Madra Salach, Sinéad O’Connor en The Murder Capital. Maar ook onverwoestbare folk…",
           "url": "https://ekko.nl/event/perfect-ireland-disco/",
-          "tags": []
-        },
-        {
-          "id": "32859",
-          "title": "Diep In De Groef",
-          "start": "2027-02-05T23:30:00+01:00",
-          "end": "2027-02-06T03:30:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Diep In De Groef is het muzikale alternatief op vrijdag. Elke week anders en toch vertrouwd. Dans de hele nacht op een grenzeloze mix van de nieuwste vondsten en toekomstige headliners, clubhits en (onterecht) vergeten geluiden, samengesteld door onze lokale selectors. Een dj-team dat je ook vaak…",
-          "url": "https://ekko.nl/event/diep-in-de-groef-247/",
-          "tags": []
-        },
-        {
-          "id": "32855",
-          "title": "Diep In De Groef",
-          "start": "2027-01-29T23:30:00+01:00",
-          "end": "2027-01-29T03:30:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Diep In De Groef is het muzikale alternatief op vrijdag. Elke week anders en toch vertrouwd. Dans de hele nacht op een grenzeloze mix van de nieuwste vondsten en toekomstige headliners, clubhits en (onterecht) vergeten geluiden, samengesteld door onze lokale selectors. Een dj-team dat je ook vaak…",
-          "url": "https://ekko.nl/event/diep-in-de-groef-245/",
-          "tags": []
-        },
-        {
-          "id": "32845",
-          "title": "Diep In De Groef",
-          "start": "2027-01-22T23:30:00+01:00",
-          "end": "2027-01-23T03:30:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Diep In De Groef is het muzikale alternatief op vrijdag. Elke week anders en toch vertrouwd. Dans de hele nacht op een grenzeloze mix van de nieuwste vondsten en toekomstige headliners, clubhits en (onterecht) vergeten geluiden, samengesteld door onze lokale selectors. Een dj-team dat je ook vaak…",
-          "url": "https://ekko.nl/event/diep-in-de-groef-243/",
-          "tags": []
-        },
-        {
-          "id": "32839",
-          "title": "Diep In De Groef",
-          "start": "2027-01-15T23:30:00+01:00",
-          "end": "2027-01-16T03:30:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Diep In De Groef is het muzikale alternatief op vrijdag. Elke week anders en toch vertrouwd. Dans de hele nacht op een grenzeloze mix van de nieuwste vondsten en toekomstige headliners, clubhits en (onterecht) vergeten geluiden, samengesteld door onze lokale selectors. Een dj-team dat je ook vaak…",
-          "url": "https://ekko.nl/event/diep-in-de-groef-241/",
           "tags": []
         },
         {
@@ -904,7 +904,7 @@
         {
           "id": "helling-getikt-nye-31-12-2026",
           "title": "GETiKT NYE",
-          "start": "2026-12-31T00:30:00+01:00",
+          "start": "2026-12-31T23:59:00+01:00",
           "end": "2027-01-01T05:00:00+01:00",
           "location": "De Helling, Helling 7, Utrecht",
           "description": "Utrechts Hottest Clubnight W// BELLA &   Kendal",
@@ -1502,16 +1502,6 @@
       "feedUrl": "https://www.podiuminfo.nl/podium/3071/concerten/TivoliVredenburg/Utrecht/",
       "events": [
         {
-          "id": "501794",
-          "title": "Fiesta Macumba XL",
-          "start": "2026-12-30T21:00:00+01:00",
-          "end": "2026-12-30T23:00:00.000Z",
-          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
-          "description": "Fiesta Macumba neemt op 30 december TivoliVredenburg over voor een speciale Early New Year's XL Edition. Dit grote feest biedt vijf verschillende areas met een molotovcocktail van exotische geluiden, waaronder Reggaeton, Salsa, Bachata en Merengue. De avond begint vroeg en eindigt vroeg, zodat…",
-          "url": "https://www.podiuminfo.nl/concert/501794/Fiesta-Macumba-XL/TivoliVredenburg/",
-          "tags": []
-        },
-        {
           "id": "505287",
           "title": "Rabo Open Winter Stage",
           "start": "2027-01-02T14:00:00+01:00",
@@ -1700,6 +1690,46 @@
           "description": "Alternative 80's is een clubnight met muziek uit de new wave, postpunk, synthpop en gothicrock. De dj's draaien zowel minder vaak gehoorde nummers als publieksfavorieten uit de alternatieve jaren tachtig.",
           "url": "https://www.podiuminfo.nl/concert/505942/Alternative-80s/TivoliVredenburg/",
           "tags": []
+        },
+        {
+          "id": "450900",
+          "title": "The Dirty Daddies",
+          "start": "2027-01-16T20:00:00+01:00",
+          "end": "2027-01-16T22:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "LET THE GOOD TIMES ROLL!\r\n\r\nMet deze fantastische strijdkreet trekken The Dirty Daddies volgende winter het hele land door.\r\n\r\n‘Let The Good Times Roll’ is meer dan een tourtitel, het is een oproep. Een oproep om in te stappen in een rollercoaster van feestvreugde en ontembare energie. Een oproep…",
+          "url": "https://www.podiuminfo.nl/concert/450900/The-Dirty-Daddies/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "457879",
+          "title": "Blue Grass Boogiemen & Pieternel",
+          "start": "2027-01-16T20:15:00+01:00",
+          "end": "2027-01-16T22:15:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "De Amsterdamse singer-songwriter Pieternel, bekend om haar krachtige stem en ongefilterde kijk op de wereld, bundelt de krachten met Nederlands beste bluegrassgroep, de Blue Grass Boogiemen. Deze unieke samenwerking brengt americana en folk samen met klassieke bluegrass. Hun onweerstaanbare chemie…",
+          "url": "https://www.podiuminfo.nl/concert/457879/Blue-Grass-Boogiemen-Pieternel/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "501538",
+          "title": "Wanderwelle - A Page of Madness",
+          "start": "2027-01-16T20:15:00+01:00",
+          "end": "2027-01-16T22:15:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Het Amsterdamse audiovisuele duo Wanderwelle voert live een eigen soundtrack uit bij de Japanse zwijgende horrorfilm A Page of Madness uit 1926. De film volgt een voormalige zeeman die als schoonmaker werkt in de psychiatrische inrichting waar zijn vrouw verblijft. Gedreven door schuldgevoel raakt…",
+          "url": "https://www.podiuminfo.nl/concert/501538/Wanderwelle-A-Page-of-Madness/TivoliVredenburg/",
+          "tags": []
+        },
+        {
+          "id": "497722",
+          "title": "Turkish Pop Night by DJ Denden",
+          "start": "2027-01-16T21:00:00+01:00",
+          "end": "2027-01-16T23:00:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "Turkish Pop Night brengt een stukje Istanboelse nachtleven naar Utrecht, met een warme, luide en energieke sfeer op de dansvloer. Verwacht een dansvloer vol Turkse pop, variërend van anthems uit de jaren '90 en '00 tot hedendaagse hits en edits. De avond beweegt tussen momenten van meezingen en…",
+          "url": "https://www.podiuminfo.nl/concert/497722/Turkish-Pop-Night-by-DJ-Denden/TivoliVredenburg/",
+          "tags": []
         }
       ]
     },
@@ -1721,52 +1751,12 @@
       "feedUrl": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
       "events": [
         {
-          "id": "617174",
-          "title": "Ghosts - a LARP experience (playtest)",
-          "start": "2026-12-30T19:00:00+01:00",
-          "end": "2026-12-30T22:00:00+01:00",
-          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
-          "description": "Ghosts - a LARP experience (playtest) Wed 30/12 7-10pm at Subcultures @Silver Heron Studios English, Indie RPG Location: Silver Heron Studios , Utrecht | Walk-in: 18:30 to 19:00 | Participation fee: €5 | No need to bring or know anything about LARPing | Age rating: 18+ | Themes include death ,…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
-        {
-          "id": "617167",
-          "title": "Soth: A game of cultists vs investigators",
-          "start": "2026-12-30T19:00:00+01:00",
-          "end": "2026-12-30T22:00:00+01:00",
-          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
-          "description": "Soth: A game of cultists vs investigators Wed 30/12 7-10pm at Subcultures @Silver Heron Studios English, Indie RPG Soth is a game about cultists in small town America trying to bring on the end of times by summoning the great old one Soth. The difficult part is trying to hide this from your family…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
-        {
-          "id": "614458",
-          "title": "🎆PF2 oneshot: The Dragon Who Stole Evoking Day🐲",
-          "start": "2026-12-30T19:00:00+01:00",
-          "end": "2026-12-30T22:00:00+01:00",
-          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
-          "description": "🎆PF2 oneshot: The Dragon Who Stole Evoking Day🐲 Wed 30/12 7-10pm at Subcultures @Silver Heron Studios English, Pathfinder Roleplaying Game (2nd Edition), Pathfinder Society (2nd edition) Character levels 3-6 Written by Luis Loza The sage Amenopheus has a long history with the Pathfinder Society…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
-        {
-          "id": "616585",
-          "title": "Campagne: Golven in Oevervoorde",
-          "start": "2026-12-30T19:00:00+01:00",
-          "end": "2026-12-30T22:00:00+01:00",
+          "id": "617654",
+          "title": "Campagne: De Mist van Aelendyn",
+          "start": "2027-01-06T19:00:00+01:00",
+          "end": "2027-01-06T22:00:00+01:00",
           "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
-          "description": "Campagne: Golven in Oevervoorde Wed 30/12 7-10pm at Subcultures @De Bierkantine Dutch; Flemish, Indie RPG Written by Reinier van Eck We spelen in de wereld van Ysailon en met rollenspelsysteem Tactique. Wereld en systeem zijn in de jaren '90 ontworpen door een groep gedreven spelers en door de tijd…",
-          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
-          "tags": []
-        },
-        {
-          "id": "617417",
-          "title": "The Dream Shrine - Beginner friendly one-shot",
-          "start": "2026-12-30T19:00:00+01:00",
-          "end": "2026-12-30T22:00:00+01:00",
-          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
-          "description": "The Dream Shrine - Beginner friendly one-shot Wed 30/12 7-10pm at Subcultures @Silver Heron Studios English, Indie RPG Written by Brad Kerr and Skullfungus The Dream Shrine is a compact dream-world escape-room style adventure module for Old-School Essentials, Cairn, or other fantasy role-playing…",
+          "description": "Campagne: De Mist van Aelendyn Wed 6/1 7-10pm at Subcultures @De Bierkantine Dutch; Flemish, Indie RPG Written by Reinier van Eck We spelen in de wereld van Ysailon en met rollenspelsysteem Tactique. Wereld en systeem zijn in de jaren '90 ontworpen door een groep gedreven spelers en door de tijd…",
           "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
           "tags": []
         },
@@ -1774,9 +1764,59 @@
           "id": "617123",
           "title": "Dungeons & Dragons 5.5e Eberron Campaign, Session 0",
           "start": "2027-01-13T19:00:00+01:00",
-          "end": "2027-01-13T23:00:00+01:00",
+          "end": "2027-01-13T22:00:00+01:00",
           "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
-          "description": "Dungeons &amp; Dragons 5.5e Eberron Campaign, Session 0 Wed 13/1 7-11pm at Subcultures @De Bierkantine English, Dungeons &amp; Dragons 5th Edition In an ancient ruin beneath the Demon Wastes, a band of heroes races to claim the Reaper’s Heart. If the agents of the Emerald Claw reach it first,…",
+          "description": "Dungeons &amp; Dragons 5.5e Eberron Campaign, Session 0 Wed 13/1 7-10pm at Subcultures @De Bierkantine English, Dungeons &amp; Dragons 5th Edition In an ancient ruin beneath the Demon Wastes, a band of heroes races to claim the Reaper’s Heart. If the agents of the Emerald Claw reach it first,…",
+          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
+          "tags": []
+        },
+        {
+          "id": "617667",
+          "title": "🏫PFS2: Student Exchange (beginner friendly, all ages)🌍",
+          "start": "2027-01-13T19:00:00+01:00",
+          "end": "2027-01-13T22:00:00+01:00",
+          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
+          "description": "🏫PFS2: Student Exchange (beginner friendly, all ages)🌍 Wed 13/1 7-10pm at Subcultures @Silver Heron Studios English, Pathfinder Roleplaying Game (2nd Edition), Pathfinder Society (2nd edition), Repeatable, All Ages Character levels 1-4 The PCs have been placed in a sort of exchange program,…",
+          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
+          "tags": []
+        },
+        {
+          "id": "617658",
+          "title": "Campagne: Golven in Oevervoorde",
+          "start": "2027-01-13T19:00:00+01:00",
+          "end": "2027-01-13T22:00:00+01:00",
+          "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
+          "description": "Campagne: Golven in Oevervoorde Wed 13/1 7-10pm at Subcultures @De Bierkantine Dutch; Flemish, Indie RPG Written by Reinier van Eck We spelen in de wereld van Ysailon en met rollenspelsysteem Tactique. Wereld en systeem zijn in de jaren '90 ontworpen door een groep gedreven spelers en door de tijd…",
+          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
+          "tags": []
+        },
+        {
+          "id": "617655",
+          "title": "Campagne: De Mist van Aelendyn",
+          "start": "2027-01-20T19:00:00+01:00",
+          "end": "2027-01-20T22:00:00+01:00",
+          "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
+          "description": "Campagne: De Mist van Aelendyn Wed 20/1 7-10pm at Subcultures @De Bierkantine Dutch; Flemish, Indie RPG Written by Reinier van Eck We spelen in de wereld van Ysailon en met rollenspelsysteem Tactique. Wereld en systeem zijn in de jaren '90 ontworpen door een groep gedreven spelers en door de tijd…",
+          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
+          "tags": []
+        },
+        {
+          "id": "617668",
+          "title": "❓️Pathfinder 2nd Edition (beginner friendly)😃",
+          "start": "2027-01-27T19:00:00+01:00",
+          "end": "2027-01-27T22:00:00+01:00",
+          "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
+          "description": "❓️Pathfinder 2nd Edition (beginner friendly)😃 Wed 27/1 7-10pm at Subcultures @Silver Heron Studios English, Pathfinder Roleplaying Game (2nd Edition), Pathfinder Society (2nd edition) Character levels 1-12 Pathfinder is a fantasy tabletop roleplaying game where you tell heroic tales in a world of…",
+          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
+          "tags": []
+        },
+        {
+          "id": "617656",
+          "title": "Campagne: Golven in Oevervoorde",
+          "start": "2027-01-27T19:00:00+01:00",
+          "end": "2027-01-27T22:00:00+01:00",
+          "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
+          "description": "Campagne: Golven in Oevervoorde Wed 27/1 7-10pm at Subcultures @De Bierkantine Dutch; Flemish, Indie RPG Written by Reinier van Eck We spelen in de wereld van Ysailon en met rollenspelsysteem Tactique. Wereld en systeem zijn in de jaren '90 ontworpen door een groep gedreven spelers en door de tijd…",
           "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
           "tags": []
         }
@@ -1912,8 +1952,7 @@
           "url": "https://www.ducosim.nl/agenda/ducosim-spellenbeurs-2027-3/",
           "tags": []
         }
-      ],
-      "broken": true
+      ]
     },
     {
       "id": "weighted-dice",
@@ -2114,6 +2153,26 @@
       "feedUrl": "https://acu.nl/events/feed/",
       "events": [
         {
+          "id": "acu-20270116-diy-workshop",
+          "title": "DIY Workshop",
+          "start": "2027-01-16T00:00:00+01:00",
+          "end": "2027-01-16T00:00:00+01:00",
+          "location": "ACU, Voorstraat 71, Utrecht",
+          "description": "January 16th. DIY workshop for all!. DIY WORKSHOP AT ACU! DIY stands for Do It Yourself! It’s about creativity, independence and challenging mass production and throwaway culture. Bring your old clothes, band tees, patches, chains, safety pins, broken jewellery or whatever random stuff you’ve got…",
+          "url": "https://acu.nl/events/20270116/diy-workshop",
+          "tags": []
+        },
+        {
+          "id": "acu-20270306-dionysus-12",
+          "title": "Dionysus",
+          "start": "2027-03-06T00:00:00+01:00",
+          "end": "2027-03-06T00:00:00+01:00",
+          "location": "ACU, Voorstraat 71, Utrecht",
+          "description": "March 6th. Physical Theatre Workshop. What can your body say without using words? In this fun and playful workshop, we will use movement, theatre exercises and games to explore how we can express ourselves with our bodies. We will try different ways of moving, use space, rhythm, music, and play…",
+          "url": "https://acu.nl/events/20270306/dionysus-12",
+          "tags": []
+        },
+        {
           "id": "acu-20270715-drag-me-to-utrecht-15",
           "title": "Drag Me to Utrecht",
           "start": "2027-07-15T00:00:00+02:00",
@@ -2181,16 +2240,6 @@
           "location": "ACU, Voorstraat 71, Utrecht",
           "description": "February 20th. Physical Theatre Workshop. What can your body say without using words? In this fun and playful workshop, we will use movement, theatre exercises and games to explore how we can express ourselves with our bodies. We will try different ways of moving, use space, rhythm, music, and play…",
           "url": "https://acu.nl/events/20270220/dionysus-11",
-          "tags": []
-        },
-        {
-          "id": "acu-20270115-feral-snackbar-haackula",
-          "title": "FERAL / Snackbar / Haackula",
-          "start": "2027-01-15T00:00:00+01:00",
-          "end": "2027-01-15T00:00:00+01:00",
-          "location": "ACU, Voorstraat 71, Utrecht",
-          "description": "January 15th. FERAL Rowdy Spanish/American electronic punk duo is in the business of doing Cool Shit™. Their live gigs are fast, loud and chaotic. Accompanied by their drumcomputer Susan, the rogue karaoke singer and a rowdy bass player guarantee a show you can’t help but to move to. @feral.band…",
-          "url": "https://acu.nl/events/20270115/feral-snackbar-haackula",
           "tags": []
         }
       ]
@@ -4025,13 +4074,13 @@
       "feedUrl": "https://www.slotloevestein.nl/agenda/",
       "events": [
         {
-          "id": "loevestein-boekenweekactie-2027-03",
-          "title": "Boekenweekactie",
+          "id": "loevestein-rondleiding-2027-03",
+          "title": "Rondleiding tijdens museumbezoek Wat is er nu leuker dan samen met een gids het kasteel en al haar verhalen te ontdekken? Lees verder Voor kinderen Rondleiding Boekenweekactie",
           "start": "2027-03-21T10:00:00+01:00",
           "end": "2027-03-21T18:00:00+01:00",
           "location": "Slot Loevestein, Poederooijen",
           "description": "",
-          "url": "https://www.slotloevestein.nl/agenda/boekenweekactie/",
+          "url": "https://www.slotloevestein.nl/agenda/rondleiding/",
           "tags": []
         },
         {
@@ -4062,8 +4111,7 @@
       "icon": "🛡️",
       "scene": "middeleeuwen",
       "feedUrl": "https://www.kasteelhoensbroek.nl/wat-is-er-te-doen/",
-      "events": [],
-      "broken": true
+      "events": []
     },
     {
       "id": "montfort",

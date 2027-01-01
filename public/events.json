@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:55:29.916Z",
+  "updatedAt": "2027-01-01T13:28:11.791Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -9,16 +9,6 @@
       "scene": "utrecht",
       "feedUrl": "https://dbstudio.nl/events/?ical=1",
       "events": [
-        {
-          "id": "18695",
-          "title": "AUTO NIEUW!",
-          "start": "2026-12-31T22:00:00+01:00",
-          "end": "2027-01-01T04:00:00+01:00",
-          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
-          "description": "‘This Country’s Broken – I Wanna Refund’. Ze worden regelmatig teruggevraagd voor optredens in toonaangevende Londense zalen, zoals The Dublin Castle, The Hope and Anchor, The Fiddlers Elbow en Club FFRUK. Aan de zuidoostkust zijn ze bovendien graag geziene gasten bij organisatoren in Brighton, met…",
-          "url": "https://dbstudio.nl/event/oud-en-nieuw/",
-          "tags": []
-        },
         {
           "id": "18456",
           "title": "2027 Reset w/ THOR KISSING + HARRY MERRY + HUUB PRINS & DJ Das Bob",
@@ -410,6 +400,19 @@
             "Rock",
             "Ska"
           ]
+        },
+        {
+          "id": "18463",
+          "title": "THE LOVE BUZZ (IR)",
+          "start": "2027-02-24T20:00:00+01:00",
+          "end": "2027-02-24T23:00:00+01:00",
+          "location": "dB’s, Vlampijpstraat 63, Utrecht, 3534 AR",
+          "description": "//www.youtube.com/watch?v=gX-Tk6be05Q",
+          "url": "https://dbstudio.nl/event/dbs-tivolivredenburg-present-the-love-buzz-ir/",
+          "tags": [
+            "Indie Rock",
+            "Pop Punk"
+          ]
         }
       ]
     },
@@ -479,16 +482,6 @@
           "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
           "description": "DOTS is niet zomaar een clubnacht. Het is een explosie van beats, een samensmelting van genres, een trip zonder grenzen met vrouwen op de voorgrond. Global club, bass, UK garage en alles ertussen lopen vlekkeloos in elkaar over en zorgen voor een verbindende flow op de dansvloer. DOTS is een space…",
           "url": "https://ekko.nl/event/dots-feb-2027/",
-          "tags": []
-        },
-        {
-          "id": "32267",
-          "title": "Happy New Queer",
-          "start": "2026-12-31T23:59:00+01:00",
-          "end": "2027-01-01T05:00:00+01:00",
-          "location": "EKKO, Bemuurde Weerd OZ 3, Utrecht",
-          "description": "Let op: deze clubnacht begint om 00:30 (in de nacht van 31 december op 1 januari). De deuren openen ook om 00:30. Happy New Queer! We trappen het nieuwe jaar af met een gezonde dosis knaldrang: een nieuwjaarsnacht voor en door queers. Samen met de Utrechtse collectieven Queer in Wonderland en…",
-          "url": "https://ekko.nl/event/happy-new-queer-2027/",
           "tags": []
         },
         {
@@ -901,16 +894,6 @@
       "scene": "utrecht",
       "feedUrl": "https://dehelling.nl/agenda",
       "events": [
-        {
-          "id": "helling-getikt-nye-31-12-2026",
-          "title": "GETiKT NYE",
-          "start": "2026-12-31T23:59:00+01:00",
-          "end": "2027-01-01T05:00:00+01:00",
-          "location": "De Helling, Helling 7, Utrecht",
-          "description": "Utrechts Hottest Clubnight W// BELLA &   Kendal",
-          "url": "https://dehelling.nl/agenda/getikt-nye-31-12-2026/",
-          "tags": []
-        },
         {
           "id": "helling-honk-02-01-2027",
           "title": "HONK",
@@ -1731,7 +1714,8 @@
           "url": "https://www.podiuminfo.nl/concert/497722/Turkish-Pop-Night-by-DJ-Denden/TivoliVredenburg/",
           "tags": []
         }
-      ]
+      ],
+      "broken": true
     },
     {
       "id": "gietijzer",
@@ -1740,7 +1724,8 @@
       "icon": "🏭",
       "scene": "utrecht",
       "feedUrl": "https://www.podiuminfo.nl/podium/6061/concerten/m-1/Gietijzer/Utrecht/",
-      "events": []
+      "events": [],
+      "broken": true
     },
     {
       "id": "rpg-night-utrecht",
@@ -2019,20 +2004,6 @@
       "feedUrl": "https://www.vechtclub.nl/beton-t/agenda",
       "events": [
         {
-          "id": "beton-de-ku-rk-15",
-          "title": "per liminal",
-          "start": "2027-01-01T00:00:00+01:00",
-          "end": "2027-01-01T00:00:00+01:00",
-          "location": "Beton-T, Atoomweg 100, Utrecht",
-          "description": "",
-          "url": "https://www.vechtclub.nl/agenda/de-ku-rk-15/",
-          "tags": [
-            "Gratis",
-            "Muziek",
-            "Kantine"
-          ]
-        },
-        {
           "id": "beton-bikes-under-dykes-presents-winter-movie-nights-3",
           "title": "Bikes under Dykes x Filmhuis Pluis",
           "start": "2027-01-03T00:00:00+01:00",
@@ -2252,20 +2223,6 @@
       "scene": "utrecht",
       "feedUrl": "https://clubbasis.nl/events/?ical=1",
       "events": [
-        {
-          "id": "basis-utrecht-10001534-1798763400-1798869600",
-          "title": "BASIS NYE/ Azzurro/ Lucky Done Gone/ Olivia Lensen",
-          "start": "2027-01-01T00:30:00+01:00",
-          "end": "2027-01-02T06:00:00+01:00",
-          "location": "BASIS, Oudegracht aan de Werf 97, Utrecht, 3511 AL, Netherlands",
-          "description": "//www.youtube.com/@basisclubutrecht",
-          "url": "https://clubbasis.nl/event/basis-nye-azzurro-lucky-done-gone-olivia-lensen/",
-          "tags": [
-            "Hard house",
-            "House",
-            "Trance"
-          ]
-        },
         {
           "id": "basis-utrecht-10001538-1798930800-1798956000",
           "title": "BASIS/ DT43/ KHAYTO b2b VOIDRAGE/ NVNS/ Znite",
@@ -3874,6 +3831,16 @@
       "feedUrl": "https://muiderslot.nl/ontdek-het-muiderslot/agenda/",
       "events": [
         {
+          "id": "muiderslot-winterkasteel-2027",
+          "title": "Winterkasteel",
+          "start": "2027-12-12T10:00:00+01:00",
+          "end": "2027-12-12T18:00:00+01:00",
+          "location": "Muiderslot, Muiden",
+          "description": "",
+          "url": "https://muiderslot.nl/activiteit/winterkasteel/",
+          "tags": []
+        },
+        {
           "id": "muiderslot-kasteelclubs-2027",
           "title": "Kasteel Atelierlessen Muiderslot",
           "start": "2027-09-21T10:00:00+02:00",
@@ -3881,6 +3848,36 @@
           "location": "Muiderslot, Muiden",
           "description": "",
           "url": "https://muiderslot.nl/activiteit/kasteelclubs/",
+          "tags": []
+        },
+        {
+          "id": "muiderslot-kasteel-kookclub-muiderslot-thema-winter-2027",
+          "title": "Kasteel Kookclub Muiderslot Thema Winter",
+          "start": "2027-12-18T10:00:00+01:00",
+          "end": "2028-02-19T18:00:00+01:00",
+          "location": "Muiderslot, Muiden",
+          "description": "",
+          "url": "https://muiderslot.nl/activiteit/kasteel-kookclub-muiderslot-thema-winter/",
+          "tags": []
+        },
+        {
+          "id": "muiderslot-kerstvakantie-in-het-kasteelatelier-2027",
+          "title": "Kerstvakantie in het Kasteelatelier",
+          "start": "2027-12-19T10:00:00+01:00",
+          "end": "2028-01-03T18:00:00+01:00",
+          "location": "Muiderslot, Muiden",
+          "description": "",
+          "url": "https://muiderslot.nl/activiteit/kerstvakantie-in-het-kasteelatelier/",
+          "tags": []
+        },
+        {
+          "id": "muiderslot-winterse-rondleiding-2027",
+          "title": "Winterse rondleiding",
+          "start": "2027-12-19T10:00:00+01:00",
+          "end": "2028-01-10T18:00:00+01:00",
+          "location": "Muiderslot, Muiden",
+          "description": "",
+          "url": "https://muiderslot.nl/activiteit/winterse-rondleiding/",
           "tags": []
         },
         {
@@ -5622,6 +5619,21 @@
             "Auto",
             "Bromfiets",
             "Motor"
+          ],
+          "country": "Nederland"
+        },
+        {
+          "id": "brommerritten-nl-2164",
+          "title": "Oldtimertreffen Stein",
+          "start": "2027-09-12T09:00:00+02:00",
+          "end": "2027-09-12T17:00:00+02:00",
+          "location": "Veldschuurweg 100 Stein, Stein (Limburg)",
+          "description": "Oldtimertreffen 2027 Goed nieuws! De inschrijvingen voor ons Oldtimertreffen zijn weer geopend! Op zaterdag 11 en zondag 12 september staat Stein weer in het teken van oldtimers, gezelligheid en een weekend vol leuke activiteiten. Ben jij erbij? Wil je deelnemen aan ons Oldtimertreffen, gezellig…",
+          "url": "https://brommerritten.nl/ritten/oldtimertreffen-stein/",
+          "tags": [
+            "Auto",
+            "Bromfiets",
+            "Tractor"
           ],
           "country": "Nederland"
         },

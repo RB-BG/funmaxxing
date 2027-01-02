@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:28:11.791Z",
+  "updatedAt": "2027-01-02T12:00:58.026Z",
   "sources": [
     {
       "id": "dbs-utrecht",
@@ -1713,9 +1713,18 @@
           "description": "Turkish Pop Night brengt een stukje Istanboelse nachtleven naar Utrecht, met een warme, luide en energieke sfeer op de dansvloer. Verwacht een dansvloer vol Turkse pop, variërend van anthems uit de jaren '90 en '00 tot hedendaagse hits en edits. De avond beweegt tussen momenten van meezingen en…",
           "url": "https://www.podiuminfo.nl/concert/497722/Turkish-Pop-Night-by-DJ-Denden/TivoliVredenburg/",
           "tags": []
+        },
+        {
+          "id": "501492",
+          "title": "ANTHEMS",
+          "start": "2027-01-16T22:30:00+01:00",
+          "end": "2027-01-17T00:30:00.000Z",
+          "location": "TivoliVredenburg, Vredenburgkade 11, Utrecht",
+          "description": "ANTHEMS is een clubnacht met herkenbare, opzwepende tracks die zijn gericht op de dansvloer. De muziek beweegt tussen verschillende genres en generaties, met voorbeelden als ABBA, Dua Lipa, Avicii, Marlon Hoffstadt, Frenna, Burna Boy, Roxy Dekker, Robbie Williams, Oasis en Queens of the Stone Age.…",
+          "url": "https://www.podiuminfo.nl/concert/501492/ANTHEMS/TivoliVredenburg/",
+          "tags": []
         }
-      ],
-      "broken": true
+      ]
     },
     {
       "id": "gietijzer",
@@ -1735,6 +1744,16 @@
       "scene": "games",
       "feedUrl": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
       "events": [
+        {
+          "id": "617756",
+          "title": "D&D 5.5e Phandelver: Thralls of Eternality",
+          "start": "2027-01-06T19:00:00+01:00",
+          "end": "2027-01-06T22:00:00+01:00",
+          "location": "Subcultures @De Bierkantine, Ravellaan 96, Utrecht, UT, NL 3533JR",
+          "description": "D&amp;D 5.5e Phandelver: Thralls of Eternality Wed 6/1 7-10pm at Subcultures @De Bierkantine English, Dungeons &amp; Dragons 5th Edition, D&amp;D Adventurers League, Forgotten Realms Campaign Character levels 1-16 Written by Wizards of the Coast A quintessential dungeoneering adventure for parties…",
+          "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
+          "tags": []
+        },
         {
           "id": "617654",
           "title": "Campagne: De Mist van Aelendyn",
@@ -1761,7 +1780,7 @@
           "start": "2027-01-13T19:00:00+01:00",
           "end": "2027-01-13T22:00:00+01:00",
           "location": "Subcultures @Silver Heron Studios, Ravellaan 13, Utrecht, UT, NL 3533 JB",
-          "description": "🏫PFS2: Student Exchange (beginner friendly, all ages)🌍 Wed 13/1 7-10pm at Subcultures @Silver Heron Studios English, Pathfinder Roleplaying Game (2nd Edition), Pathfinder Society (2nd edition), Repeatable, All Ages Character levels 1-4 The PCs have been placed in a sort of exchange program,…",
+          "description": "🏫PFS2: Student Exchange (beginner friendly, all ages)🌍 Wed 13/1 7-10pm at Subcultures @Silver Heron Studios English, Pathfinder Roleplaying Game (2nd Edition), Pathfinder Society (2nd edition), All Ages, Repeatable Character levels 1-4 The PCs have been placed in a sort of exchange program,…",
           "url": "https://warhorn.net/events/rpg-night-utrecht/schedule.atom",
           "tags": []
         },
@@ -1827,7 +1846,8 @@
             "Ladies'(K)night"
           ]
         }
-      ]
+      ],
+      "broken": true
     },
     {
       "id": "casual-carnage",
@@ -1897,7 +1917,8 @@
             "Warhammer"
           ]
         }
-      ]
+      ],
+      "broken": true
     },
     {
       "id": "ducosim",
@@ -1984,7 +2005,8 @@
       "icon": "🌸",
       "scene": "games",
       "feedUrl": "https://abunaicon.nl/",
-      "events": []
+      "events": [],
+      "broken": true
     },
     {
       "id": "animecon",
@@ -2112,6 +2134,20 @@
             "Workshop",
             "Vechtclub Keiland"
           ]
+        },
+        {
+          "id": "beton-live-muziek-maxime",
+          "title": "Live Muziek: Maxime",
+          "start": "2027-01-07T00:00:00+01:00",
+          "end": "2027-01-07T00:00:00+01:00",
+          "location": "Beton-T, Atoomweg 100, Utrecht",
+          "description": "",
+          "url": "https://www.vechtclub.nl/agenda/live-muziek-maxime/",
+          "tags": [
+            "Live muziek",
+            "Muziek",
+            "Kantine"
+          ]
         }
       ]
     },
@@ -2123,6 +2159,16 @@
       "scene": "utrecht",
       "feedUrl": "https://acu.nl/events/feed/",
       "events": [
+        {
+          "id": "acu-20270307-diy-feminist-market-3",
+          "title": "DIY FEMINIST MARKET",
+          "start": "2027-03-07T00:00:00+01:00",
+          "end": "2027-03-07T00:00:00+01:00",
+          "location": "ACU, Voorstraat 71, Utrecht",
+          "description": "March 7th. Tinnitus Patches Events. The yearly feminist market is there again! This time it’ll be on 7th of March, since IWD is on a Monday. Come early to find beautiful handmade creations, learn from different action groups, get a tarot reading in the backstage and buy books to get inspired (or to…",
+          "url": "https://acu.nl/events/20270307/diy-feminist-market-3",
+          "tags": []
+        },
         {
           "id": "acu-20270116-diy-workshop",
           "title": "DIY Workshop",
@@ -2191,26 +2237,6 @@
           "location": "ACU, Voorstraat 71, Utrecht",
           "description": "January 29th. Heavy jam Session at Acu!. ACU Heavy Jam Session Ready to turn up the volume? Join us at ACU for a night of heavy riffs, loud amps and raw energy! The Heavy Jam Session is an open space for musicians to come together, plug in and make some noise. Whether you’re into punk,...",
           "url": "https://acu.nl/events/20270129/heavy-jam-session",
-          "tags": []
-        },
-        {
-          "id": "acu-20270102-post-new-year-hangover-bar-night",
-          "title": "post new year recovery bar night",
-          "start": "2027-01-02T00:00:00+01:00",
-          "end": "2027-01-02T00:00:00+01:00",
-          "location": "ACU, Voorstraat 71, Utrecht",
-          "description": "January 2nd. with DJ Dead Cops (2000s mashups and more). Heya, we are gonna open our bar for the first time in 2027 to listen to some music and do some silly dancing. No venue, no fancy lights, no entrance fees, just friends in a small bar and DJ Dead Cops playing 2000s mashups. Air...",
-          "url": "https://acu.nl/events/20270102/post-new-year-hangover-bar-night",
-          "tags": []
-        },
-        {
-          "id": "acu-20270220-dionysus-11",
-          "title": "Dionysus",
-          "start": "2027-02-20T00:00:00+01:00",
-          "end": "2027-02-20T00:00:00+01:00",
-          "location": "ACU, Voorstraat 71, Utrecht",
-          "description": "February 20th. Physical Theatre Workshop. What can your body say without using words? In this fun and playful workshop, we will use movement, theatre exercises and games to explore how we can express ourselves with our bodies. We will try different ways of moving, use space, rhythm, music, and play…",
-          "url": "https://acu.nl/events/20270220/dionysus-11",
           "tags": []
         }
       ]
@@ -2592,16 +2618,6 @@
       "scene": "utrecht",
       "feedUrl": "https://festivalfans.nl/stad/utrecht/",
       "events": [
-        {
-          "id": "soenda-nye",
-          "title": "Soenda NYE",
-          "start": "2027-01-01T00:30:00+00:00",
-          "end": "2027-01-01T00:30:00+00:00",
-          "location": "Gietijzer, Utrecht",
-          "description": "Soenda is weer terug met een te gek NYE feest om het nieuwe jaar goed in te luiden! Check deze pagina om meer te lezen over tickets & line-up",
-          "url": "https://festivalfans.nl/event/soenda-nye/",
-          "tags": []
-        },
         {
           "id": "supremacy",
           "title": "Supremacy",
@@ -4707,6 +4723,20 @@
           ]
         },
         {
+          "id": "larp-2423-arthys-1-summit",
+          "title": "Arthys 1: Summit",
+          "start": "2027-09-24T00:00:00+02:00",
+          "end": "2027-09-26T23:59:00+02:00",
+          "location": "Scout Centrum Kruithuis, Delft",
+          "country": "Nederland",
+          "description": "Modern, Sci-fi — Binnen slapen · Vanaf 18 jaar",
+          "url": "https://www.larp-platform.nl/evenement/2423-arthys-1-summit/",
+          "tags": [
+            "Modern",
+            "Sci-fi"
+          ]
+        },
+        {
           "id": "larp-2292-elerion-61-2",
           "title": "Elerion 62",
           "start": "2027-10-01T00:00:00+01:00",
@@ -5340,6 +5370,50 @@
           "country": "Austria",
           "description": "Buhurt-toernooi in Austria.",
           "url": "https://www.buhurtinternational.com/tournament/grenzwacht-cup-ehrenberg-ehrenberger-turniertage-2027",
+          "tags": []
+        },
+        {
+          "id": "bi-st.-georgen-cup-2.0",
+          "title": "St. Georgen Cup 2.0 2027",
+          "start": "2027-09-04T00:00:00+02:00",
+          "end": "2027-09-04T23:00:00+02:00",
+          "location": "Germany",
+          "country": "Germany",
+          "description": "Buhurt-toernooi in Germany.",
+          "url": "https://www.buhurtinternational.com/tournament/st.-georgen-cup-2.0",
+          "tags": []
+        },
+        {
+          "id": "bi-drei-königs-triathlon",
+          "title": "Drei Königs Triathlon 2027",
+          "start": "2027-01-09T00:00:00+01:00",
+          "end": "2027-01-09T23:00:00+01:00",
+          "location": "Germany",
+          "country": "Germany",
+          "description": "Buhurt-toernooi in Germany.",
+          "url": "https://www.buhurtinternational.com/tournament/drei-königs-triathlon",
+          "tags": []
+        },
+        {
+          "id": "bi-castleton-cup",
+          "title": "Castleton Cup 2027",
+          "start": "2027-04-17T00:00:00+02:00",
+          "end": "2027-04-17T23:00:00+02:00",
+          "location": "United Kingdom",
+          "country": "United Kingdom",
+          "description": "Buhurt-toernooi in United Kingdom.",
+          "url": "https://www.buhurtinternational.com/tournament/castleton-cup",
+          "tags": []
+        },
+        {
+          "id": "bi-alpine-warrior-2027",
+          "title": "Alpine Warrior 2027",
+          "start": "2027-05-01T00:00:00+02:00",
+          "end": "2027-05-01T23:00:00+02:00",
+          "location": "Austria",
+          "country": "Austria",
+          "description": "Buhurt-toernooi in Austria.",
+          "url": "https://www.buhurtinternational.com/tournament/alpine-warrior-2027",
           "tags": []
         }
       ]
